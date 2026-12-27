@@ -7,11 +7,22 @@
     geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
   };
   const category = {
+    boerse:'politik', akademie:'begabt', diercke:'geographie', dkg:'geographie',
+    kreativ:'kunst', winter:'philosophie', bonn:'musik', team:'sprachen', historisch:'geschichte',
     dopplers:'physik', ipho:'physik', ibo:'biologie', icho:'chemie', ijso:'wissenschaften',
     forschung:'wissenschaften', advent:'mathematik', math:'mathematik', bwinf:'informatik',
     essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
   };
   const sources = {
+    boerse:'https://www.planspiel-boerse.de/2026-start.html',
+    akademie:'https://www.schuelerakademien.de/deutsche-schuelerakademie',
+    diercke:'https://diercke.de/wissen',
+    dkg:'https://geographie.de/dkg27/',
+    kreativ:'https://www.jugendcreativ.de/Mitmachen/',
+    winter:'https://phil-essay.de/winterakademie/',
+    bonn:'https://www.jugend-musiziert.org/wettbewerbe/bundeswettbewerb',
+    team:'https://www.bundeswettbewerb-fremdsprachen.de/team-schule',
+    historisch:'https://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen/',
     dopplers:'https://www.dpg-physik.de/veranstaltungen/2027/dopplers-2027',
     essay:'https://phil-essay.de/',
     jumu:'https://www.jugend-musiziert.org/teilnehmen/anmelden',
@@ -28,6 +39,31 @@
   };
   // Start, Titel, Kurztext, Quelle, optional letzter Veranstaltungstag (inklusive).
   const events = [
+    ['2026-09-01','Geschichtswettbewerb des Bundespräsidenten','Start der 30. Runde','historisch'],
+    ['2026-10-01','jugend creativ','Start der 57. Wettbewerbsrunde','kreativ'],
+    ['2026-10-01','Planspiel Börse','Spielstart','boerse'],
+    ['2026-11-11','Planspiel Börse','Registrierungsschluss','boerse'],
+    ['2027-01-25','Planspiel Börse','Spielende','boerse'],
+    ['2027-02-03','Geschichtswettbewerb','Online-Sprechstunde für Teilnehmende · 16–17 Uhr','historisch'],
+    ['2027-02-04','Geschichtswettbewerb','Online-Sprechstunde für Tutorinnen und Tutoren · 16–17 Uhr','historisch'],
+    ['2027-02-15','Bundeswettbewerb Fremdsprachen','TEAM Schule · Einsendeschluss','team'],
+    ['2027-02-16','Philosophische Winterakademie','Bundesentscheid in Münster','winter','2027-02-19'],
+    ['2027-02-18','jugend creativ','Bundesweiter Abgabeschluss','kreativ'],
+    ['2027-05-13','Jugend musiziert','Bundeswettbewerb in Bonn','bonn','2027-05-19'],
+    ['2027-06-11','Diercke WISSEN','Bundesfinale','diercke'],
+    ['2027-09-13','Deutscher Kongress für Geographie','Bonn · mit Tag der Jungen Geographie','dkg','2027-09-17'],
+    ['2027-06-27','SchülerAkademie','Homburg/Saar','akademie','2027-07-11'],
+    ['2027-07-15','Deutsche SchülerAkademie','Roßleben','akademie','2027-07-31'],
+    ['2027-07-19','Schülerakademie China','Sommerakademie','akademie','2027-08-03'],
+    ['2027-07-20','JGW-SchülerAkademie','Papenburg 1','akademie','2027-08-01'],
+    ['2027-07-22','Deutsche SchülerAkademie','Clemenswerth','akademie','2027-08-07'],
+    ['2027-07-22','Deutsche SchülerAkademie','Grovesmühle','akademie','2027-08-07'],
+    ['2027-07-22','Deutsche SchülerAkademie','Torgelow','akademie','2027-08-07'],
+    ['2027-07-29','Deutsche SchülerAkademie','Waldenburg (Sachsen)','akademie','2027-08-14'],
+    ['2027-08-03','JGW-SchülerAkademie','Papenburg 2','akademie','2027-08-15'],
+    ['2027-08-12','Deutsche SchülerAkademie','Schwäbisch Gmünd','akademie','2027-08-28'],
+    ['2027-08-15','QuantenAkademie','Sommerakademie','akademie','2027-08-30'],
+    ['2027-08-17','JGW-NachhaltigkeitsAkademie','Sommerakademie','akademie','2027-08-31'],
     ['2026-11-15','Jugend musiziert','Anmeldeschluss für 2027','jumu'],
     ['2026-11-19','Philosophischer Essay','Einsendeschluss','essay'],
     ['2026-11-23','Jugendwettbewerb Informatik','Abgabeschluss der dritten Runde','bwinf'],
@@ -64,6 +100,26 @@
     ['2027-09-20','JuniorScienceOlympiade','Start des Bundesfinales','ijso']
   ].sort((a,b) => a[0].localeCompare(b[0]));
   const berlin = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Berlin'});
+  const strip = document.querySelector('.subject-strip');
+  function setUpStrip() {
+    const list = strip.querySelector('ol');
+    const [back, forward] = strip.querySelectorAll('button');
+    function sync() {
+      back.disabled = list.scrollLeft <= 2;
+      forward.disabled = list.scrollWidth - list.clientWidth - list.scrollLeft <= 2;
+      strip.querySelector('.strip-nav').hidden = list.scrollWidth <= list.clientWidth + 2;
+    }
+    function slide(direction) {
+      const step = list.children[1].offsetLeft - list.children[0].offsetLeft;
+      list.scrollBy({left:step * direction});
+    }
+    back.onclick = () => slide(-1);
+    forward.onclick = () => slide(1);
+    list.addEventListener('scroll',sync,{passive:true});
+    new ResizeObserver(sync).observe(list);
+    strip.hidden = false;
+  }
+  if (strip) setUpStrip();
   let current;
   function refresh() {
     const today = berlin.format(new Date());
@@ -72,7 +128,7 @@
     function render(id, rows) {
       const list = document.getElementById(id);
       list.replaceChildren();
-      for (const [date,title,detail,source,end] of rows.slice(0,15)) {
+      for (const [date,title,detail,source,end] of (strip ? rows : rows.slice(0,15))) {
         const li = document.createElement('li');
         const a = document.createElement('a');
         a.href = sources[source];
@@ -91,7 +147,12 @@
         badge.textContent = subjects[category[source]];
         const row = document.createElement('div');
         row.className = 'date-row';
-        row.append(time,badge);
+        if (strip) {
+          const past = (end || date) < today;
+          li.classList.toggle('finished', past);
+          if (past) time.textContent += ' · Vorbei';
+          row.append(time);
+        } else row.append(time,badge);
         const name = document.createElement('strong');
         name.textContent = title;
         const note = document.createElement('span');
@@ -101,6 +162,15 @@
         list.append(li);
       }
       if (!rows.length) list.textContent = 'Noch keine Termine verfügbar.';
+    }
+    if (strip) {
+      const local = events.filter(e => category[e[3]] === strip.dataset.subject);
+      render('termine', local);
+      const list = strip.querySelector('ol');
+      const first = list.querySelector('li:not(.finished)') || list.lastElementChild;
+      if (first) list.scrollLeft = first.offsetLeft - list.firstElementChild.offsetLeft;
+      list.dispatchEvent(new Event('scroll'));
+      return;
     }
     render('past', events.filter(e => (e[4] || e[0]) < today).sort((a,b) => (b[4] || b[0]).localeCompare(a[4] || a[0])));
     render('next', events.filter(e => (e[4] || e[0]) >= today));

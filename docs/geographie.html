@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ExtraCurricular – Übersicht</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=16" />
 </head>
 
 <body>
@@ -36,6 +36,17 @@
       <h1 class="title">GEOGRAPHIE [ˌɡeoɡʁaˈfiː]</h1>
       <p class="subtitle">Die Erde: Gebirge, Länder, Kulturen und vieles mehr</p>
     </section>
+    <section class="subject-strip fach-geographie" data-subject="geographie" aria-label="Fachticker" hidden>
+      <div class="strip-head">
+        <h2><span class="fach" aria-hidden="true"></span>Fachticker</h2>
+        <div class="strip-nav">
+          <button type="button" aria-label="Frühere Termine" aria-controls="termine">←</button>
+          <button type="button" aria-label="Spätere Termine" aria-controls="termine">→</button>
+        </div>
+      </div>
+      <ol id="termine" tabindex="0" aria-label="Termine in zeitlicher Reihenfolge"></ol>
+    </section>
+    <script defer src="termine.js?v=16"></script>
 
     <!-- Grid mit 4 Artikeln pro Reihe -->
     <section class="page">
@@ -45,12 +56,12 @@
         <!-- Reihe 1 -->
 
         <article class="card">
-          <h3>WIR FREUEN UNS ÜBER VORSCHLÄGE!!</h3>
-          <img src="https://as1.ftcdn.net/jpg/01/80/16/70/1000_F_180167097_l4nOEJ0ZJAJZ8D4mUtU1pQFmYuGbAcam.jpg" alt="" onerror="this.onerror=null;this.src='img/ec-1.webp'">
+          <h3>DIERCKE WISSEN</h3>
+          <div class="dopplers-art" aria-hidden="true"><span class="fach fach-geographie"></span></div>
           <div class="card-content">
-            <p>LEIDER HABEN WIR HIER KEINE INHALTE BEREITSTELLEN KÖNNEN</p>
+            <p>Geographiewettbewerb für Schülerinnen und Schüler</p>
             <div class="actions">
-              <a class="btn" href="kontakt.html">Vorschlag senden</a>
+              <a class="btn" href="https://diercke.de/wissen" target="_blank" rel="noopener noreferrer">zur Website</a>
             </div>
           </div>
         </article>

@@ -1482,3 +1482,32 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
  */
+
+/* Fachticker */
+.subject-strip {width:min(calc(100% - 48px),1152px);margin:0 auto 6px;padding:16px 20px 10px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+.strip-head,.strip-head h2,.strip-nav:not([hidden]) {display:flex;align-items:center;gap:10px}
+.strip-head {justify-content:space-between;min-height:36px}
+.strip-head h2 {margin:0;color:var(--fachfarbe);font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
+.strip-nav button {border-radius:50%;border:1px solid #564673;background:#271c40;color:var(--text);width:36px;height:36px;cursor:pointer;font-size:1.2rem}
+.strip-nav button:disabled {opacity:.35;cursor:default}
+.strip-nav button:enabled:hover {color:var(--fachfarbe);border-color:currentColor}
+.subject-strip ol {position:relative;display:flex;margin:8px 0 0;padding:0 0 7px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#614989 transparent}
+.subject-strip li {flex:1 0 25%;min-width:235px;scroll-snap-align:start;position:relative}
+.subject-strip li::before {content:'';position:absolute;top:10px;width:100%;height:1px;background:#645575;pointer-events:none}
+.subject-strip li:last-child::before {width:12px}
+.subject-strip li::after {content:'';position:absolute;top:6px;left:8px;width:9px;height:9px;border-radius:50%;background:var(--fachfarbe);box-shadow:0 0 10px var(--fachfarbe);pointer-events:none}
+.subject-strip li.finished {--fachfarbe:#b5aac9;color:#b5aac9}
+.subject-strip a {display:grid;align-content:start;gap:5px;height:100%;padding:24px 12px 9px 8px;color:inherit;text-decoration:none;border-radius:10px;overflow-wrap:anywhere;hyphens:auto}
+.subject-strip a:hover,.subject-strip a:focus-visible {background:#ffffff0b;outline:1px solid var(--fachfarbe);outline-offset:-2px}
+.subject-strip time {font-size:.84rem;font-weight:650;color:var(--fachfarbe)}
+.subject-strip strong {font-size:1rem}
+.subject-strip a span {font-size:.88rem;color:var(--muted)}
+@media(max-width:1030px){.subject-strip li {flex-basis:33.333%;min-width:0}}
+@media(max-width:810px){.subject-strip li {flex-basis:50%}}
+@media(prefers-reduced-motion:no-preference){.subject-strip ol {scroll-behavior:smooth}}
+@media(max-width:640px){
+ .subject-strip {width:calc(100% - 28px);padding:12px}
+ .subject-strip li {flex-basis:100%;min-width:0}
+ main:has(.subject-strip) .hero .title {overflow-wrap:anywhere;font-size:clamp(23px,6.6vw,36px)}
+ main:has(.subject-strip) .grid {grid-template-columns:1fr}
+}
