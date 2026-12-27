@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rechtswissenschaften – Angebote und Termine | ExtraCurricular</title>
+  <meta name="description" content="Rechtsfälle verhandeln und juristische Berufe kennenlernen. Entdecke Termine und Angebote für Rechtswissenschaften und filtere nach Ort und Zielgruppe.">
+  <link rel="canonical" href="https://www.extra-curricular.de/recht.html">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=26" />
+</head>
+
+<body>
+
+  <!-- Navigation -->
+ <header class="nav-wrap">
+  <nav class="nav">
+    <div class="authors">By Niklas K. Damm & Antonio L. Martinez</div>
+
+    <div class="brand"><span class="dot"></span> ExtraCurricular</div>
+
+    <button class="burger" aria-label="Menü öffnen" aria-expanded="false" type="button">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Startseite</a>
+      <a href="uebersicht.html">Übersicht</a>
+      <a href="karte.html">Deutschlandkarte</a>
+      <a href="suche.html">Suche</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+  </nav>
+</header>
+
+  <!-- Seite: Titel -->
+  <main>
+
+    <section class="hero">
+      <h1 class="title">RECHTS&shy;WISSEN&shy;SCHAFTEN</h1>
+      <p class="subtitle">Rechtsfälle verhandeln und juristische Berufe kennenlernen</p>
+    </section>
+    <section class="subject-strip fach-recht" data-subject="recht" aria-label="Fachticker" hidden></section>
+    <script defer src="termine.js?v=26"></script>
+
+    <!-- Grid mit 4 Artikeln pro Reihe -->
+    <section class="page">
+
+      <h2 class="directory">Angebote und Organisationen</h2>
+      <div class="grid offers">
+        <article class="card">
+          <h3>JESSUP MOOT COURT</h3>
+          <div class="dopplers-art" aria-hidden="true"><span class="fach fach-recht"></span></div>
+          <div class="card-content">
+            <span class="offer kind ico-trophy">Wettbewerb</span>
+            <div class="actions"><a class="btn" href="https://www.jura.fu-berlin.de/fachbereich/einrichtungen/oeffentliches-recht/lehrende/kriegerh/Jessup-2027/index.html" target="_blank" rel="noopener noreferrer">zur Website</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>FAKULTÄTSKARRIERETAG JURA</h3>
+          <div class="dopplers-art" aria-hidden="true"><span class="fach fach-recht"></span></div>
+          <div class="card-content">
+            <span class="offer kind ico-users">Netzwerktreffen</span>
+            <div class="actions"><a class="btn" href="https://iqb.de/events/jurakarriere/" target="_blank" rel="noopener noreferrer">zur Website</a></div>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    @ExtraCurricular <span id="y">2026</span>. Alle Rechte vorbehalten. <a href="impressum.html">Impressum</a>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+  <script>
+  
+document.addEventListener("DOMContentLoaded", () => {
+  const nav = document.querySelector("header.nav-wrap .nav");
+  const burger = nav?.querySelector(".burger");
+  const navLinks = nav?.querySelector(".nav-links");
+  if (!nav || !burger || !navLinks) return;
+
+  const mq = window.matchMedia("(max-width: 768px)");
+
+  function sync() {
+    if (mq.matches) {
+      // Mobile: standard zu
+      navLinks.hidden = !nav.classList.contains("menu-open");
+      burger.setAttribute("aria-expanded", nav.classList.contains("menu-open") ? "true" : "false");
+    } else {
+      // Desktop: IMMER sichtbar
+      nav.classList.remove("menu-open");
+      burger.setAttribute("aria-expanded", "false");
+      navLinks.hidden = false;                 // <- wichtig
+      navLinks.style.removeProperty("display"); // <- wichtig (entfernt inline display:none)
+    }
+  }
+
+  // Initial + bei Resize
+  sync();
+  mq.addEventListener?.("change", sync);
+  window.addEventListener("resize", sync);
+
+  burger.addEventListener("click", (e) => {
+    e.preventDefault();
+    if (!mq.matches) return;
+
+    nav.classList.toggle("menu-open");
+    sync();
+  });
+});
+
+
+</script>
+
+<script>
+document.querySelectorAll('a[href^="http"]').forEach(link => {
+  link.setAttribute('target', '_blank');
+  link.setAttribute('rel', 'noopener noreferrer');
+});
+</script>
+
+</body>
+
+</html>

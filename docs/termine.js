@@ -1,6 +1,7 @@
 // Pro Eintrag ein Stichtag in deutscher Ortszeit. Bei mehrtägigen Runden den Beginn kennzeichnen.
 (() => {
   const subjects = {
+    "technik": "Technik & Robotik", "psychologie": "Psychologie & Pädagogik", "theater": "Theater & Film", "umwelt": "Umwelt & Nachhaltigkeit", "recht": "Rechtswissenschaften",
     sport:'Sport', deutsch:'Deutsch & Literatur',
     physik:'Physik', mathematik:'Mathematik', philosophie:'Philosophie',
     geschichte:'Geschichte', politik:'Politik & Wirtschaft', chemie:'Chemie', informatik:'Informatik',
@@ -8,6 +9,7 @@
     geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
   };
   const category = {
+    "roboWM": "technik", "wroDE": "technik", "didacta": "psychologie", "dgvt": "psychologie", "bein": "psychologie", "jungfilm": "theater", "sdl": "theater", "bfnPreis": "umwelt", "meerDE": "umwelt", "jessupDE": "recht", "iqbJura": "recht",
     mafihe:'physik',
     pssf:'physik',
     icps:'physik',
@@ -77,6 +79,7 @@
     essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
   };
   const sources = {
+    "roboWM": "https://2027.robocup.org/de/", "wroDE": "https://www.worldrobotolympiad.de/", "didacta": "https://www.didacta-hannover.de/", "dgvt": "https://www.dgvt-kongress.de/", "bein": "https://www.bdp-verband.de/be-in", "jungfilm": "https://junger-film.de/", "sdl": "https://schul.theater/", "bfnPreis": "https://www.bfn.de/deutscher-jugend-naturschutzpreis", "meerDE": "https://www.meeresstiftung.de/meereswettbewerb", "jessupDE": "https://www.jura.fu-berlin.de/fachbereich/einrichtungen/oeffentliches-recht/lehrende/kriegerh/Jessup-2027/index.html", "iqbJura": "https://iqb.de/events/jurakarriere/",
     mafihe:'https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales',
     pssf:'https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales',
     icps:'https://iaps.info/events/icps/',
@@ -226,6 +229,7 @@
     ["2027-01-28", "COMAP · MCM & ICM", "Mathematische Modellierung in Teams bis drei Personen · Ende 2. Februar um 2 Uhr MEZ", "mcm", "2027-02-02", "Wettbewerb", "mus", "Schule & Bachelorstudium", "Online"],
     ["2027-01-29", "IMO-Auswahl", "1. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-02-05", "Workshop", "mu", "Schule · nur nach Qualifikation", "Hamburg"],
     ["2027-01-31", "Känguru der Mathematik", "Anmeldeschluss für Schulen", "math", null, "Wettbewerb", "gmu", "Klasse 3–13", "Online"],
+    ["2027-01-31", "Deutscher Jugend-Naturschutzpreis", "Einsendeschluss für Naturschutzprojekte", "bfnPreis", null, "Wettbewerb", "muas", "13–21 Jahre", "Bundesweit"],
     ["2027-02-01", "PhysikOlympiade", "Start der Bundesrunde", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Hamburg"],
     ["2027-02-01", "Jugendwettbewerb Informatik", "Start des Probewettbewerbs", "bwinf", null, "Wettbewerb", "gmu", "Alle Klassenstufen", "Online"],
     ["2027-02-03", "Geschichtswettbewerb", "Online-Sprechstunde für Teilnehmende · 16–17 Uhr", "historisch", null, "Workshop", "gmus", "Bis 21 Jahre", "Online"],
@@ -245,12 +249,15 @@
     ["2027-02-22", "Frühjahrsakademie Mathematik", "Eine Woche Mathematik studieren an der TU Bergakademie", "freiberg", "2027-02-26", "Workshop", "mu", "Ab Klasse 10", "Freiberg"],
     ["2027-02-22", "Jugendwettbewerb Informatik", "Start der ersten Runde", "bwinf", null, "Wettbewerb", "gmu", "Alle Klassenstufen", "Online"],
     ["2027-02-23", "International Linguistics Challenge", "Anmeldeschluss für das Halbfinale", "ilc", null, "Wettbewerb", "mus", "Schule & Studium · bis 26 Jahre", "Online"],
+    ["2027-02-23", "didacta", "Bildungsmesse für Kita, Schule und Weiterbildung", "didacta", "2027-02-27", "Netzwerktreffen", "ase", "Ausbildung, Studium & Beruf", "Hannover"],
+    ["2027-02-24", "Jessup Moot Court", "Deutscher Vorentscheid im Völkerrecht", "jessupDE", "2027-02-27", "Wettbewerb", "s", "Studierende · Hochschulteams", "Berlin"],
     ["2027-02-26", "Mathematik-Olympiade", "Zentrale Landesrunde Bayern", "mo", "2027-02-28", "Wettbewerb", "mu", "Klasse 7–13 · qualifizierte Schülerinnen und Schüler", "Würzburg"],
     ["2027-02-27", "Deutsche Linguistik-Olympiade", "Zweite Runde · nach Qualifikation", "dlo", "2027-03-07", "Wettbewerb", "mu", "Empfohlen ab Klasse 8", "Online"],
     ["2027-02-27", "DHM · Ergometerrudern", "Deutsche Hochschulmeisterschaft", "adh", null, "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Marburg"],
     ["2027-02-28", "Geschichtswettbewerb des Bundespräsidenten", "Einsendeschluss um 23:59 Uhr", "koerber", null, "Wettbewerb", "gmus", "Bis 21 Jahre", "Online"],
     ["2027-02-28", "International Linguistics Challenge", "Halbfinale · Onlineprüfung", "ilc", "2027-03-02", "Wettbewerb", "mus", "Schule & Studium · bis 26 Jahre", "Online"],
     ["2027-02-28", "Vorlesewettbewerb", "Meldeschluss der Stadt- und Kreisentscheide", "read", null, "Wettbewerb", "m", "Klasse 6 · nach Qualifikation", "Bundesweit"],
+    ["2027-03-03", "DGVT-Kongress", "Klinische Psychologie, Psychotherapie und Beratung", "dgvt", "2027-03-06", "Netzwerktreffen", "se", "Studierende & Fachpublikum", "Berlin"],
     ["2027-03-05", "IMO-Auswahl", "2. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-03-08", "Workshop", "mu", "Schule · nur nach Qualifikation", "Bad Homburg"],
     ["2027-03-08", "Bundeswettbewerb Mathematik", "Einsendeschluss der ersten Runde · nur per Post", "bwm", null, "Wettbewerb", "gmu", "Alle Klassen mit Bildungsziel Abitur", "Postversand"],
     ["2027-03-09", "ATLAS-Masterclass", "Netzwerk Teilchenwelt", "dresden", null, "Workshop", "mu", "Ab Klasse 10", "Dresden"],
@@ -260,6 +267,7 @@
     ["2027-03-11", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-12", "Beamline for Schools", "CERN · Abgabeschluss um 23:59 Uhr MEZ", "beam", null, "Wettbewerb", "mu", "Sekundarstufe · Reise ab 16", "Online"],
     ["2027-03-12", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
+    ["2027-03-12", "be-in Psychologie!", "Berufsfelder nach dem Psychologiestudium", "bein", "2027-03-20", "Netzwerktreffen", "s", "Psychologiestudierende", "Online"],
     ["2027-03-13", "Tag der Mathematik · ZFM", "Gruppen- und Einzelwettbewerb des Zentrums für Mathematik", "zfm", null, "Wettbewerb", "u", "Ein Jahr vor dem Abitur", ["Augsburg", "Bensheim", "Darmstadt", "Erlangen", "Frankfurt am Main", "Fulda", "Ingolstadt", "Kassel", "Münster", "Wetzlar", "Karlsruhe", "Konstanz", "Saarbrücken", "Tübingen", "Ulm"]],
     ["2027-03-15", "BundesUmweltWettbewerb", "Anmelde- und Abgabeschluss für Umweltprojekte", "buw", null, "Wettbewerb", "gmus", "10–20 Jahre am 15. März", "Online"],
     ["2027-03-15", "DFJW · Tandemkurse leiten", "Basisfortbildung für angehende Kursleitungen", "dftrain", "2027-03-21", "Workshop", "se", "Ab 18 Jahren · mindestens B2", "Frankfurt am Main"],
@@ -275,6 +283,7 @@
     ["2027-03-30", "International Linguistics Challenge", "Finale · Onlineprüfung", "ilc", null, "Wettbewerb", "mus", "Schule & Studium · bis 26 Jahre", "Online"],
     ["2027-03-31", "iGEM", "Ende der regulären Teamanmeldung · 16 Uhr MESZ", "igem", null, "Wettbewerb", "muse", "Teams · ab 13 Jahren am 31.03.2027", "Online"],
     ["2027-03-31", "Bundeswettbewerb Fremdsprachen", "TEAM Beruf · Anmeldeschluss", "beruf", null, "Wettbewerb", "a", "Ausbildung oder berufliche Schule · bis 27 Jahre", "Online"],
+    ["2027-03-31", "Meereswettbewerb", "Bewerbungsschluss für Forschungsideen", "meerDE", null, "Wettbewerb", "mu", "Ab Klasse 9 · Teams mit 2–4 Personen", "Bundesweit"],
     ["2027-04-01", "Orpheus-Seminar", "Physikseminar", "orpheus", "2027-04-04", "Workshop", "mu", "Schülerinnen und Schüler", "Heidelberg"],
     ["2027-04-02", "IMO-Auswahl", "3. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-04-06", "Workshop", "mu", "Schule · nur nach Qualifikation", "Bad Homburg"],
     ["2027-04-02", "Bad Honnef Physics School", "Maschinelles Lernen für atomistische Simulationen", "ml", "2027-04-07", "Workshop", "se", "Studierende & Forschende", "Bad Honnef"],
@@ -313,6 +322,7 @@
     ["2027-05-21", "DHM · 3×3-Basketball", "Deutsche Hochschulmeisterschaft", "adh", "2027-05-22", "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Marburg"],
     ["2027-05-22", "DHM · Ultimate Frisbee", "Deutsche Hochschulmeisterschaft", "adh", "2027-05-23", "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Marburg"],
     ["2027-05-26", "iGEM", "Letzte Anmeldefrist für Teams · 16 Uhr MESZ", "igem", null, "Wettbewerb", "muse", "Teams · ab 13 Jahren am 31.03.2027", "Online"],
+    ["2027-05-26", "Fakultätskarrieretag Jura", "Juristische Berufsfelder an der Universität Hamburg", "iqbJura", null, "Netzwerktreffen", "se", "Jurastudierende & Absolventen", "Hamburg"],
     ["2027-05-28", "DPG-Laborbesichtigung", "Heraeus Quarzglas", "heraeus", null, "Netzwerktreffen", "s", "Studierende", "Kleinostheim"],
     ["2027-05-30", "Mathematik-Olympiade", "Bundesrunde der 66. Olympiade", "mo", "2027-06-02", "Wettbewerb", "mu", "Ab Klasse 8 · nur nach Qualifikation", "Kaiserslautern"],
     ["2027-05-31", "DHM · Beachvolleyball", "Deutsche Hochschulmeisterschaft", "adh", "2027-06-02", "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Berlin"],
@@ -321,9 +331,12 @@
     ["2027-06-04", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-06-09", "ESA · Geant4 Space Users Workshop", "Strahlungssimulation", "esa", "2027-06-11", "Workshop", "e", "Forschende & Fachleute", "Noordwijk, Niederlande"],
     ["2027-06-09", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
+    ["2027-06-09", "Bundesfestival junger Film", "Kurzfilme, Musikvideos und Drehbuchideen", "jungfilm", "2027-06-13", "Wettbewerb", "muase", "Filmnachwuchs & Publikum", "St. Ingbert"],
     ["2027-06-11", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-06-11", "Diercke WISSEN", "Bundesfinale", "diercke", null, "Wettbewerb", "m", "Klasse 7–10 · bis 16 Jahre", "Ort offen"],
     ["2027-06-14", "DPG-Fortbildung Optik", "Optik im Unterricht", "optik", "2027-06-18", "Workshop", "se", "Lehramtsstudierende & Lehrkräfte", "Bad Honnef"],
+    ["2027-06-17", "RoboCup", "Robotik-WM mit RoboCupJunior", "roboWM", "2027-06-21", "Wettbewerb", "muse", "Schulteams, Studium & Forschung", "Nürnberg"],
+    ["2027-06-24", "World Robot Olympiad", "Deutschlandfinale auf der automatica", "wroDE", "2027-06-25", "Wettbewerb", "gmu", "Qualifizierte Jugendteams", "München"],
     ["2027-06-25", "DHM · Schwimmen", "Deutsche Hochschulmeisterschaft", "adh", "2027-06-27", "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Schwäbisch Gmünd"],
     ["2027-06-27", "SchülerAkademie", "Sommerakademie", "akademie", "2027-07-11", "Workshop", "mu", "Klasse 10–12", "Homburg/Saar"],
     ["2027-07-02", "DHM · Mountainbike-Downhill", "Deutsche Hochschulmeisterschaft", "adh", "2027-07-04", "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Korb"],
@@ -348,6 +361,7 @@
     ["2027-09-08", "DMV-Studierendenkonferenz", "Eigene Arbeiten vorstellen und andere Mathematikstudierende treffen", "stukon", "2027-09-10", "Netzwerktreffen", "s", "Studierende & Absolventen der Mathematik", "Marburg"],
     ["2027-09-13", "Deutscher Kongress für Geographie", "Mit Tag der Jungen Geographie", "dkg", "2027-09-17", "Netzwerktreffen", "se", "Studierende & Fachpublikum", "Bonn"],
     ["2027-09-19", "Jugend trainiert für Olympia & Paralympics", "Herbstfinale", "jt", "2027-09-23", "Wettbewerb", "mu", "Qualifizierte Schulteams · je nach Sportart", "Berlin"],
+    ["2027-09-19", "Schultheater der Länder", "Bundeswettbewerb „Schultheater.Baustelle“", "sdl", "2027-09-24", "Wettbewerb", "gmu", "Schultheatergruppen", "Hamburg"],
     ["2027-09-20", "JuniorScienceOlympiade", "Start des Bundesfinales", "ijso", null, "Wettbewerb", "gm", "Unter 16 Jahren am Jahresende", "Hannover"],
     ["2027-09-28", "GIPE · German Italian Physics Exchange", "Deutsch-italienischer Physikaustausch · Programm auf Englisch", "gipe", "2027-10-02", "Netzwerktreffen", "s", "Physikstudierende", "Perugia, Italien"],
     ["2027-10-18", "iGEM Grand Jamboree", "Projektpräsentationen und Austausch im Paris Convention Centre", "jamboree", "2027-10-21", "Netzwerktreffen", "muse", "Schulteams, Studierende & Fachpublikum", "Paris, Frankreich"],
@@ -398,14 +412,15 @@
   const icons = {Wettbewerb:'trophy', Workshop:'hammer', Netzwerktreffen:'users'};
   const levels = {g:'Grundschule',m:'Klasse 5–10',u:'Oberstufe',a:'Ausbildung',s:'Studium',e:'Beruf & Forschung'};
   // Unbestätigte Tage getrennt halten, damit keine Platzhalter im Live-Ticker landen.
-  const announced = [
+  const openEvents = [
     ['mafihe','jDPG · Mafihe','2027 geplant','Deutsch-ungarischer Austausch','Ort offen'],
     ['icps','ICPS','Anfang August 2027','International Conference of Physics Students · genaue Tage offen','Krakau, Polen'],
     ['pssf','jDPG · PSSF','2028 geplant','2027 pausiert der Austausch wegen der ICPS in Polen.','Polen']
   ].map(([source,title,period,detail,place]) => ({
     source,title,period,detail,place,type:'Netzwerktreffen',groups:'s',audience:'Physikstudierende'
-  })).filter(e => strip && category[e.source] === strip.dataset.subject);
-  const local = events.filter(e => !strip || category[e.source] === strip.dataset.subject);
+  }));
+  const announced = openEvents.filter(e => strip && category[e.source] === strip.dataset.subject);
+  const local = events.filter(e => !strip || category[e.source] === strip.dataset.subject || (strip.dataset.subject==="umwelt" && (e.source==="buw" || e.title.includes("Nachhaltigkeit"))));
   const last = e => e.end || e.date;
   const format = d => d.split('-').reverse().join('.');
   function node(tag, name, text) {
@@ -456,6 +471,8 @@
       a.append(info);
     } else a.append(node('span','event-summary',[e.type,e.audience,place].join(' · ')));
     li.append(a);
+    if (!past && deadline(e)) a.append(node('span','due26',deadline(e)));
+    if (!past && strip) li.append(actions(e));
     if (Array.isArray(e.place) && (!strip || !locationFilter.value)) {
       addChoices(li,e.place.map(place => ({...e,place})),today);
     }
@@ -634,7 +651,9 @@
     if (current === today) return;
     current = today;
     document.getElementById('y').textContent = current.slice(0,4);
+    if (document.querySelector('#explore')) {explore();return;}
     if (strip) {draw(); return;}
+    if (!document.querySelector('#past')) return;
     const rows = groupedEvents(local,today);
     updateFinder();
     function render(id,items) {
@@ -645,6 +664,224 @@
     render('past',rows.filter(e => last(e)<today).sort((a,b) => last(b).localeCompare(last(a))));
     render('next',rows.filter(e => last(e)>=today));
   }
+  function deadline(e) {
+    if (!e.date || !/meldeschluss|registrierungsschluss|einsendeschluss|abgabeschluss|bewerbungsschluss|anmeldefrist|^Abgabe der|Bewerbung .*bis heute|Ende der regulären Teamanmeldung/i.test(e.detail)) return '';
+    const n=(Date.parse(e.date)-Date.parse(current))/86400000;
+    return n<0?'Frist vorbei':n===0?'Frist heute':n===1?'Frist morgen':'Noch '+n+' Tage bis zur Frist';
+  }
+  const key26=e=>[e.source,e.date,e.title,e.place].join('|');
+  let saved=new Set();
+  try {saved=new Set(JSON.parse(localStorage.getItem('ec-favs')||'[]'));} catch {}
+  function calendar(e) {
+    const clean=x=>String(x).replace(/([\\;,])/g,'\\$1').replace(/\r?\n/g,'\\n');
+    const date=d=>d.replaceAll('-','');
+    const end=new Date(Date.parse(last(e))+86400000).toISOString().slice(0,10);
+    const title=(deadline(e)?'Frist · ':'')+e.title;
+    const desc=e.detail+' · '+e.audience+'\n'+sources[e.source];
+    const dates=date(e.date)+'/'+date(end);
+    const dialog=node('dialog','cal26');
+    const close=node('button','','Schließen');
+    close.onclick=()=>dialog.close();
+    dialog.onclose=()=>dialog.remove();
+    dialog.append(node('h3','',title),node('p','',format(e.date)+(e.end?' – '+format(e.end):'')+' · '+e.place),node('p','',e.detail),node('p','','Ganztägiger Eintrag. Bitte prüfe die genaue Uhrzeit beim Veranstalter.'));
+    const ics=node('a','','Apple / Outlook (.ics)');
+    const link=node('a','','Google Kalender ↗');
+    link.href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:title,dates,details:desc,location:String(e.place)});
+    link.target='_blank';link.rel='noopener noreferrer';
+    const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ExtraCurricular//DE','BEGIN:VEVENT','UID:'+encodeURIComponent(key26(e))+'@extra-curricular.de','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d{3}/g,''),'DTSTART;VALUE=DATE:'+date(e.date),'DTEND;VALUE=DATE:'+date(end),'SUMMARY:'+clean(title),'DESCRIPTION:'+clean(desc),'LOCATION:'+clean(e.place),'URL:'+sources[e.source],'END:VEVENT','END:VCALENDAR'];
+    const fold=line=>{
+      let out='',size=0;
+      for(const ch of line){
+        const n=new TextEncoder().encode(ch).length;
+        if(size+n>75){out+='\r\n ';size=1;}
+        size+=n;out+=ch;
+      }
+      return out;
+    };
+    ics.href=URL.createObjectURL(new Blob([lines.map(fold).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}));
+    ics.download=e.source+'-'+e.date+'.ics';
+    dialog.addEventListener('close',()=>setTimeout(()=>URL.revokeObjectURL(ics.href),30000));
+    dialog.append(ics,link,close);document.body.append(dialog);dialog.showModal();
+  }
+  function actions(e){
+    const row=node('div','actions26'),fav=node('button'),cal=node('button','','+ Kalender');
+    const key=key26(e);
+    function label(){
+      const on=saved.has(key);
+      fav.textContent=on?'★ Gemerkt':'☆ Merken';
+      fav.setAttribute('aria-pressed',String(on));
+      fav.setAttribute('aria-label',e.title+(on?' aus Favoriten entfernen':' merken'));
+    }
+    label();
+    fav.onclick=()=>{
+      if(saved.has(key)) saved.delete(key);else saved.add(key);
+      try{localStorage.setItem('ec-favs',JSON.stringify([...saved]));}
+      catch{row.append(node('small','','Speichern ist in diesem Browser blockiert.'));}
+      label();
+      if(document.querySelector('#mode26')?.value==='saved') document.querySelector('#mode26').onchange();
+    };
+    cal.onclick=()=>calendar(e);
+    const star=node('button','','Favoriten');
+    star.onclick=()=>location.href='suche.html?modus=saved';
+    row.append(fav);
+    if(e.date) row.append(cal);
+    if(!document.querySelector('#explore'))row.append(star);
+    return row;
+  }
+  const cities={
+    Altleiningen:[49.51,8.07],Augsburg:[48.37,10.90],'Bad Homburg':[50.23,8.62],'Bad Honnef':[50.645,7.23],Bensheim:[49.68,8.62],Berlin:[52.52,13.405],Bonn:[50.737,7.10],Chemnitz:[50.83,12.92],Clemenswerth:[52.84,7.55],Cottbus:[51.76,14.33],Darmstadt:[49.87,8.65],Dresden:[51.05,13.74],Düsseldorf:[51.23,6.78],Erlangen:[49.59,11.0],'Frankfurt am Main':[50.11,8.68],Freiberg:[50.91,13.34],Freiburg:[47.997,7.85],Fulda:[50.55,9.68],'Grainau & Marines (Frankreich)':[47.48,11.025],Grovesmühle:[51.94,10.72],Grünheide:[52.425,13.82],Hamburg:[53.55,9.99],Hannover:[52.375,9.74],Heidelberg:[49.40,8.69],Hofgeismar:[51.5,9.38],'Homburg/Saar':[49.32,7.34],Ingolstadt:[48.76,11.43],Jülich:[50.92,6.36],Kaiserslautern:[49.44,7.77],Karlsruhe:[49.01,8.40],Kassel:[51.31,9.49],Kiel:[54.323,10.14],Kleinostheim:[50,9.06],Konstanz:[47.66,9.175],Korb:[48.84,9.36],Köln:[50.94,6.96],Lübeck:[53.87,10.69],Mainz:[50,8.27],Mannheim:[49.49,8.47],Marburg:[50.81,8.77],Münster:[51.96,7.63],Neubiberg:[48.077,11.66],Oberwolfach:[48.317,8.22],Paderborn:[51.72,8.75],Papenburg:[53.08,7.40],Reutlingen:[48.49,9.21],Roßleben:[51.30,11.435],Saarbrücken:[49.23,7],Schonach:[48.14,8.20],'Schwäbisch Gmünd':[48.80,9.80],Sindelfingen:[48.71,9.0],Torgelow:[53.57,12.78],Tübingen:[48.52,9.06],Ulm:[48.40,9.99],'Waldenburg (Sachsen)':[50.875,12.6],Welzheim:[48.874,9.635],Wetzlar:[50.56,8.50],Würzburg:[49.79,9.93],Nürnberg:[49.45,11.08],München:[48.137,11.575],'St. Ingbert':[49.28,7.115],Eckernförde:[54.47,9.84],Bremen:[53.08,8.80],Dortmund:[51.51,7.47],Essen:[51.46,7.01],Stuttgart:[48.78,9.18],Leipzig:[51.34,12.37],Rostock:[54.09,12.14],Oldenburg:[53.14,8.21],Osnabrück:[52.28,8.05],Magdeburg:[52.13,11.63],Erfurt:[50.98,11.03],Potsdam:[52.4,13.06],Schwerin:[53.63,11.415],Flensburg:[54.78,9.44],Bielefeld:[52.02,8.53],Göttingen:[51.53,9.94],Aachen:[50.78,6.08],Wiesbaden:[50.08,8.24],Bamberg:[49.89,10.89],Regensburg:[49.02,12.10],Passau:[48.57,13.46],Stralsund:[54.31,13.09],Halle:[51.48,11.97],Braunschweig:[52.27,10.52],Jena:[50.93,11.59]
+  };
+  const rad=Math.PI/180;
+  function distance([a,b],[c,d]){
+    return 12742*Math.asin(Math.sqrt(Math.sin((a-c)*rad/2)**2+Math.cos(a*rad)*Math.cos(c*rad)*Math.sin((b-d)*rad/2)**2));
+  }
+  function explore(){
+    const get=id=>document.getElementById(id);
+    const field=get('fach26'),query=get('query26'),mode=get('mode26'),map=get('map26'),city=get('city26'),km=get('km26'),list=get('list26'),status=document.querySelector('.results26 h2');
+    if(field.options.length){field.onchange();return;}
+    field.add(new Option('Alle Fächer',''));
+    for(const [k,v] of Object.entries(subjects).sort((a,b)=>a[1].localeCompare(b[1],'de')))field.add(new Option(v,k));
+    const subjectMatch=e=>!field.value||category[e.source]===field.value||(field.value==='umwelt'&&(e.source==='buw'||e.title.includes('Nachhaltigkeit')));
+    function show(e,where=e.place){
+      const box=node('article','entry26 fach-'+category[e.source]);
+      const link=node('a','',e.title+' ↗');link.href=sources[e.source];link.target='_blank';link.rel='noopener noreferrer';
+      const tag=node('span','fach fach-'+category[e.source],subjects[category[e.source]]);
+      box.append(tag,node('b','',e.date?format(e.date)+(e.end?' – '+format(e.end):''):e.period),link,node('p','',where+' · '+e.type+' · '+e.audience),node('p','',e.detail));
+      if(deadline(e))box.append(node('span','due26',deadline(e)));
+      box.append(actions(e));list.append(box);
+    }
+    if(query){
+      const params=new URLSearchParams(location.search);
+      query.value=params.get('q')||'';
+      if(params.get('modus')==='saved') mode.value='saved';
+      const normalize=x=>String(x).toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ß','ss');
+      function search(){
+        list.replaceChildren();
+        const words=normalize(query.value.trim()).split(/\s+/);
+        const matches=t=>words.every(w=>normalize(t).includes(w));
+        const hits=[...events,...openEvents].filter(e=>subjectMatch(e)&&(mode.value==='saved'?saved.has(key26(e)):(!e.date||last(e)>=current))&&(mode.value!=='due'||deadline(e))&&(mode.value!=='online'||e.place==='Online')&&matches([subjects[category[e.source]],e.title,e.detail,e.audience,e.place,e.type,e.period,e.date,sources[e.source]].join(' ')));
+        const orgs=mode.value?[]:directory26.filter(([k,name])=>(!field.value||k===field.value)&&matches(name+' '+subjects[k]));
+        status.textContent=hits.length+' '+(hits.length===1?'Termin':'Termine')+(orgs.length?' · '+orgs.length+(orgs.length===1?' Angebot':' Angebote'):'');
+        if(!hits.length&&!orgs.length)list.append(node('p','',mode.value==='saved'?'Keine passenden Favoriten. Wähle bei einem Termin „Merken“.':'Keine Treffer. Probiere einen anderen Begriff oder setze die Filter zurück.'));
+        if(orgs.length){
+          const details=node('details');details.open=!hits.length;
+          details.append(node('summary','',orgs.length+(orgs.length===1?' Angebot':' Angebote und Organisationen')));
+          for(const [k,name,url] of orgs){
+            const a=node('a','',name+' · '+subjects[k]+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';details.append(a);
+          }
+          list.append(details);
+        }
+        hits.forEach(e=>show(e));
+      }
+      field.onchange=mode.onchange=query.oninput=search;
+      get('reset26').onclick=()=>{query.value=field.value=mode.value='';search();};
+      search();return;
+    }
+    let pin=null,zoom=1,center=[360,475];
+    const project=([lat,lon])=>[(lon-5.3)*70,(55.45-lat)*111];
+    const invert=([x,y])=>[55.45-y/111,x/70+5.3];
+    for(const place of Object.keys(cities).sort((a,b)=>a.localeCompare(b,'de')))city.add(new Option(place,place));
+    const markers=get('markers26');
+    function svg(tag,props,parent=markers){
+      const el=document.createElementNS(map.namespaceURI,tag);
+      for(const [k,v] of Object.entries(props))el.setAttribute(k,v);
+      parent.append(el);return el;
+    }
+    function drawMap(){
+      const radius=pin?parseInt(km.value):0;
+      list.replaceChildren();markers.replaceChildren();
+      const sites=new Map(),hits=[];
+      for(const e of events){
+        if(!subjectMatch(e)||last(e)<current||deadline(e))continue;
+        const places=[e.place].flat().filter(p=>Object.hasOwn(cities,p)).map(p=>({p,d:pin?distance(pin,cities[p]):0})).filter(x=>!radius||x.d<=radius).sort((a,b)=>a.d-b.d);
+        if(!places.length)continue;
+        hits.push({e,...places[0],places});
+        for(const {p} of places){
+          if(!sites.has(p))sites.set(p,[]);
+          sites.get(p).push(e);
+        }
+      }
+      const label=city.value||(pin?pin.map(n=>n.toFixed(2)+'°').join(' / '):'Deutschland');
+      status.textContent=hits.length+(hits.length===1?' Event':' Events')+(radius?' im Umkreis von '+radius+' km':' deutschlandweit');
+      get('info26').textContent=label+' · '+hits.length+(hits.length===1?' Event':' Events');
+      if(!pin&&parseInt(km.value))get('info26').textContent='Jetzt einen Ort wählen oder antippen.';
+      if(!hits.length)list.append(node('p','','Keine Treffer. Vergrößere den Umkreis oder wähle ein anderes Fach.'));
+      hits.sort((a,b)=>a.d-b.d||a.e.date.localeCompare(b.e.date)).forEach(({e,p,d,places})=>show(e,pin?p+' · ca. '+Math.round(d)+' km':places.map(x=>x.p).join(', ')));
+      const w=720/zoom,h=950/zoom;
+      const x=Math.max(0,Math.min(720-w,center[0]-w/2)),y=Math.max(0,Math.min(950-h,center[1]-h/2));
+      map.setAttribute('viewBox',[x,y,w,h].join(' '));
+      const unit=w/Math.max(260,map.clientWidth);
+      if(pin){
+        const [cx,cy]=project(pin);
+        svg('ellipse',{cx,cy,rx:radius*70/(111.195*Math.cos(pin[0]*rad)),ry:radius*111/111.195,fill:'#51f4c025',stroke:'#65facc','stroke-width':2*unit,'stroke-dasharray':5*unit+' '+3*unit});
+      }
+      const clusters=[];
+      for(const [p,es] of sites){
+        const [cx,cy]=project(cities[p]);
+        let group=clusters.find(g=>Math.hypot(g.cx-cx,g.cy-cy)<unit*31);
+        if(!group){group={cx,cy,names:[],items:new Set()};clusters.push(group);}
+        group.names.push(p);es.forEach(e=>group.items.add(e));
+      }
+      const labels=[];
+      for(const [name,point] of Object.entries(cities)){
+        if(zoom<2&&!['Kiel','Hamburg','Berlin','Köln','Frankfurt am Main','München','Stuttgart','Leipzig','Dresden','Hannover','Bremen','Rostock'].includes(name))continue;
+        if(zoom>=2&&!sites.has(name))continue;
+        const [px,py]=project(point),txt=name.split(' am ')[0].split(' & ')[0],size=txt.length*3.4+3;
+        for(const offset of [24,-24,0]){
+          const tx=px,ty=py+offset*unit;
+          if(tx-size*unit<x||tx+size*unit>x+w||ty<y+12*unit||ty>y+h-12*unit)continue;
+          if(clusters.some(c=>Math.abs(tx-c.cx)<(size+14)*unit&&Math.abs(ty-c.cy)<21*unit)||labels.some(l=>Math.abs(l.tx-tx)<(l.size+size)*unit&&Math.abs(l.ty-ty)<15*unit))continue;
+          svg('text',{x:tx,y:ty+4*unit,'text-anchor':'middle','font-size':11*unit,fill:'#fff','font-weight':600,stroke:'#211633','stroke-width':3*unit,'paint-order':'stroke','pointer-events':'none'}).textContent=txt;
+          labels.push({tx,ty,size});break;
+        }
+      }
+      for(const {cx,cy,names,items} of clusters){
+        const title=names.join(', ')+' · '+items.size;
+        const multi=names.length>1;
+        const g=svg('g',{transform:'translate('+cx+' '+cy+') scale('+unit+')',role:'button',tabindex:'0','aria-label':title,class:'dot26'});
+        svg('title',{},g).textContent=title;
+        svg('circle',{r:13,fill:multi?'#d7c6ff':'#83e3ff',stroke:'#151127','stroke-width':2},g);
+        svg('text',{'text-anchor':'middle',y:4,fill:'#151127','font-size':12,'font-weight':800},g).textContent=items.size;
+        g.onclick=event=>{
+          event.stopPropagation();
+          if(multi&&zoom<12){center=[cx,cy];zoom=Math.min(12,zoom*2.5);drawMap();}
+          else {city.value=names[0];setPin(cities[names[0]]);}
+        };
+        g.onkeydown=ev=>{ev.stopPropagation();if(['Enter',' '].includes(ev.key)){ev.preventDefault();g.onclick(ev);}};
+      }
+      if(pin){
+        const [cx,cy]=project(pin);
+        const tag=svg('g',{transform:'translate('+cx+' '+cy+') scale('+unit+')','pointer-events':'none'});
+        svg('path',{d:'M0 0 Q-13 -16 -13 -24 A13 13 0 1 1 13 -24 Q13 -16 0 0Z',fill:'#ff729e',stroke:'white','stroke-width':1.7},tag);
+        svg('circle',{cx:0,cy:-24,r:4.7,fill:'white'},tag);
+      }
+    }
+    function setPin(p){
+      pin=p;center=project(p);if(!parseInt(km.value))km.value='50 km';
+      drawMap();
+    }
+    map.onclick=ev=>{
+      const pt=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(map.getScreenCTM().inverse());
+      city.value='';setPin(invert([pt.x,pt.y]));
+    };
+    map.onkeydown=ev=>{
+      const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[ev.key];
+      if(!delta)return;
+      ev.preventDefault();city.value='';
+      setPin(invert((pin?project(pin):center).map((v,i)=>Math.min(i?950:720,Math.max(0,v+delta[i]*10/zoom)))));
+    };
+    city.onchange=()=>{if(city.value)setPin(cities[city.value]);else reset();};
+    km.onchange=()=>{if(!parseInt(km.value)){reset();return;}drawMap();};
+    field.onchange=drawMap;
+    function reset(){pin=null;zoom=1;center=[360,475];km.value='0';city.value='';drawMap();}
+    get('reset26').onclick=()=>{field.value='';reset();};
+    document.querySelectorAll('.zoom26 button').forEach((btn,i)=>btn.onclick=()=>{zoom=Math.min(12,Math.max(1,zoom*(i?.5:2)));drawMap();});
+    let width=map.clientWidth;
+    new ResizeObserver(()=>{if(width!==map.clientWidth){width=map.clientWidth;drawMap();}}).observe(map);
+    drawMap();
+  }
+
+  const directory26 = [["begabt", "DEUTSCHE SCHÜLERAKADEMIE", "https://www.schuelerakademien.de/deutsche-schuelerakademie"], ["begabt", "ENRICHMENT", "https://enrichment.schleswig-holstein.de/content/index.php"], ["begabt", "Club der Ehemaligen", "https://www.cde-ev.de/"], ["begabt", "JUGENDBILDUNG IN GESELLSCHAFT UND WISSENSCHAFT", "https://jgw-ev.de/"], ["begabt", "JUNIORSTUDIUM", "https://de.wikipedia.org/wiki/Juniorstudium"], ["begabt", "MINT-EC", "https://www.begabungslotse.de/anbieter/mint-ec-nationale-excellence-schulnetzwerk"], ["biologie", "INTERNATIONAL YOUTH NEUROSCIENCE ASSOCIATION", "https://youthneuro.org"], ["biologie", "INTERNATIONALE BIOLOGIEOLYMPIADE", "https://www.scienceolympiaden.de/ibo"], ["biologie", "BUNDESPREIS ECODESIGN", "https://bundespreis-ecodesign.de/de"], ["biologie", "BUNDESUMWELTWETTBEWERB", "https://www.scienceolympiaden.de/buw"], ["biologie", "BIO-LOGISCH!", "https://www.bio-logisch-nrw.de/"], ["biologie", "INTERNATIONAL GENETICALLY ENGINEERED MACHINE", "https://competition.igem.org/"], ["chemie", "INTERNATIONALE CHEMIEOLYMPIADE", "https://www.scienceolympiaden.de/icho"], ["chemie", "GESELLSCHAFT DEUTSCHER CHEMIKER", "https://www.gdch.de/"], ["chemie", "FERIENPRAKTIKUM UHH", "https://www.chemie.uni-hamburg.de/studium/ferienkurse.html"], ["deutsch", "LÜBECKER JUGENDBUCHTAGE", "https://buecherpiraten.de/de/jugendbuchtage"], ["deutsch", "VORLESEWETTBEWERB", "https://www.vorlesewettbewerb.de/"], ["deutsch", "TREFFEN JUNGER AUTOR*INNEN", "https://www.berlinerfestspiele.de/treffen-junge-szene/treffen-junger-autorinnen"], ["geographie", "DIERCKE WISSEN", "https://diercke.de/wissen"], ["geographie", "GIS DAY", "https://www.gisday.com/en-us/overview"], ["geographie", "DEUTSCHER KONGRESS FÜR GEOGRAPHIE", "https://geographie.de/dkg27/"], ["geschichte", "GESCHICHTSWETTBEWERB DES BUNDESPRÄSIDENTEN", "https://koerber-stiftung.de/projekte/geschichtswettbewerb/"], ["informatik", "GIRLS CODE @ CAU KIEL", "https://www.uni-kiel.de/de/tf/detailansicht/news/girls-codecau-kiel"], ["informatik", "JUGENDWETTBEWERB INFORMATIK", "https://jwinf.de/"], ["informatik", "BUNDESWETTBEWERB INFORMATIK", "https://bwinf.de/bundeswettbewerb/"], ["informatik", "INTERNATIONALE INFORMATIKOLYMPIADE", "https://bwinf.de/olympiade/"], ["informatik", "BUNDESWETTBEWERB KÜNSTLICHE INTELLIGENZ", "https://www.bw-ki.de/"], ["informatik", "JUGEND HACKT", "https://jugendhackt.org/"], ["informatik", "FIRST ROBOTICS", "https://www.firstinspires.org/"], ["informatik", "GAUSS-WORKSHOPS", "https://www.gauss-centre.eu/trainingsworkshops"], ["informatik", "CODERDOJO", "https://www.coderdojo.de/"], ["informatik", "INFORMATIK-BIBER", "https://wettbewerb.informatik-biber.de/index.php?action=welcome"], ["informatik", "PAIR", "https://pair.camp/"], ["kunst", "DEUTSCHER JUGENDFOTOPREIS", "https://www.jugendfotopreis.de/home.html"], ["kunst", "YOUNGARTS", "https://youngarts.org/programs/"], ["kunst", "YOUNG ARTISTS AND AUTHORS SHOWCASE", "https://sistercities.org/what-we-do/programs/yaas/"], ["kunst", "INTERNATIONAL YOUTH COMPETITION", "https://internationalyouthcompetition.org/"], ["kunst", "JUGEND GESTALTET", "https://jugendgestaltet.de/"], ["kunst", "PROJEKTFABRIK SUMMERCAMP", "https://www.projektfabrik.org/index.php/summercamp-2025.html"], ["kunst", "INTERNATIONAL YOUTH MEDIA SUMMIT", "https://iyms.org/"], ["kunst", "JUGEND CREATIV", "https://www.jugendcreativ.de/Mitmachen/"], ["mathematik", "BUNDESWETTBEWERB MATHEMATIK", "https://www.mathe-wettbewerbe.de/bundeswettbewerb-mathematik"], ["mathematik", "INTERNATIONALE MATHEMATIK-OLYMPIADE", "https://www.imo-official.org/?language=de"], ["mathematik", "KÄNGURU-WETTBEWERB", "https://www.mathe-kaenguru.de"], ["mathematik", "MATHECLUB BONN", "https://www.mathematics.uni-bonn.de/de/outreach/fuer-schuelerinnen-und-lehrerinnen/bonner-matheclub"], ["mathematik", "MATHE IM ADVENT", "https://www.mathe-im-advent.de/de/"], ["mathematik", "INTERNATIONAL YOUTH MATH CHALLENGE", "https://iymc.info/de/"], ["mathematik", "EUROPEAN SUMMER PROGRAM IN RATIONALITY", "https://espr.camp/"], ["mathematik", "MATHEMATIK-OLYMPIADE", "https://www.mathe-wettbewerbe.de/mathematik-olympiade"], ["mathematik", "MATHE HOCH SH", "https://www.mathe-sh.de/"], ["mathematik", "TAG DER MATHEMATIK", "https://zfm.education/tdm/"], ["mathematik", "EUROPEAN GIRLS’ MATHEMATICAL OLYMPIAD", "https://www.egmo.org/egmos/egmo16/"], ["mathematik", "COMAP · MCM & ICM", "https://www.contest.comap.com/undergraduate/contests/mcm/instructions.php"], ["mathematik", "INTERNATIONAL MATHEMATICS COMPETITION", "https://www.imc-math.org.uk/?item=info&year=2027"], ["mathematik", "KONFERENZ DER MATHEMATIKFACHSCHAFTEN", "https://die-koma.org/"], ["mathematik", "DMV-STUDIERENDENKONFERENZ", "https://www.mathematik.de/stukon"], ["musik", "JUGEND MUSIZIERT", "https://www.jugend-musiziert.org/"], ["musik", "JUGEND KOMPONIERT", "https://www.jugend-komponiert.org/jugend-komponiert/bundeswettbewerb-jugend-komponiert"], ["musik", "BUNDESWETTBEWERB GESANG", "https://www.bwgesang.de/mc/"], ["musik", "GLOBAL YOUNG MUSICIANS COMPETITION", "https://young-musicians.online/"], ["musik", "INTERNATIONAL YOUTH MUSIC COMPETITION", "https://www.internationalyouthmusiccompetitions.org/"], ["musik", "PODIUM JAZZ.POP.ROCK", "https://musikderjugend.at/podium-jazzpoprock"], ["musik", "JUGEND JAZZT", "https://www.jugendjazzt.eu/startseite"], ["musik", "ROCK UND POP SCHULE KIEL", "https://www.rockpopschule.de/"], ["philosophie", "INTERNATIONAL PHILOSOPHY OLYMPIAD", "http://www.philosophy-olympiad.org/"], ["philosophie", "ESSAYWETTBEWERB DER DGPhil", "https://phil-essay.de/"], ["physik", "jDPG · MAFIHE", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "jDPG · PSSF", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "ICPS · INTERNATIONAL CONFERENCE OF PHYSICS STUDENTS", "https://iaps.info/events/icps/"], ["physik", "GIPE · GERMAN ITALIAN PHYSICS EXCHANGE", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "DOPPLERS", "https://www.dpg-physik.de/veranstaltungen/2027/dopplers-2027"], ["physik", "BEAMLINE FOR SCHOOLS", "https://beamlineforschools.cern/"], ["physik", "INTERNATIONAL OLYMPIAD OF ASTRONOMY AND ASTROPHYSICS", "https://ioaa-germany.de/"], ["physik", "INTERNATIONALE PHYSIKOLYMPIADE", "https://www.scienceolympiaden.de/ipho"], ["physik", "GERMAN YOUNG PHYSICISTS TOURNAMENT", "https://www.gypt.org/wettbewerb.html"], ["physik", "PHYSICS CUP", "https://physicscup.ee/"], ["physik", "HIGHLIGHTS DER PHYSIK", "https://www.highlights-physik.de/"], ["physik", "PHYSIK-MARATHON", "https://physikmarathon.de/"], ["physik", "PHYSICS BRAWL", "https://physicsbrawl.org/"], ["physik", "DEUTSCHE PHYSIKALISCHE GESELLSCHAFT", "https://www.dpg-physik.de/"], ["physik", "SATURDAY MORNING PHYSICS", "https://www.uni-kiel.de/de/detailansicht/news/saturday-morning-physics-1"], ["physik", "VEGA", "https://vega-astro.de/"], ["physik", "INTERNATIONAL ASSOCIATION OF PHYSICS STUDENTS (IAPS)", "https://iaps.info/"], ["physik", "STUDENT SOLVAY EDUCATION PROGRAM CERN", "https://solvay-education-programme.web.cern.ch/student-camps"], ["physik", "ORPHEUS · PHYSIKSEMINARE", "https://www.orpheus-verein.de/de/anmeldung/index/"], ["physik", "JUNGE DEUTSCHE PHYSIKALISCHE GESELLSCHAFT", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg"], ["physik", "ELB-AKADEMIE", "https://www.desy.de/schule/schuelerlabore/standort_hamburg/elb_akademie"], ["physik", "JULAB · SUPRALEITUNG", "https://buchungjulab.fz-juelich.de/de/index/thema/supraleitung10.htm"], ["physik", "ESA · GEANT4 SPACE USERS WORKSHOP", "https://indico.esa.int/event/699/overview"], ["politik", "EUROPEAN YOUTH PARLIAMENT", "https://eyp.de/"], ["politik", "JUGEND DEBATTIERT", "https://www.jugend-debattiert.de/"], ["politik", "PLANSPIEL BÖRSE", "https://www.planspiel-boerse.de/"], ["politik", "SCHÜLERWETTBEWERB DER bpb", "https://www.bpb.de/lernen/angebote/schuelerwettbewerb/"], ["psychologie", "DIDACTA", "https://www.didacta-hannover.de/"], ["psychologie", "DGVT-KONGRESS", "https://www.dgvt-kongress.de/"], ["psychologie", "BE-IN PSYCHOLOGIE!", "https://www.bdp-verband.de/be-in"], ["recht", "JESSUP MOOT COURT", "https://www.jura.fu-berlin.de/fachbereich/einrichtungen/oeffentliches-recht/lehrende/kriegerh/Jessup-2027/index.html"], ["recht", "FAKULTÄTSKARRIERETAG JURA", "https://iqb.de/events/jurakarriere/"], ["sport", "JUGEND TRAINIERT FÜR OLYMPIA & PARALYMPICS", "https://www.jugendtrainiert.com/"], ["sport", "DEUTSCHE HOCHSCHULMEISTERSCHAFTEN", "https://www.adh.de/wettkampf/national/"], ["sport", "ALLGEMEINER DEUTSCHER HOCHSCHULSPORTVERBAND", "https://www.adh.de/"], ["sprachen", "THE BIG CHALLENGE", "https://www.thebigchallenge.com/de"], ["sprachen", "INTERNET-TEAMWETTBEWERB FRANZÖSISCH", "https://www.institutfrancais.de/de/bildung/lehrprojekte/alle-unsere-lehrprojekte/internet-teamwettbewerb"], ["sprachen", "DEUTSCH-FRANZÖSISCHES JUGENDWERK", "https://www.dfjw.org/"], ["sprachen", "BUNDESWETTBEWERB FREMDSPRACHEN", "https://www.bundeswettbewerb-fremdsprachen.de"], ["sprachen", "DEUTSCHE LINGUISTIK-OLYMPIADE", "https://linguistikolympiade.de"], ["sprachen", "INTERNATIONAL LINGUISTICS CHALLENGE", "https://lingchallenge.org/en/index"], ["sprachen", "INTERNATIONAL LINGUISTICS OLYMPIAD", "https://ioling.org/index.html"], ["sprachen", "SPRACHZERTIFIKATE", "https://www.europaeischer-referenzrahmen.de/sprachzertifikate.php"], ["technik", "ROBOCUP", "https://2027.robocup.org/de/"], ["technik", "WORLD ROBOT OLYMPIAD", "https://www.worldrobotolympiad.de/"], ["theater", "BUNDESFESTIVAL JUNGER FILM", "https://junger-film.de/"], ["theater", "SCHULTHEATER DER LÄNDER", "https://schul.theater/"], ["umwelt", "DEUTSCHER JUGEND-NATURSCHUTZPREIS", "https://www.bfn.de/deutscher-jugend-naturschutzpreis"], ["umwelt", "MEERESWETTBEWERB", "https://www.meeresstiftung.de/meereswettbewerb"], ["umwelt", "BUNDESUMWELTWETTBEWERB", "https://www.scienceolympiaden.de/buw/termine/teilnahmeschluss"], ["wissenschaften", "INTERNATIONALE JUNIORSCIENCEOLYMPIADE", "https://www.scienceolympiaden.de/ijso"], ["wissenschaften", "EUROPEAN OLYMPIAD OF EXPERIMENTAL SCIENCE", "https://www.scienceolympiaden.de/eoes"], ["wissenschaften", "JUGEND FORSCHT", "https://www.jugend-forscht.de"], ["wissenschaften", "EUROPEAN UNION CONTEST FOR YOUNG SCIENTISTS", "https://www.eucys2025.eu/en/"], ["wissenschaften", "DEUTSCHES JUNGFORSCHERNETZWERK", "https://www.juforum.de"], ["wissenschaften", "PINT OF SCIENCE", "https://pintofscience.de"], ["wissenschaften", "SCIENCECOLLEGE", "https://sciencecollege.de/"]];
   if (strip) setup();
   refresh();
   setInterval(refresh,60000);

@@ -1736,3 +1736,83 @@ main:has(.subject-strip) .grid .btn:hover {background:#583498}
 .announced a:hover {border-color:var(--fachfarbe)}
 .announced strong {font-size:1rem;color:var(--text)}
 .announced span:nth-child(2) {color:var(--fachfarbe)}
+
+.fach-technik {--fachfarbe:#81dcfa;--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1ib3QiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik0xMiA4VjRIOCIgLz4KICA8cmVjdCB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHg9IjQiIHk9IjgiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik0yIDE0aDIiIC8+CiAgPHBhdGggZD0iTTIwIDE0aDIiIC8+CiAgPHBhdGggZD0iTTE1IDEzdjIiIC8+CiAgPHBhdGggZD0iTTkgMTN2MiIgLz4KPC9zdmc+Cg==")}
+
+.fach-psychologie {--fachfarbe:#f2aace;--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1icmFpbiIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0iTTEyIDE4VjUiIC8+CiAgPHBhdGggZD0iTTE1IDEzYTQuMTcgNC4xNyAwIDAgMS0zLTQgNC4xNyA0LjE3IDAgMCAxLTMgNCIgLz4KICA8cGF0aCBkPSJNMTcuNzA3IDYuMjk0QTMgMyAwIDEgMCAxMiA1YTMgMyAwIDEgMC01LjcwNyAxLjI5NCIgLz4KICA8cGF0aCBkPSJNMTcuOTk2IDUuMTI1YTQgNCAwIDAgMSAyLjUyNiA1Ljc3IiAvPgogIDxwYXRoIGQ9Ik0xOCAxOGE0IDQgMCAwIDAgMi03LjQ2NSIgLz4KICA8cGF0aCBkPSJNMTkuOTY3IDE3LjQ4MmE0IDQgMCAxIDEtNy45NjcuNTE3IDQgNCAwIDEgMS03Ljk2Ny0uNTE3IiAvPgogIDxwYXRoIGQ9Ik02IDE4YTQgNCAwIDAgMS0yLTcuNDY1IiAvPgogIDxwYXRoIGQ9Ik02LjAwNCA1LjEyNWE0IDQgMCAwIDAtMi41MjYgNS43NyIgLz4KPC9zdmc+Cg==")}
+
+.fach-theater {--fachfarbe:#ffb888;--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1kcmFtYSIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0iTTEwIDExaC4wMSIgLz4KICA8cGF0aCBkPSJNMTQgNmguMDEiIC8+CiAgPHBhdGggZD0iTTE4IDZoLjAxIiAvPgogIDxwYXRoIGQ9Ik02LjUgMTMuMWguMDEiIC8+CiAgPHBhdGggZD0iTTIyIDVjMCA5LTQgMTItNiAxMnMtNi0zLTYtMTJxMC0zIDYtM2M2IDAgNiAxIDYgMyIgLz4KICA8cGF0aCBkPSJNMTcuNCA5LjljLS44LjgtMiAuOC0yLjggMCIgLz4KICA8cGF0aCBkPSJNMTAuMSA3LjFDOSA3LjIgNy43IDcuNyA2IDguNmMtMy41IDItNC43IDMuOS0zLjcgNS42IDQuNSA3LjggOS41IDguNCAxMS4yIDcuNC45LS41IDEuOS0yLjEgMS45LTQuNyIgLz4KICA8cGF0aCBkPSJNOS4xIDE2LjVjLjMtMS4xIDEuNC0xLjcgMi40LTEuNCIgLz4KPC9zdmc+Cg==")}
+
+.fach-umwelt {--fachfarbe:#91eabc;--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1sZWFmIgogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEgMjBhMTAgMTAgMCAwIDAgMTAtMTAgMjUuOSAyNS45IDAgMCAwLTEuMDQtNy4yODEgMSAxIDAgMCAwLTEuNzU1LS4zMjVDMTUuODMzIDUuNSAxMyA1LjUgOS44IDYuMUE3IDcgMCAwIDAgMTEgMjAiIC8+CiAgPHBhdGggZD0iTTIgMjFhNSA1IDAgMCAxIDIuOTExLTQuNTQ0QzcuNjEzIDE1LjIxMiA4LjM1MSAxNS4yNCAxMSAxMyIgLz4KPC9zdmc+Cg==")}
+
+.fach-recht {--fachfarbe:#ffd776;--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zY2FsZSIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0iTTEyIDN2MTgiIC8+CiAgPHBhdGggZD0ibTE5IDggMyA4YTUgNSAwIDAgMS02IDB6VjciIC8+CiAgPHBhdGggZD0iTTMgN2gxYTE3IDE3IDAgMCAwIDgtMiAxNyAxNyAwIDAgMCA4IDJoMSIgLz4KICA8cGF0aCBkPSJtNSA4IDMgOGE1IDUgMCAwIDEtNiAwelY3IiAvPgogIDxwYXRoIGQ9Ik03IDIxaDEwIiAvPgo8L3N2Zz4K")}
+
+/* Navigation, Terminsuche und Karte */
+@media(min-width:769px){
+ header.nav-wrap .nav{display:flex!important;justify-content:space-between!important;align-items:center!important;padding:20px!important;gap:12px}
+ header.nav-wrap .nav .authors,header.nav-wrap .nav .brand,header.nav-wrap .nav .nav-links{position:static!important;transform:none!important;margin:0!important;white-space:nowrap;gap:8px!important}
+ header.nav-wrap .nav .nav-links a{padding:9px 13px;font-size:.9rem}
+}
+@media(min-width:769px) and (max-width:1280px){header.nav-wrap .nav .authors{display:none!important}}
+@media(min-width:769px) and (max-width:940px){header.nav-wrap .nav .nav-links a{padding:8px;font-size:.8rem}header.nav-wrap .nav .brand{font-size:1rem!important}}
+header.nav-wrap .nav-links a[aria-current]{background:#7047c8;box-shadow:inset 0 0 0 1px #d2baff}
+.ex26{max-width:1170px;width:94%;margin:32px auto 60px;line-height:1.55;color:#cfc8e3}
+.ex26 h1,.ex26 h2{color:#f5efff;letter-spacing:-.025em;line-height:1.15;margin:0 0 12px}
+.ex26 h1{font-size:clamp(1.6rem,4vw,2.7rem);overflow-wrap:anywhere}
+.ex26 p{margin:8px 0 16px}
+.ex26 a,.cal26 a{color:#9fe7ff}
+.ex26 :is(input,textarea,select,button),.cal26 :is(a,button),.actions26 button{color:#f6f1ff;background:#211934;border:1px solid #554174;border-radius:12px;padding:11px 14px;font:inherit;line-height:1.3;min-width:0;cursor:pointer}
+.ex26 :is(button:hover,summary:hover),.cal26 :is(a,button):hover,.actions26 button:hover{background:#483370}
+.ex26 :is(input,textarea,select){width:100%;margin-top:5px;font-weight:450;font-size:1rem}
+.ex26 label{display:block;color:#d4c7f1;font-size:.86rem;font-weight:650;min-width:0}
+#fields26{display:grid;grid-template-columns:1fr 1fr 1fr auto;align-items:end;gap:12px;margin:20px 0}
+#reset26,#suggest26 button{background:#6633c4;font-weight:650}
+#suggest26{max-width:660px}
+#suggest26 label{margin-bottom:14px}
+.layout26{display:grid;grid-template-columns:1.12fr 1fr;gap:20px}
+.atlas26,.results26,.entry26,.cal26{min-width:0;background:#171125;border:1px solid #41305d;border-radius:20px;padding:18px}
+.atlas26{position:relative;background:radial-gradient(ellipse at center,#281d45,#100c1e);padding:4px;overflow:hidden}
+#map26{display:block;width:100%;height:auto;cursor:crosshair;outline-offset:-4px;background-image:radial-gradient(#aa91dd25 1px,transparent 1px);background-size:22px 22px}
+.dot26{cursor:pointer}
+.dot26:is(:hover,:focus) circle{fill:white;stroke:#ae76ff;stroke-width:3}
+.zoom26{position:absolute;top:14px;left:14px;display:grid;gap:5px}
+.zoom26 button{font-size:1.35rem;line-height:1;padding:9px;width:42px}
+#info26{text-align:center;color:#8ff0d7;margin:5px;font-weight:600;font-size:.89rem}
+.results26{display:flex;flex-direction:column;gap:8px}
+.results26 h2{font-size:1.25rem}
+#list26{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;align-items:start}
+.layout26 #list26{grid-template-columns:1fr;height:0;flex:1;overflow:auto;align-content:start;padding-right:6px;scrollbar-color:#7757ab #1d152c}
+.layout26 .results26{min-height:0}
+.entry26{background:linear-gradient(140deg,#271e3e,#1c162e);padding:15px;overflow-wrap:anywhere;border-radius:15px}
+.entry26 .fach,.entry26 b{display:inline-flex;font-size:.81rem;margin-right:10px;color:var(--fachfarbe);align-items:center;gap:5px}
+.entry26 b{color:#e2dcee}
+.entry26>a{display:block;color:#fff;text-decoration:none;font-size:1.08rem;font-weight:750;margin:7px 0}
+.entry26>a:hover{text-decoration:underline}
+.entry26 p{font-size:.87rem;line-height:1.45;margin:6px 0}
+.actions26{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.actions26 button,.ex26 .actions26 button,.turn .actions26 a{display:inline-block;font-size:.78rem;line-height:1.3;flex:none;border:1px solid #544473;border-radius:9px;padding:7px 9px;color:#dfd3f6;background:#221a34;text-decoration:none;box-shadow:none}
+.actions26 button[aria-pressed=true]{color:#ffdc81;border-color:#96714a}
+.due26{display:inline-block;font-size:.81rem;font-weight:650;color:#ffcd8d}
+.cal26{max-width:min(430px,94vw);color:white;line-height:1.5}
+.cal26::backdrop{background:#080310cc}
+.cal26 :is(a,button){display:block;text-decoration:none;margin-top:10px;text-align:center;width:100%}
+#list26 details{grid-column:1/-1}
+#list26 summary{cursor:pointer;padding:9px;color:#d4b8ff}
+#list26 details a{display:block;padding:10px;border-bottom:1px solid #443163;overflow-wrap:anywhere}
+@media(max-width:850px){
+ #fields26{grid-template-columns:1fr 1fr}
+ .layout26{grid-template-columns:1fr}
+ .atlas26{width:100%;max-width:490px;justify-self:center}
+ .layout26 #list26{height:auto;overflow:visible}
+ .results26{padding:10px}
+ .ex26 :is(input,select,button){padding:10px 6px}
+ .ex26{margin-top:20px}
+}
+@media(max-width:460px){#query26{font-size:16px}#fields26:has(#query26){grid-template-columns:1fr}}
+.fach-grid .subject-link h3 span:last-child{overflow-wrap:anywhere}
+.subject-strip~.page,.entry26{min-width:0}
+.title{overflow-wrap:anywhere}
+.turn .actions26 button,.turn .actions26 a{font-size:.76rem;padding:6px}
+#info26{position:absolute;right:9px;top:7px;max-width:75%;border-radius:8px;padding:4px 8px;background:#100b20dd;font-size:.78rem;pointer-events:none}
+#map26{padding-top:0}
+@media(max-width:768px){.atlas26{padding-top:39px}.zoom26{top:48px}}

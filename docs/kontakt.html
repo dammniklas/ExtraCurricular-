@@ -9,7 +9,7 @@
   <meta name="description" content="Du möchtest eine Veranstaltung vorschlagen, eine Frage stellen oder eine Korrektur melden? Hier erreichst du das Team von ExtraCurricular.">
   <link rel="canonical" href="https://www.extra-curricular.de/kontakt.html">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=25" />
+  <link rel="stylesheet" href="style.css?v=26" />
 </head>
 
 <body>
@@ -28,7 +28,9 @@
     <div class="nav-links" id="navLinks">
       <a href="index.html">Startseite</a>
       <a href="uebersicht.html">Übersicht</a>
-      <a href="kontakt.html">Kontakt</a>
+      <a href="karte.html">Deutschlandkarte</a>
+      <a href="suche.html">Suche</a>
+      <a aria-current="page" href="kontakt.html">Kontakt</a>
     </div>
   </nav>
 </header>
@@ -54,28 +56,26 @@
             <!--<li>(Telefon)</li>--> <br>
             <li>Adresse: JMS, Sauerstraße 16, 24340 Eckernförde</li>
           </ul> <br>
-           <!--
-          <p><s>Oder nutze einfach das folgende Formular:</s></p>
-          <p>(Wir hatten noch keine Zeit, die Funktion zu programmieren)
-            -->
-
-          <!-- <form action="#" method="post">
-            <label for="name">Name:</label><br>
-            <input type="text" id="name" name="name" required><br><br>
-
-            <label for="email">E-Mail:</label><br>
-            <input type="email" id="email" name="email" required><br><br>
-
-            <label for="nachricht">Nachricht:</label><br>
-            <textarea id="nachricht" name="nachricht" rows="5" required></textarea><br><br>
-
-            <button type="submit" class="btn">Senden</button>
-          </form>
-        </div>
-      </div>
-    </section> -->
-
-  </main>
+</div></div></section>
+<form class="ex26" id="suggest26">
+<h2>Veranstaltung vorschlagen</h2>
+<p>Wir prüfen deinen Vorschlag vor der Veröffentlichung. Das Formular öffnet dein E-Mail-Programm. Erst dort verschickst du die Nachricht.</p>
+<label>Titel<input name="Titel" required maxlength="100"></label>
+<label>Termin oder Zeitraum<input name="Termin" required maxlength="80"></label>
+<label>Ort oder online<input name="Ort" required maxlength="80"></label>
+<label>Fach und Zielgruppe<input name="Zielgruppe" required maxlength="100"></label>
+<label>Offizielle Website<input type="url" pattern="https?://.+" name="Quelle" required maxlength="400" placeholder="https://…"></label>
+<button>E-Mail vorbereiten</button>
+<textarea aria-label="Vorschlag zum Kopieren" rows="7" hidden readonly></textarea>
+</form>
+<script>
+document.querySelector('#suggest26').onsubmit=function(event){
+ event.preventDefault();
+ const body=Array.from(new FormData(this),pair=>pair.join(' – ')).join('\n');
+ const copy=this.querySelector('textarea');copy.hidden=false;copy.value=body;
+ location.href='mailto:niklaskdamm@icloud.com?subject=Veranstaltungsvorschlag&body='+encodeURIComponent(body);
+};
+</script></main>
 
   <footer>
     @ExtraCurricular <span id="y">2026</span>. Alle Rechte vorbehalten. <a href="impressum.html">Impressum</a>
