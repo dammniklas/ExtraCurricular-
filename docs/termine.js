@@ -215,15 +215,76 @@
     strip.hidden = false;
   }
   if (strip) setUpStrip();
+  // Nur Wiederholungen bündeln. Runden und Fristen bleiben eigene Einträge.
+  const series = new Set(['ATLAS-Masterclass', 'JuLab · Supraleitung', 'DPG-Laborbesichtigung']);
+  function groupedEvents(today) {
+    const groups = new Map(), result = [];
+    for (const event of events) {
+      const [date, title, , source] = event;
+      if (category[source] !== 'physik' || !series.has(title)) {
+        result.push(event);
+        continue;
+      }
+      const key = title + date.slice(0,4);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(event);
+    }
+    for (const rows of groups.values()) {
+      const next = rows.find(e => (e[4] || e[0]) >= today) || rows[rows.length-1];
+      const entry = next.slice();
+      if (rows.length > 1) entry[5] = rows;
+      result.push(entry);
+    }
+    return result.sort((a,b) => a[0].localeCompare(b[0]));
+  }
+
+  function addChoices(li, rows, today) {
+    const button = document.createElement('button');
+    const count = new Set(rows.map(e => e[0])).size;
+    button.textContent = count === 1 ? 'Alle Standorte (' + rows.length + ')' : 'Alle Termine (' + rows.length + ')';
+    button.setAttribute('aria-haspopup','dialog');
+    button.style.cssText = 'background:none;border:0;color:var(--fachfarbe,#98e4ff);font:inherit;font-size:.81rem;padding:5px 8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px';
+    button.onclick = () => {
+      const panel = document.createElement('dialog');
+      panel.style.cssText = 'background:#181128;color:#eeeaff;border:1px solid #69548c;border-radius:18px;width:min(92vw,480px);max-height:80dvh;padding:18px;box-shadow:0 0 0 100vmax #05020cba';
+      panel.setAttribute('aria-label',rows[0][1]);
+      const close = document.createElement('button');
+      close.textContent = 'Schließen';
+      close.className = 'btn';
+      close.style.cssText = 'float:right;cursor:pointer;padding:7px 10px';
+      close.onclick = () => panel.close();
+      const heading = document.createElement('h2');
+      heading.textContent = rows[0][1];
+      heading.style.cssText = 'font-size:1.05rem;margin:5px 0 20px;overflow-wrap:anywhere';
+      panel.append(close,heading);
+      for (const [date,,detail,source,end] of rows) {
+        const link = document.createElement('a');
+        link.href = sources[source];
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.style.cssText = 'clear:both;display:block;padding:12px 4px;color:#eeeaff;border-top:1px solid #453657;text-decoration:none';
+        const label = document.createElement('strong');
+        label.style.cssText = 'display:block;color:#86e1ff;font-size:.87rem;margin-bottom:4px';
+        label.textContent = date.split('-').reverse().join('.') + ((end || date) < today ? ' · Vorbei' : date === today ? ' · Heute' : '');
+        link.append(label, detail + ' ↗');
+        panel.append(link);
+      }
+      panel.onclose = () => panel.remove();
+      document.body.append(panel);
+      panel.showModal();
+    };
+    li.append(button);
+  }
   let current;
   function refresh() {
     const today = berlin.format(new Date());
     if (current === today) return;
     current = today;
+    const visible = groupedEvents(today);
     function render(id, rows) {
       const list = document.getElementById(id);
       list.replaceChildren();
-      for (const [date,title,detail,source,end] of (strip ? rows : rows.slice(0,5))) {
+      for (const [date,title,detail,source,end,choices] of (strip ? rows : rows.slice(0,5))) {
         const li = document.createElement('li');
         const a = document.createElement('a');
         a.href = sources[source];
@@ -254,12 +315,17 @@
         note.textContent = detail;
         a.append(row,name,note);
         li.append(a);
+        if (choices) {
+          a.style.height = 'auto';
+          if (title === 'ATLAS-Masterclass') note.textContent = 'Dresden und Mainz';
+          addChoices(li, choices, today);
+        }
         list.append(li);
       }
       if (!rows.length) list.textContent = 'Noch keine Termine verfügbar.';
     }
     if (strip) {
-      const local = events.filter(e => category[e[3]] === strip.dataset.subject);
+      const local = visible.filter(e => category[e[3]] === strip.dataset.subject);
       const isPast = e => (e[4] || e[0]) < today;
       render('termine', [...local.filter(isPast), ...local.filter(e => !isPast(e))]);
       const list = strip.querySelector('ol');
@@ -283,8 +349,8 @@
       list.dispatchEvent(new Event('scroll'));
       return;
     }
-    render('past', events.filter(e => (e[4] || e[0]) < today).sort((a,b) => (b[4] || b[0]).localeCompare(a[4] || a[0])));
-    render('next', events.filter(e => (e[4] || e[0]) >= today));
+    render('past', visible.filter(e => (e[4] || e[0]) < today).sort((a,b) => (b[4] || b[0]).localeCompare(a[4] || a[0])));
+    render('next', visible.filter(e => (e[4] || e[0]) >= today));
   }
   refresh();
   document.getElementById('y').textContent = current.slice(0,4);
