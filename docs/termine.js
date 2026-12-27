@@ -3,10 +3,11 @@
   const subjects = {
     physik:'Physik', mathematik:'Mathematik', philosophie:'Philosophie',
     geschichte:'Geschichte', politik:'Politik', chemie:'Chemie', informatik:'Informatik',
-    musik:'Musik', begabt:'Begabtenstiftungen', sprachen:'Sprachen', biologie:'Biologie',
+    musik:'Musik', begabt:'Begabtenförderung', sprachen:'Sprachen', biologie:'Biologie',
     geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
   };
   const category = {
+    gis:'geographie', dsa26:'begabt',
     boerse:'politik', akademie:'begabt', diercke:'geographie', dkg:'geographie',
     kreativ:'kunst', winter:'philosophie', bonn:'musik', team:'sprachen', historisch:'geschichte',
     dopplers:'physik', ipho:'physik', ibo:'biologie', icho:'chemie', ijso:'wissenschaften',
@@ -14,6 +15,8 @@
     essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
   };
   const sources = {
+    gis:'https://www.gisday.com/en-us/overview',
+    dsa26:'https://www.schuelerakademien.de/fileadmin/Akademien/DSA/Ausschreibung/DSA_Flyer_2026.pdf#page=2',
     boerse:'https://www.planspiel-boerse.de/2026-start.html',
     akademie:'https://www.schuelerakademien.de/deutsche-schuelerakademie',
     diercke:'https://diercke.de/wissen',
@@ -39,6 +42,12 @@
   };
   // Start, Titel, Kurztext, Quelle, optional letzter Veranstaltungstag (inklusive).
   const events = [
+    ['2026-07-09','Deutsche SchülerAkademie','Roßleben','dsa26','2026-07-25'],
+    ['2026-08-16','QuantenAkademie','Jülich','dsa26','2026-08-31'],
+    ['2026-08-18','JGW-SchülerAkademie','Papenburg 2','dsa26','2026-08-30'],
+    ['2026-10-06','Bundeswettbewerb Fremdsprachen','Anmeldeschluss für SOLO, SOLO Plus und TEAM Schule','bwfs'],
+    ['2026-11-18','GIS Day','Aktionstag für Geographie und Karten','gis'],
+    ['2027-01-14','Bundeswettbewerb Fremdsprachen','SOLO · Einsendeschluss','bwfs'],
     ['2026-09-01','Geschichtswettbewerb des Bundespräsidenten','Start der 30. Runde','historisch'],
     ['2026-10-01','jugend creativ','Start der 57. Wettbewerbsrunde','kreativ'],
     ['2026-10-01','Planspiel Börse','Spielstart','boerse'],
@@ -101,13 +110,29 @@
   ].sort((a,b) => a[0].localeCompare(b[0]));
   const berlin = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Berlin'});
   const strip = document.querySelector('.subject-strip');
+  function showNow() {
+    const list = strip.querySelector('ol');
+    const marker = list.querySelector('.now-edge');
+    if (!marker) return;
+    const step = list.children[1]?.offsetLeft - list.children[0].offsetLeft || 0;
+    const position = marker.offsetLeft - list.firstElementChild.offsetLeft;
+    const slots = step ? Math.round(list.clientWidth / step) : 1;
+    list.scrollTo({left:Math.max(0,position - Math.floor(slots/2)*step),behavior:'instant'});
+  }
   function setUpStrip() {
     const list = strip.querySelector('ol');
     const [back, forward] = strip.querySelectorAll('button');
+    const reset = document.createElement('button');
+    reset.className = 'jump-now';
+    reset.type = 'button';
+    reset.textContent = '↺ Jetzt';
+    reset.setAttribute('aria-label','Zur Gegenwart springen');
+    reset.onclick = showNow;
+    strip.querySelector('.strip-head h2').after(reset);
     function sync() {
       back.disabled = list.scrollLeft <= 2;
       forward.disabled = list.scrollWidth - list.clientWidth - list.scrollLeft <= 2;
-      strip.querySelector('.strip-nav').hidden = list.scrollWidth <= list.clientWidth + 2;
+      reset.hidden = strip.querySelector('.strip-nav').hidden = list.scrollWidth <= list.clientWidth + 2;
     }
     function slide(direction) {
       const step = list.children[1].offsetLeft - list.children[0].offsetLeft;
@@ -116,7 +141,7 @@
     back.onclick = () => slide(-1);
     forward.onclick = () => slide(1);
     list.addEventListener('scroll',sync,{passive:true});
-    new ResizeObserver(sync).observe(list);
+    new ResizeObserver(() => { showNow(); sync(); }).observe(list);
     strip.hidden = false;
   }
   if (strip) setUpStrip();
@@ -128,7 +153,7 @@
     function render(id, rows) {
       const list = document.getElementById(id);
       list.replaceChildren();
-      for (const [date,title,detail,source,end] of (strip ? rows : rows.slice(0,15))) {
+      for (const [date,title,detail,source,end] of (strip ? rows : rows.slice(0,5))) {
         const li = document.createElement('li');
         const a = document.createElement('a');
         a.href = sources[source];
@@ -165,10 +190,26 @@
     }
     if (strip) {
       const local = events.filter(e => category[e[3]] === strip.dataset.subject);
-      render('termine', local);
+      const isPast = e => (e[4] || e[0]) < today;
+      render('termine', [...local.filter(isPast), ...local.filter(e => !isPast(e))]);
       const list = strip.querySelector('ol');
-      const first = list.querySelector('li:not(.finished)') || list.lastElementChild;
-      if (first) list.scrollLeft = first.offsetLeft - list.firstElementChild.offsetLeft;
+      let first = list.querySelector('li:not(.finished)');
+      if (!first && local.length) {
+        first = document.createElement('li');
+        first.className = 'empty-next';
+        first.textContent = 'Noch keine weiteren Termine angekündigt.';
+        list.append(first);
+      }
+      if (first) {
+        first.classList.add('now-edge');
+        const pin = document.createElement('time');
+        pin.dateTime = today;
+        pin.className = 'today-pin';
+        pin.setAttribute('aria-current','date');
+        pin.textContent = 'Jetzt · ' + today.split('-').reverse().join('.');
+        first.prepend(pin);
+        showNow();
+      }
       list.dispatchEvent(new Event('scroll'));
       return;
     }

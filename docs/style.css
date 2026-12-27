@@ -1511,3 +1511,33 @@ SOFTWARE.
  main:has(.subject-strip) .hero .title {overflow-wrap:anywhere;font-size:clamp(23px,6.6vw,36px)}
  main:has(.subject-strip) .grid {grid-template-columns:1fr}
 }
+
+/* Die Gegenwart liegt zwischen abgeschlossenen und laufenden/künftigen Terminen. */
+.strip-head h2 {margin-right:auto}
+.jump-now {border:1px solid #736289;background:transparent;color:var(--text);border-radius:18px;padding:7px 12px;cursor:pointer;font:inherit;font-size:.84rem}
+.jump-now:hover {background:#332449}
+.subject-strip ol {padding-top:32px;overflow-y:hidden;margin-top:4px}
+.subject-strip .today-pin {position:absolute;top:-29px;left:0;white-space:nowrap;letter-spacing:.01em;font-size:.76rem;font-weight:750;border-radius:6px;padding:3px 7px;background:var(--fachfarbe);color:#110b21}
+.today-pin::after {content:"";position:absolute;top:100%;left:6px;border:6px solid transparent;border-top-color:var(--fachfarbe)}
+.subject-strip .now-edge::after {background:#fff;box-shadow:0 0 0 3px var(--fachfarbe),0 0 14px var(--fachfarbe)}
+.subject-strip .empty-next {padding:24px 8px;font-size:.9rem}
+@media(max-width:640px){
+ .subject-strip li {flex-basis:50%;min-width:0}
+ .subject-strip a {padding:24px 5px 8px;font-size:.85rem}
+ .subject-strip strong {font-size:.87rem}
+ .subject-strip time,.subject-strip a span {font-size:.77rem}
+ .subject-strip .today-pin {font-size:.69rem;padding:3px 4px}
+ .strip-head,.strip-nav:not([hidden]) {gap:5px}
+ .strip-head h2 {font-size:.82rem;gap:5px}
+ .jump-now {padding:6px 8px}
+}
+.subject-strip .finished + .now-edge .today-pin {
+  left:calc(-50% + 12px); transform:translateX(-50%);z-index:1
+}
+.finished + .now-edge .today-pin::after {left:calc(50% - 6px)}
+.subject-strip .finished + .now-edge .today-pin::before {
+  content:"";position:absolute;top:calc(100% + 13px);left:calc(50% - 5px);
+  width:10px;height:10px;border-radius:50%;background:white;
+  box-shadow:0 0 0 3px var(--fachfarbe),0 0 15px var(--fachfarbe)
+}
+.subject-strip .finished + .now-edge::after {background:var(--fachfarbe);box-shadow:0 0 10px var(--fachfarbe)}
