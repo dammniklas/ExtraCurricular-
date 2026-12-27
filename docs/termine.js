@@ -7,6 +7,7 @@
     geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
   };
   const category = {
+    gipe:'physik', girlsCodeKiel:'informatik',
     eco:'biologie', buw:'biologie', igem:'biologie', jamboree:'biologie',
     akbb:'mathematik',
     bwm:'mathematik',
@@ -55,6 +56,8 @@
     essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
   };
   const sources = {
+    gipe:'https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales',
+    girlsCodeKiel:'https://www.uni-kiel.de/de/tf/detailansicht/news/girls-codecau-kiel',
     eco:'https://bundespreis-ecodesign.de/de',
     buw:'https://www.scienceolympiaden.de/buw/termine/teilnahmeschluss',
     igem:'https://competition.igem.org/registration/overview',
@@ -167,6 +170,7 @@
     ["2027-01-21", "Bundeswettbewerb Fremdsprachen", "SOLO · Wettbewerbstag", "bwfs", null, "Wettbewerb", "m", "Klasse 8–10", "In der Schule"],
     ["2027-01-22", "Mathe im Advent & MATH+", "Gemeinsame Preisverleihung an der FU Berlin", "preis", null, "Wettbewerb", "gmu", "Eingeladene Preisträgerinnen und Preisträger", "Berlin"],
     ["2027-01-22", "Frühjahrsakademie Mathematik", "Bewerbung mit Aufgabenlösung per E-Mail bis heute", "freiberg", null, "Workshop", "mu", "Ab Klasse 10", "Online"],
+    ["2027-01-23", "Girls Code @ CAU Kiel", "Scratch, Hedy und Python · 15–19 Uhr · kostenlos mit Anmeldung", "girlsCodeKiel", null, "Workshop", "m", "Schülerinnen der Klassen 5–9", "Kiel"],
     ["2027-01-25", "Planspiel Börse", "Spielende", "boerse", null, "Wettbewerb", "mus", "Schule, Ausbildung & Studium", "Online"],
     ["2027-01-26", "Matheakademie Brandenburg", "Bewerbungsbogen bei der Lehrkraft abgeben", "akbb", null, "Workshop", "m", "Klasse 5–8 in Brandenburg", "In der Schule"],
     ["2027-01-28", "COMAP · MCM & ICM", "Mathematische Modellierung in Teams bis drei Personen · Ende 2. Februar um 2 Uhr MEZ", "mcm", "2027-02-02", "Wettbewerb", "mus", "Schule & Bachelorstudium", "Online"],
@@ -259,6 +263,7 @@
     ["2027-09-08", "DMV-Studierendenkonferenz", "Eigene Arbeiten vorstellen und andere Mathematikstudierende treffen", "stukon", "2027-09-10", "Netzwerktreffen", "s", "Studierende & Absolventen der Mathematik", "Marburg"],
     ["2027-09-13", "Deutscher Kongress für Geographie", "Mit Tag der Jungen Geographie", "dkg", "2027-09-17", "Netzwerktreffen", "se", "Studierende & Fachpublikum", "Bonn"],
     ["2027-09-20", "JuniorScienceOlympiade", "Start des Bundesfinales", "ijso", null, "Wettbewerb", "gm", "Unter 16 Jahren am Jahresende", "Hannover"],
+    ["2027-09-28", "GIPE · German Italian Physics Exchange", "Deutsch-italienischer Physikaustausch · Programm auf Englisch", "gipe", "2027-10-02", "Netzwerktreffen", "s", "Physikstudierende", "Perugia, Italien"],
     ["2027-10-18", "iGEM Grand Jamboree", "Projektpräsentationen und Austausch im Paris Convention Centre", "jamboree", "2027-10-21", "Netzwerktreffen", "muse", "Schulteams, Studierende & Fachpublikum", "Paris, Frankreich"],
     ["2027-10-29", "KoMa 97", "Austausch der Mathematikfachschaften im Wintersemester", "koma", "2027-11-02", "Netzwerktreffen", "s", "Mathematikstudierende", "Wien, Österreich"]
   ].map(([date,title,detail,source,end,type,groups,audience,place]) =>

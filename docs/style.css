@@ -1685,18 +1685,23 @@ main:has(.subject-strip) .grid .btn:hover {background:#583498}
   background:linear-gradient(155deg,#211934,#141023);
 }
 .fach-grid .subject-link h3 {
-  justify-content:flex-start;
-  font-size:clamp(.83rem,1.08vw,.96rem);
-  margin:10px 14px;
+  display:grid;
+  grid-template-columns:1.25em minmax(0,1fr) 1.25em;
+  align-items:center;
+  text-align:center;
+  font-size:clamp(1.02rem,1.28vw,1.13rem);
+  margin:9px 12px;
   line-height:1.28;
-  gap:8px;
+  gap:5px;
+  overflow-wrap:normal;
+  hyphens:manual;
 }
 .subject-link h3::after {
   content:"";
   flex:none;
   width:18px;
   height:18px;
-  margin-left:auto;
+  justify-self:end;
   background:var(--fachfarbe);
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16m-7-7 7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat;
   transition:transform .18s ease;
