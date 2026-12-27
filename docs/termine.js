@@ -7,6 +7,26 @@
     geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
   };
   const category = {
+    akbb:'mathematik',
+    bwm:'mathematik',
+    campSH:'mathematik',
+    chemnitz:'mathematik',
+    egmo:'mathematik',
+    espr:'mathematik',
+    freiberg:'mathematik',
+    imc:'mathematik',
+    imo:'mathematik',
+    imoTeam:'mathematik',
+    iymc:'mathematik',
+    kassel:'mathematik',
+    koma:'mathematik',
+    mcm:'mathematik',
+    mo:'mathematik',
+    nacht:'mathematik',
+    preis:'mathematik',
+    stukon:'mathematik',
+    tdmSH:'mathematik',
+    zfm:'mathematik',
     leybold:'physik',
     ise:'physik',
     infineon:'physik',
@@ -34,6 +54,26 @@
     essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
   };
   const sources = {
+    akbb:'https://schulportal.brandenburg.de/angebote/schuelerwettbewerbe/schuelerakademie',
+    bwm:'https://www.mathe-wettbewerbe.de/bundeswettbewerb-mathematik',
+    campSH:'https://www.mathe-sh.de/fruehlingscamp-der-universitaet-zu-luebeck-2027/',
+    chemnitz:'https://www.tu-chemnitz.de/mathematik/tdm/2027/',
+    egmo:'https://www.egmo.org/egmos/egmo16/',
+    espr:'https://espr.camp/',
+    freiberg:'https://tu-freiberg.de/events/fruehjahrsakademie-mathematik-2027',
+    imc:'https://www.imc-math.org.uk/?item=info&year=2027',
+    imo:'https://www.imo-official.org/editions/2027/',
+    imoTeam:'https://www.mathe-wettbewerbe.de/internationale-mathematik-olympiade',
+    iymc:'https://iymc.info/docs/IYMC_Deadlines.pdf',
+    kassel:'https://www.uni-kassel.de/fb10/institute/mathematik/studium/tag-der-mathematik.html',
+    koma:'https://die-koma.org/',
+    mcm:'https://www.contest.comap.com/undergraduate/contests/mcm/instructions.php',
+    mo:'https://mo-by.de/olympiade/termine/',
+    nacht:'https://www.reutlingen-university.de/aktuelles/veranstaltungen-und-termine/event-detail/mathenacht-januar-2027',
+    preis:'https://www.mathe-im-advent.de/de/file/static/2025/doc/MiA_Preisverleihung_Info_und_Einverstaendnis.pdf/',
+    stukon:'https://www.mathematik.de/stukon',
+    tdmSH:'https://www.mathe-sh.de/tag-der-mathematik-2027/',
+    zfm:'https://zfm.education/tdm/',
     leybold:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-leybold-vacuum-gmbh',
     ise:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-fraunhofer-institut-fuer-solare-energiesysteme-ise',
     infineon:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-infineon-technologies-ag?set_language=de',
@@ -102,18 +142,28 @@
     ["2026-11-20", "ChemieOlympiade", "Zweite Runde", "icho", null, "Wettbewerb", "mu", "Weiterführende Schule", "In der Schule"],
     ["2026-11-23", "Jugendwettbewerb Informatik", "Abgabeschluss der dritten Runde", "bwinf", null, "Wettbewerb", "gmu", "Alle Klassenstufen", "Online"],
     ["2026-11-23", "Bundeswettbewerb Informatik", "Abgabeschluss der ersten Runde", "bwinf", null, "Wettbewerb", "mu", "Schülerinnen und Schüler", "Online"],
+    ["2026-11-24", "IMO-Auswahl", "1. Auswahlklausur für das deutsche Team", "imoTeam", null, "Wettbewerb", "mu", "Qualifizierte Schülerinnen und Schüler", "In der Schule"],
+    ["2026-11-25", "IMO-Auswahl", "2. Auswahlklausur für das deutsche Team", "imoTeam", null, "Wettbewerb", "mu", "Qualifizierte Schülerinnen und Schüler", "In der Schule"],
     ["2026-11-27", "BiologieOlympiade", "Ende der zweiten Runde", "ibo", null, "Wettbewerb", "mu", "Schule · geboren ab 30.06.2007", "In der Schule"],
     ["2026-11-30", "Jugend forscht", "Anmeldeschluss für die Runde 2027", "forschung", null, "Wettbewerb", "gmus", "15–21 Jahre · Junior ab Klasse 4", "Online"],
     ["2026-12-01", "Beamline for Schools", "Start der Einreichung beim CERN", "beam", null, "Wettbewerb", "mu", "Sekundarstufe · Reise ab 16", "Online"],
     ["2026-12-01", "Känguru der Mathematik", "Anmeldestart für Schulen", "math", null, "Wettbewerb", "gmu", "Klasse 3–13", "Online"],
     ["2026-12-02", "JuniorScienceOlympiade", "Auftakt der 23. internationalen Olympiade", "ijso", null, "Wettbewerb", "gm", "Unter 16 Jahren am Jahresende", "Sofia, Bulgarien"],
+    ["2026-12-08", "International Youth Math Challenge", "Finalklausur", "iymc", null, "Wettbewerb", "mus", "Schule & Studium", "Online"],
     ["2026-12-18", "PhysikOlympiade", "Ergebnisse der zweiten Runde", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Online"],
     ["2026-12-24", "Mathe im Advent", "Letzte Tagesaufgabe", "advent", null, "Wettbewerb", "gm", "Klasse 4–9 · regulär", "Online"],
+    ["2027-01-07", "Frühlingscamp Lübeck", "Anmeldestart für das Mathe-Camp im April", "campSH", null, "Workshop", "m", "Klasse 5–10 in Schleswig-Holstein", "Online"],
     ["2027-01-07", "jDPG-Theoworkshop", "Symmetries in Physics", "theo", "2027-01-10", "Workshop", "se", "Fortgeschrittenes Studium & Promotion", "Altleiningen"],
+    ["2027-01-11", "Mathenacht", "Prüfungsvorbereitung mit der Mathewerkstatt · 18–22 Uhr", "nacht", null, "Workshop", "s", "Studierende mit Mathevorlesung", "Reutlingen"],
     ["2027-01-14", "Bundeswettbewerb Fremdsprachen", "SOLO · Einsendeschluss", "bwfs", null, "Wettbewerb", "m", "Klasse 8–10", "Online"],
     ["2027-01-15", "JuniorScienceOlympiade", "Anmeldeschluss", "ijso", null, "Wettbewerb", "gm", "Finale nur unter 16 am 31.12.2027", "Online"],
     ["2027-01-21", "Bundeswettbewerb Fremdsprachen", "SOLO · Wettbewerbstag", "bwfs", null, "Wettbewerb", "m", "Klasse 8–10", "In der Schule"],
+    ["2027-01-22", "Mathe im Advent & MATH+", "Gemeinsame Preisverleihung an der FU Berlin", "preis", null, "Wettbewerb", "gmu", "Eingeladene Preisträgerinnen und Preisträger", "Berlin"],
+    ["2027-01-22", "Frühjahrsakademie Mathematik", "Bewerbung mit Aufgabenlösung per E-Mail bis heute", "freiberg", null, "Workshop", "mu", "Ab Klasse 10", "Online"],
     ["2027-01-25", "Planspiel Börse", "Spielende", "boerse", null, "Wettbewerb", "mus", "Schule, Ausbildung & Studium", "Online"],
+    ["2027-01-26", "Matheakademie Brandenburg", "Bewerbungsbogen bei der Lehrkraft abgeben", "akbb", null, "Workshop", "m", "Klasse 5–8 in Brandenburg", "In der Schule"],
+    ["2027-01-28", "COMAP · MCM & ICM", "Mathematische Modellierung in Teams bis drei Personen · Ende 2. Februar um 2 Uhr MEZ", "mcm", "2027-02-02", "Wettbewerb", "mus", "Schule & Bachelorstudium", "Online"],
+    ["2027-01-29", "IMO-Auswahl", "1. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-02-05", "Workshop", "mu", "Schule · nur nach Qualifikation", "Hamburg"],
     ["2027-01-31", "Känguru der Mathematik", "Anmeldeschluss für Schulen", "math", null, "Wettbewerb", "gmu", "Klasse 3–13", "Online"],
     ["2027-02-01", "PhysikOlympiade", "Start der Bundesrunde", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Hamburg"],
     ["2027-02-01", "Jugendwettbewerb Informatik", "Start des Probewettbewerbs", "bwinf", null, "Wettbewerb", "gmu", "Alle Klassenstufen", "Online"],
@@ -124,34 +174,52 @@
     ["2027-02-16", "Philosophische Winterakademie", "Bundesentscheid", "winter", "2027-02-19", "Wettbewerb", "u", "Oberstufe", "Münster"],
     ["2027-02-16", "JuniorScienceOlympiade", "Start des IJSOquiz", "ijso", null, "Wettbewerb", "gm", "Finale nur unter 16 am 31.12.2027", "In der Schule"],
     ["2027-02-18", "jugend creativ", "Bundesweiter Abgabeschluss", "kreativ", null, "Wettbewerb", "gmu", "Klasse 1–13 & Jugendzentren", "Bei teilnehmenden Banken"],
+    ["2027-02-19", "Kasseler Tag der Mathematik", "Experimente, Vorträge und Workshops an der Universität", "kassel", null, "Workshop", "ue", "Oberstufe & Lehrkräfte", "Kassel"],
+    ["2027-02-19", "Tag der Mathematik · ZFM", "Anmeldeschluss für Lehrkräfte um 18 Uhr", "zfm", null, "Wettbewerb", "u", "Ein Jahr vor dem Abitur", "Online"],
     ["2027-02-21", "ChemieOlympiade", "Bundesrunde", "icho", "2027-02-26", "Wettbewerb", "mu", "Unter 20 am 01.07.2027", "Ort offen"],
+    ["2027-02-22", "Frühjahrsakademie Mathematik", "Eine Woche Mathematik studieren an der TU Bergakademie", "freiberg", "2027-02-26", "Workshop", "mu", "Ab Klasse 10", "Freiberg"],
     ["2027-02-22", "Jugendwettbewerb Informatik", "Start der ersten Runde", "bwinf", null, "Wettbewerb", "gmu", "Alle Klassenstufen", "Online"],
+    ["2027-02-26", "Mathematik-Olympiade", "Zentrale Landesrunde Bayern", "mo", "2027-02-28", "Wettbewerb", "mu", "Klasse 7–13 · qualifizierte Schülerinnen und Schüler", "Würzburg"],
     ["2027-02-28", "Geschichtswettbewerb des Bundespräsidenten", "Einsendeschluss um 23:59 Uhr", "koerber", null, "Wettbewerb", "gmus", "Bis 21 Jahre", "Online"],
+    ["2027-03-05", "IMO-Auswahl", "2. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-03-08", "Workshop", "mu", "Schule · nur nach Qualifikation", "Bad Homburg"],
+    ["2027-03-08", "Bundeswettbewerb Mathematik", "Einsendeschluss der ersten Runde · nur per Post", "bwm", null, "Wettbewerb", "gmu", "Alle Klassen mit Bildungsziel Abitur", "Postversand"],
     ["2027-03-09", "ATLAS-Masterclass", "Netzwerk Teilchenwelt", "dresden", null, "Workshop", "mu", "Ab Klasse 10", "Dresden"],
     ["2027-03-09", "ATLAS-Masterclass", "Netzwerk Teilchenwelt", "mainz", null, "Workshop", "mu", "Ab Klasse 10", "Mainz"],
     ["2027-03-10", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-11", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-12", "Beamline for Schools", "CERN · Abgabeschluss um 23:59 Uhr MEZ", "beam", null, "Wettbewerb", "mu", "Sekundarstufe · Reise ab 16", "Online"],
     ["2027-03-12", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
+    ["2027-03-13", "Tag der Mathematik · ZFM", "Gruppen- und Einzelwettbewerb des Zentrums für Mathematik", "zfm", null, "Wettbewerb", "u", "Ein Jahr vor dem Abitur", ["Augsburg", "Bensheim", "Darmstadt", "Erlangen", "Frankfurt am Main", "Fulda", "Ingolstadt", "Kassel", "Münster", "Wetzlar", "Karlsruhe", "Konstanz", "Saarbrücken", "Tübingen", "Ulm"]],
     ["2027-03-17", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-18", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-19", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-19", "DOPPLERS", "Physik im Team", "dopplers", "2027-03-21", "Wettbewerb", "s", "Studierende ab 18 Jahren", "Heidelberg"],
     ["2027-03-20", "PhysikOlympiade", "Start der Finalrunde", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Jülich"],
     ["2027-04-01", "Orpheus-Seminar", "Physikseminar", "orpheus", "2027-04-04", "Workshop", "mu", "Schülerinnen und Schüler", "Heidelberg"],
+    ["2027-04-02", "IMO-Auswahl", "3. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-04-06", "Workshop", "mu", "Schule · nur nach Qualifikation", "Bad Homburg"],
     ["2027-04-02", "Bad Honnef Physics School", "Maschinelles Lernen für atomistische Simulationen", "ml", "2027-04-07", "Workshop", "se", "Studierende & Forschende", "Bad Honnef"],
+    ["2027-04-07", "Mathematik-Olympiade", "Trainingsseminar in Bayern", "mo", "2027-04-11", "Workshop", "mu", "Klasse 7–13", "Würzburg"],
     ["2027-04-08", "DPG-Laborbesichtigung", "Leybold Vacuum", "leybold", null, "Netzwerktreffen", "s", "Studierende", "Köln"],
     ["2027-04-08", "Känguru der Mathematik", "Wettbewerbstag", "math", null, "Wettbewerb", "gmu", "Klasse 3–13", "In der Schule"],
+    ["2027-04-09", "Frühlingscamp Lübeck", "Mathematische Workshops und Vorträge", "campSH", "2027-04-11", "Workshop", "m", "Klasse 5–10 in Schleswig-Holstein", "Lübeck"],
     ["2027-04-09", "DPG-Laborbesichtigung", "Fraunhofer ISE", "ise", null, "Netzwerktreffen", "s", "Studierende", "Freiburg"],
+    ["2027-04-10", "Chemnitzer Tag der Mathematik", "Teamwettbewerb der TU Chemnitz in Gruppen von drei bis fünf Personen", "chemnitz", null, "Wettbewerb", "mu", "Klasse 8–13", "Chemnitz"],
+    ["2027-04-11", "European Girls’ Mathematical Olympiad", "Europäische Mathematik-Olympiade für Schülerinnen · Nationalteams", "egmo", "2027-04-17", "Wettbewerb", "mu", "Schülerinnen · geboren ab 02.04.2007", "Šibenik, Kroatien"],
+    ["2027-04-12", "Matheakademie Brandenburg", "Schülerakademie im Störitzland", "akbb", "2027-04-16", "Workshop", "m", "Klasse 5–8 · 9–10 auf Einladung", "Grünheide"],
     ["2027-04-13", "DPG-Laborbesichtigung", "Infineon Technologies", "infineon", null, "Netzwerktreffen", "s", "Studierende", "Neubiberg"],
     ["2027-04-14", "DPG-Laborbesichtigung", "Basycon", "basycon", null, "Netzwerktreffen", "s", "Studierende", "Online"],
     ["2027-04-22", "DPG-Laborbesichtigung", "Helmholtz-Zentrum Dresden-Rossendorf", "rossendorf", null, "Netzwerktreffen", "s", "Studierende", "Dresden"],
+    ["2027-04-23", "IMO-Auswahl", "4. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-04-26", "Workshop", "mu", "Schule · nur nach Qualifikation", "Bad Homburg"],
     ["2027-04-26", "JuniorScienceOlympiade", "Start der Klausurrunde", "ijso", null, "Wettbewerb", "gm", "Finale nur unter 16 am 31.12.2027", "In der Schule"],
     ["2027-05-01", "IAPS · PLANCKS", "Internationales Finale", "plancks", "2027-05-05", "Wettbewerb", "s", "Bachelor & Master", "San Pedro Sula, Honduras"],
     ["2027-05-10", "DPG-Laborbesichtigung", "Medizinische Universität Lausitz – Carl Thiem", "lausitz", null, "Netzwerktreffen", "s", "Studierende", "Cottbus"],
     ["2027-05-13", "Jugend musiziert", "Bundeswettbewerb", "bonn", "2027-05-19", "Wettbewerb", "mus", "Ab Jahrgang 2006 · je nach Kategorie", "Bonn"],
+    ["2027-05-14", "KoMa 96", "Austausch der Mathematikfachschaften im Sommersemester", "koma", "2027-05-19", "Netzwerktreffen", "s", "Mathematikstudierende", "Hannover"],
+    ["2027-05-15", "IMO-Auswahl", "Abschlussseminar für das deutsche Team", "imoTeam", "2027-05-22", "Workshop", "mu", "Schule · nur nach Qualifikation", "Oberwolfach"],
     ["2027-05-17", "BiologieOlympiade", "Start der vierten Runde", "ibo", null, "Wettbewerb", "mu", "Schule · geboren ab 30.06.2007", "Kiel"],
+    ["2027-05-18", "Tag der Mathematik Schleswig-Holstein", "Teamwettbewerb an der CAU Kiel", "tdmSH", null, "Wettbewerb", "mu", "Schulteams aus Schleswig-Holstein", "Kiel"],
     ["2027-05-28", "DPG-Laborbesichtigung", "Heraeus Quarzglas", "heraeus", null, "Netzwerktreffen", "s", "Studierende", "Kleinostheim"],
+    ["2027-05-30", "Mathematik-Olympiade", "Bundesrunde der 66. Olympiade", "mo", "2027-06-02", "Wettbewerb", "mu", "Ab Klasse 8 · nur nach Qualifikation", "Kaiserslautern"],
     ["2027-06-02", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-06-03", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-06-04", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
@@ -163,6 +231,7 @@
     ["2027-06-27", "SchülerAkademie", "Sommerakademie", "akademie", "2027-07-11", "Workshop", "mu", "Klasse 10–12", "Homburg/Saar"],
     ["2027-07-04", "PhysikOlympiade", "Auftakt der 57. internationalen Olympiade", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Riad, Saudi-Arabien"],
     ["2027-07-15", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-07-31", "Workshop", "mu", "Klasse 10–12", "Roßleben"],
+    ["2027-07-16", "Internationale Mathematik-Olympiade", "68. IMO · Klausuren am 21. und 22. Juli", "imo", "2027-07-26", "Wettbewerb", "mu", "Schule · Auswahlteams unter 20 am 1. Juli", "Budapest, Ungarn"],
     ["2027-07-18", "BiologieOlympiade", "Internationales Finale", "ibo", null, "Wettbewerb", "mu", "Schule · geboren ab 30.06.2007", "Warschau, Polen"],
     ["2027-07-19", "Schülerakademie China", "Sommerakademie", "akademie", "2027-08-03", "Workshop", "mu", "Klasse 10–12", "Ort offen"],
     ["2027-07-20", "JGW-SchülerAkademie", "Sommerakademie 1", "akademie", "2027-08-01", "Workshop", "mu", "Klasse 10–12", "Papenburg"],
@@ -170,12 +239,16 @@
     ["2027-07-22", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-08-07", "Workshop", "mu", "Klasse 10–12", "Grovesmühle"],
     ["2027-07-22", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-08-07", "Workshop", "mu", "Klasse 10–12", "Torgelow"],
     ["2027-07-29", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-08-14", "Workshop", "mu", "Klasse 10–12", "Waldenburg (Sachsen)"],
+    ["2027-08-02", "IMC · Mathematik für Studierende", "International Mathematics Competition for University Students", "imc", "2027-08-09", "Wettbewerb", "s", "1.–4. Studienjahr · bis 23 Jahre", "Blagoewgrad, Bulgarien"],
     ["2027-08-03", "JGW-SchülerAkademie", "Sommerakademie 2", "akademie", "2027-08-15", "Workshop", "mu", "Klasse 10–12", "Papenburg"],
+    ["2027-08-07", "European Summer Program in Rationality", "Sommerprogramm zu rationalem Denken · Termin vorläufig", "espr", "2027-08-17", "Workshop", "mus", "16–19 Jahre", "Somerset, Großbritannien"],
     ["2027-08-12", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-08-28", "Workshop", "mu", "Klasse 10–12", "Schwäbisch Gmünd"],
     ["2027-08-15", "QuantenAkademie", "Sommerakademie", "akademie", "2027-08-30", "Workshop", "mu", "Klasse 10–12", "Ort offen"],
     ["2027-08-17", "JGW-NachhaltigkeitsAkademie", "Sommerakademie", "akademie", "2027-08-31", "Workshop", "mu", "Klasse 10–12", "Papenburg"],
+    ["2027-09-08", "DMV-Studierendenkonferenz", "Eigene Arbeiten vorstellen und andere Mathematikstudierende treffen", "stukon", "2027-09-10", "Netzwerktreffen", "s", "Studierende & Absolventen der Mathematik", "Marburg"],
     ["2027-09-13", "Deutscher Kongress für Geographie", "Mit Tag der Jungen Geographie", "dkg", "2027-09-17", "Netzwerktreffen", "se", "Studierende & Fachpublikum", "Bonn"],
-    ["2027-09-20", "JuniorScienceOlympiade", "Start des Bundesfinales", "ijso", null, "Wettbewerb", "gm", "Unter 16 Jahren am Jahresende", "Hannover"]
+    ["2027-09-20", "JuniorScienceOlympiade", "Start des Bundesfinales", "ijso", null, "Wettbewerb", "gm", "Unter 16 Jahren am Jahresende", "Hannover"],
+    ["2027-10-29", "KoMa 97", "Austausch der Mathematikfachschaften im Wintersemester", "koma", "2027-11-02", "Netzwerktreffen", "s", "Mathematikstudierende", "Wien, Österreich"]
   ].map(([date,title,detail,source,end,type,groups,audience,place]) =>
     ({date,title,detail,source,end,type,groups,audience,place}));
   function addChoices(li, rows, today) {
@@ -260,7 +333,7 @@
     const subject = category[e.source];
     if (!strip) row.append(node('span','fach fach-'+subject,subjects[subject]));
     const places = [...new Set((e.choices || [e]).map(x => x.place))];
-    const place = places.length === 2 ? places.join(' & ') : e.place;
+    const place = Array.isArray(e.place) ? (strip && locationFilter.value || e.place.length+' Standorte') : places.length === 2 ? places.join(' & ') : e.place;
     const type = node('span','kind ico-'+icons[e.type],e.type);
     a.append(row);
     if (strip) a.append(type);
@@ -271,6 +344,9 @@
       a.append(info);
     } else a.append(node('span','event-summary',[e.type,e.audience,place].join(' · ')));
     li.append(a);
+    if (Array.isArray(e.place) && (!strip || !locationFilter.value)) {
+      addChoices(li,e.place.map(place => ({...e,place})),today);
+    }
     if (e.choices) {
       if (!strip) a.style.height = 'auto';
       addChoices(li,e.choices,today);
@@ -279,7 +355,7 @@
   }
 
   let selected = '', expanded = false, current, columns;
-  let age, place, historyButton, count, path, types;
+  let age, locationFilter, historyButton, count, path, types;
   function select(label,all,options) {
     const box = node('label','',label);
     const field = node('select');
@@ -306,7 +382,7 @@
     path = strip.querySelector('#termine');
     historyButton = strip.querySelector('.board-tools button');
     historyButton.onclick = () => {expanded = !expanded; draw();};
-    historyButton.nextElementSibling.onclick = () => {selected = age.value = place.value = ''; filter();};
+    historyButton.nextElementSibling.onclick = () => {selected = age.value = locationFilter.value = ''; filter();};
     for (const key of ['',...Object.keys(icons)]) {
       const btn = node('button',key ? 'ico-'+icons[key] : '',key || 'Alle');
       btn.value = key;
@@ -314,9 +390,9 @@
       types.append(btn);
     }
     age = select('Altersgruppe','Alle Altersgruppen',Object.entries(levels).filter(([g]) => local.some(e => e.groups.includes(g))));
-    const places = [...new Set(local.map(e => e.place))].sort((a,b) => a.localeCompare(b,'de'));
+    const places = [...new Set(local.flatMap(e => e.place))].sort((a,b) => a.localeCompare(b,'de'));
     if (places.includes('Online')) places.unshift(...places.splice(places.indexOf('Online'),1));
-    place = select('Ort','Alle Orte',places.map(p => [p,p]));
+    locationFilter = select('Ort','Alle Orte',places.map(p => [p,p]));
     strip.hidden = false;
     new ResizeObserver(() => {
       const n = +getComputedStyle(strip).getPropertyValue('--cols');
@@ -326,7 +402,7 @@
   function draw() {
     for (const btn of types.children) btn.setAttribute('aria-pressed',String(selected === btn.value));
     const matches = local.filter(e => (!selected || selected === e.type) &&
-      e.groups.includes(age.value) && (!place.value || place.value === e.place));
+      e.groups.includes(age.value) && (!locationFilter.value || [e.place].flat().includes(locationFilter.value)));
     const rows = groupedEvents(matches,current);
     const past = rows.filter(e => last(e) < current).sort((a,b) => last(a).localeCompare(last(b)));
     const upcoming = rows.filter(e => last(e) >= current);
