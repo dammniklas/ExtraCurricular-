@@ -7,6 +7,25 @@
     geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
   };
   const category = {
+    leybold:'physik',
+    ise:'physik',
+    infineon:'physik',
+    basycon:'physik',
+    ml:'physik',
+    theo:'physik',
+    heraeus:'physik',
+    lausitz:'physik',
+    rossendorf:'physik',
+    orpheus:'physik',
+    plancks:'physik',
+    school:'physik',
+    julab:'physik',
+    optik:'physik',
+    esa:'physik',
+    beam:'physik',
+    mainz:'physik',
+    dresden:'physik',
+
     gis:'geographie', dsa26:'begabt',
     boerse:'politik', akademie:'begabt', diercke:'geographie', dkg:'geographie',
     kreativ:'kunst', winter:'philosophie', bonn:'musik', team:'sprachen', historisch:'geschichte',
@@ -15,6 +34,26 @@
     essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
   };
   const sources = {
+    leybold:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-leybold-vacuum-gmbh',
+    ise:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-fraunhofer-institut-fuer-solare-energiesysteme-ise',
+    infineon:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-infineon-technologies-ag?set_language=de',
+    basycon:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-basycon-unternehmensberatung-gmbh',
+    ml:'https://www.dpg-physik.de/veranstaltungen/2027/machine_learning_for_atomistic_simulations_of_materials',
+    theo:'https://www.dpg-physik.de/veranstaltungen/2027/theoworkshop-2027-symmetries-in-physics-jdpg?set_language=de',
+    heraeus:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-heraeus-quarzglas-gmbh-co-kg',
+    lausitz:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-medizinische-universitaet-lausitz-carl-thiem',
+    rossendorf:'https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbesichtigung-helmholtz-zentrum-dresden-rossendorf',
+    orpheus:'https://www.orpheus-verein.de/de/anmeldung/index/',
+    // Austragungsdatum: https://estudiantes.rsef.es/PreliminaresPLANCKS2027/
+    plancks:'https://iaps.info/events/plancks/',
+    school:'https://iaps.info/outreach/iaps-school-day/',
+    julab:'https://buchungjulab.fz-juelich.de/de/index/thema/supraleitung10.htm',
+    optik:'https://www.dpg-physik.de/veranstaltungen/2027/optik?set_language=de',
+    esa:'https://indico.esa.int/event/699/overview',
+    beam:'https://beamlineforschools.cern/about/',
+    mainz:'https://teilchenwelt.de/event/international-masterclass-atlas-in-mainz-2027-03-09-85105/',
+    dresden:'https://teilchenwelt.de/event/international-masterclass-atlas-in-dresden-2027-03-09-84518/',
+
     gis:'https://www.gisday.com/en-us/overview',
     dsa26:'https://www.schuelerakademien.de/fileadmin/Akademien/DSA/Ausschreibung/DSA_Flyer_2026.pdf#page=2',
     boerse:'https://www.planspiel-boerse.de/2026-start.html',
@@ -41,7 +80,38 @@
     math: 'https://www.mathe-kaenguru.de/'
   };
   // Start, Titel, Kurztext, Quelle, optional letzter Veranstaltungstag (inklusive).
+  // Die Startseite zeigt je fünf, jede Fachseite alle hinterlegten Termine.
   const events = [
+    ['2026-11-10', 'IAPS School Day', 'Physik des Wetters · internationale Schulaktion', 'school'],
+    ['2026-12-01', 'Beamline for Schools', 'Start der Einreichung beim CERN', 'beam'],
+    ['2027-01-07', 'jDPG-Theoworkshop', 'Symmetries in Physics · Altleiningen', 'theo', '2027-01-10'],
+    ['2027-03-09', 'ATLAS-Masterclass', 'Netzwerk Teilchenwelt · Dresden', 'dresden'],
+    ['2027-03-09', 'ATLAS-Masterclass', 'Netzwerk Teilchenwelt · Mainz', 'mainz'],
+    ['2027-03-10', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-03-11', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-03-12', 'Beamline for Schools', 'CERN · Abgabeschluss um 23:59 Uhr MEZ', 'beam'],
+    ['2027-03-12', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-03-17', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-03-18', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-03-19', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-04-01', 'Orpheus-Seminar', 'Heidelberg · für Schülerinnen und Schüler', 'orpheus', '2027-04-04'],
+    ['2027-04-02', 'Bad Honnef Physics School', 'Maschinelles Lernen für atomistische Simulationen', 'ml', '2027-04-07'],
+    ['2027-04-08', 'DPG-Laborbesichtigung', 'Leybold Vacuum · Köln', 'leybold'],
+    ['2027-04-09', 'DPG-Laborbesichtigung', 'Fraunhofer ISE · Freiburg', 'ise'],
+    ['2027-04-13', 'DPG-Laborbesichtigung', 'Infineon Technologies · Neubiberg', 'infineon'],
+    ['2027-04-14', 'DPG-Laborbesichtigung', 'Basycon · online', 'basycon'],
+    ['2027-04-22', 'DPG-Laborbesichtigung', 'Helmholtz-Zentrum Dresden-Rossendorf', 'rossendorf'],
+    ['2027-05-01', 'IAPS · PLANCKS', 'Internationales Finale · San Pedro Sula, Honduras', 'plancks', '2027-05-05'],
+    ['2027-05-10', 'DPG-Laborbesichtigung', 'Medizinische Universität Lausitz – Carl Thiem', 'lausitz'],
+    ['2027-05-28', 'DPG-Laborbesichtigung', 'Heraeus Quarzglas · Kleinostheim', 'heraeus'],
+    ['2027-06-02', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-06-03', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-06-04', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-06-09', 'ESA · Geant4 Space Users Workshop', 'Strahlungssimulation · Noordwijk, Niederlande', 'esa', '2027-06-11'],
+    ['2027-06-09', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-06-11', 'JuLab · Supraleitung', 'Experimentiertag für Schulklassen · Jülich', 'julab'],
+    ['2027-06-14', 'DPG-Fortbildung Optik', 'Bad Honnef · auch für Lehramtsstudierende', 'optik', '2027-06-18'],
+
     ['2026-07-09','Deutsche SchülerAkademie','Roßleben','dsa26','2026-07-25'],
     ['2026-08-16','QuantenAkademie','Jülich','dsa26','2026-08-31'],
     ['2026-08-18','JGW-SchülerAkademie','Papenburg 2','dsa26','2026-08-30'],

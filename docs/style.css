@@ -1541,3 +1541,5 @@ SOFTWARE.
   box-shadow:0 0 0 3px var(--fachfarbe),0 0 15px var(--fachfarbe)
 }
 .subject-strip .finished + .now-edge::after {background:var(--fachfarbe);box-shadow:0 0 10px var(--fachfarbe)}
+
+main:has(.subject-strip) .grid a.btn {text-transform:uppercase}
