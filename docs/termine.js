@@ -53,6 +53,8 @@
         const li = document.createElement('li');
         const a = document.createElement('a');
         a.href = sources[source];
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
         const time = document.createElement('time');
         time.dateTime = date;
         time.textContent = (date === today ? 'Heute · ' : '') + date.split('-').reverse().join('.');
