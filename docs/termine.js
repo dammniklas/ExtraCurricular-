@@ -742,6 +742,44 @@
     field.add(new Option('Alle Fächer',''));
     for(const [k,v] of Object.entries(subjects).sort((a,b)=>a[1].localeCompare(b[1],'de')))field.add(new Option(v,k));
     const subjectMatch=e=>!field.value||category[e.source]===field.value||(field.value==='umwelt'&&(e.source==='buw'||e.title.includes('Nachhaltigkeit')));
+    const toggle=node('button','toggle27');
+    toggle.type='button';
+    toggle.setAttribute('aria-controls',list.id);
+    list.after(toggle);
+    list.setAttribute('aria-label','Suchergebnisse');
+    list.setAttribute('role','region');
+    list.tabIndex=0;
+    const narrow=matchMedia('(max-width: 850px)');
+    let expanded=false,previous='',items=[],renderItem;
+    function updateList(){
+      const limit=map||narrow.matches?3:6;
+      const count=expanded?items.length:Math.min(items.length,limit);
+      const cards=list.querySelectorAll('.entry26');
+      for(let i=cards.length-1;i>=count;i--)cards[i].remove();
+      for(let i=cards.length;i<count;i++)renderItem(items[i]);
+      toggle.hidden=items.length<=limit;
+      toggle.textContent=expanded?'↑ Einklappen':'↓ Alle '+items.length+' Termine anzeigen';
+      toggle.setAttribute('aria-expanded',String(expanded));
+      list.classList.toggle('expanded27',expanded);
+    }
+    function preview(rows,render,selection){
+      if(selection!==previous){
+        expanded=false;
+        list.scrollTop=0;
+        previous=selection;
+      }
+      items=rows;
+      renderItem=render;
+      updateList();
+    }
+    toggle.onclick=()=>{
+      const readTo=list.scrollTop+list.clientHeight;
+      expanded=!expanded;
+      updateList();
+      list.scrollTop=expanded?Math.max(0,readTo-90):0;
+      if(expanded)list.focus({preventScroll:true});
+    };
+    narrow.addEventListener('change',updateList);
     function show(e,where=e.place){
       const box=node('article','entry26 fach-'+category[e.source]);
       const link=node('a','',e.title+' ↗');link.href=sources[e.source];link.target='_blank';link.rel='noopener noreferrer';
@@ -771,7 +809,7 @@
           }
           list.append(details);
         }
-        hits.forEach(e=>show(e));
+        preview(hits,e=>show(e),JSON.stringify([field.value,mode.value,query.value]));
       }
       field.onchange=mode.onchange=query.oninput=search;
       get('reset26').onclick=()=>{query.value=field.value=mode.value='';search();};
@@ -806,7 +844,8 @@
       get('info26').textContent=label+' · '+hits.length+(hits.length===1?' Event':' Events');
       if(!pin&&parseInt(km.value))get('info26').textContent='Jetzt einen Ort wählen oder antippen.';
       if(!hits.length)list.append(node('p','','Keine Treffer. Vergrößere den Umkreis oder wähle ein anderes Fach.'));
-      hits.sort((a,b)=>a.d-b.d||a.e.date.localeCompare(b.e.date)).forEach(({e,p,d,places})=>show(e,pin?p+' · ca. '+Math.round(d)+' km':places.map(x=>x.p).join(', ')));
+      hits.sort((a,b)=>a.d-b.d||a.e.date.localeCompare(b.e.date));
+      preview(hits,({e,p,d,places})=>show(e,pin?p+' · ca. '+Math.round(d)+' km':places.map(x=>x.p).join(', ')),JSON.stringify([field.value,pin,radius]));
       const w=720/zoom,h=950/zoom;
       const x=Math.max(0,Math.min(720-w,center[0]-w/2)),y=Math.max(0,Math.min(950-h,center[1]-h/2));
       map.setAttribute('viewBox',[x,y,w,h].join(' '));
