@@ -7,6 +7,7 @@
     geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
   };
   const category = {
+    eco:'biologie', buw:'biologie', igem:'biologie', jamboree:'biologie',
     akbb:'mathematik',
     bwm:'mathematik',
     campSH:'mathematik',
@@ -54,6 +55,10 @@
     essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
   };
   const sources = {
+    eco:'https://bundespreis-ecodesign.de/de',
+    buw:'https://www.scienceolympiaden.de/buw/termine/teilnahmeschluss',
+    igem:'https://competition.igem.org/registration/overview',
+    jamboree:'https://jamboree.igem.org/',
     akbb:'https://schulportal.brandenburg.de/angebote/schuelerwettbewerbe/schuelerakademie',
     bwm:'https://www.mathe-wettbewerbe.de/bundeswettbewerb-mathematik',
     campSH:'https://www.mathe-sh.de/fruehlingscamp-der-universitaet-zu-luebeck-2027/',
@@ -150,6 +155,7 @@
     ["2026-12-01", "Känguru der Mathematik", "Anmeldestart für Schulen", "math", null, "Wettbewerb", "gmu", "Klasse 3–13", "Online"],
     ["2026-12-02", "JuniorScienceOlympiade", "Auftakt der 23. internationalen Olympiade", "ijso", null, "Wettbewerb", "gm", "Unter 16 Jahren am Jahresende", "Sofia, Bulgarien"],
     ["2026-12-08", "International Youth Math Challenge", "Finalklausur", "iymc", null, "Wettbewerb", "mus", "Schule & Studium", "Online"],
+    ["2026-12-17", "iGEM", "Start der Teamanmeldung für 2027", "igem", null, "Wettbewerb", "muse", "Teams · ab 13 Jahren am 31.03.2027", "Online"],
     ["2026-12-18", "PhysikOlympiade", "Ergebnisse der zweiten Runde", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Online"],
     ["2026-12-24", "Mathe im Advent", "Letzte Tagesaufgabe", "advent", null, "Wettbewerb", "gm", "Klasse 4–9 · regulär", "Online"],
     ["2027-01-07", "Frühlingscamp Lübeck", "Anmeldestart für das Mathe-Camp im April", "campSH", null, "Workshop", "m", "Klasse 5–10 in Schleswig-Holstein", "Online"],
@@ -157,6 +163,7 @@
     ["2027-01-11", "Mathenacht", "Prüfungsvorbereitung mit der Mathewerkstatt · 18–22 Uhr", "nacht", null, "Workshop", "s", "Studierende mit Mathevorlesung", "Reutlingen"],
     ["2027-01-14", "Bundeswettbewerb Fremdsprachen", "SOLO · Einsendeschluss", "bwfs", null, "Wettbewerb", "m", "Klasse 8–10", "Online"],
     ["2027-01-15", "JuniorScienceOlympiade", "Anmeldeschluss", "ijso", null, "Wettbewerb", "gm", "Finale nur unter 16 am 31.12.2027", "Online"],
+    ["2027-01-18", "Bundespreis Ecodesign", "Ausschreibungsstart für ökologische Gestaltung", "eco", null, "Wettbewerb", "se", "Studierende, Absolventen & Fachleute", "Online"],
     ["2027-01-21", "Bundeswettbewerb Fremdsprachen", "SOLO · Wettbewerbstag", "bwfs", null, "Wettbewerb", "m", "Klasse 8–10", "In der Schule"],
     ["2027-01-22", "Mathe im Advent & MATH+", "Gemeinsame Preisverleihung an der FU Berlin", "preis", null, "Wettbewerb", "gmu", "Eingeladene Preisträgerinnen und Preisträger", "Berlin"],
     ["2027-01-22", "Frühjahrsakademie Mathematik", "Bewerbung mit Aufgabenlösung per E-Mail bis heute", "freiberg", null, "Workshop", "mu", "Ab Klasse 10", "Online"],
@@ -169,10 +176,11 @@
     ["2027-02-01", "Jugendwettbewerb Informatik", "Start des Probewettbewerbs", "bwinf", null, "Wettbewerb", "gmu", "Alle Klassenstufen", "Online"],
     ["2027-02-03", "Geschichtswettbewerb", "Online-Sprechstunde für Teilnehmende · 16–17 Uhr", "historisch", null, "Workshop", "gmus", "Bis 21 Jahre", "Online"],
     ["2027-02-04", "Geschichtswettbewerb", "Online-Sprechstunde für Tutorinnen und Tutoren · 16–17 Uhr", "historisch", null, "Workshop", "se", "Tutorinnen & Tutoren", "Online"],
-    ["2027-02-14", "BiologieOlympiade", "Start der dritten Runde", "ibo", null, "Wettbewerb", "mu", "Schule · geboren ab 30.06.2007", "Kiel"],
+    ["2027-02-14", "BiologieOlympiade", "Dritte Runde am IPN", "ibo", "2027-02-19", "Wettbewerb", "mu", "Schule · geboren ab 30.06.2007", "Kiel"],
     ["2027-02-15", "Bundeswettbewerb Fremdsprachen", "TEAM Schule · Einsendeschluss", "team", null, "Wettbewerb", "m", "Klasse 6–10", "Online"],
     ["2027-02-16", "Philosophische Winterakademie", "Bundesentscheid", "winter", "2027-02-19", "Wettbewerb", "u", "Oberstufe", "Münster"],
     ["2027-02-16", "JuniorScienceOlympiade", "Start des IJSOquiz", "ijso", null, "Wettbewerb", "gm", "Finale nur unter 16 am 31.12.2027", "In der Schule"],
+    ["2027-02-17", "iGEM", "Ende des Frühbuchertarifs · 15 Uhr MEZ", "igem", null, "Wettbewerb", "muse", "Teams · ab 13 Jahren am 31.03.2027", "Online"],
     ["2027-02-18", "jugend creativ", "Bundesweiter Abgabeschluss", "kreativ", null, "Wettbewerb", "gmu", "Klasse 1–13 & Jugendzentren", "Bei teilnehmenden Banken"],
     ["2027-02-19", "Kasseler Tag der Mathematik", "Experimente, Vorträge und Workshops an der Universität", "kassel", null, "Workshop", "ue", "Oberstufe & Lehrkräfte", "Kassel"],
     ["2027-02-19", "Tag der Mathematik · ZFM", "Anmeldeschluss für Lehrkräfte um 18 Uhr", "zfm", null, "Wettbewerb", "u", "Ein Jahr vor dem Abitur", "Online"],
@@ -190,11 +198,13 @@
     ["2027-03-12", "Beamline for Schools", "CERN · Abgabeschluss um 23:59 Uhr MEZ", "beam", null, "Wettbewerb", "mu", "Sekundarstufe · Reise ab 16", "Online"],
     ["2027-03-12", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-13", "Tag der Mathematik · ZFM", "Gruppen- und Einzelwettbewerb des Zentrums für Mathematik", "zfm", null, "Wettbewerb", "u", "Ein Jahr vor dem Abitur", ["Augsburg", "Bensheim", "Darmstadt", "Erlangen", "Frankfurt am Main", "Fulda", "Ingolstadt", "Kassel", "Münster", "Wetzlar", "Karlsruhe", "Konstanz", "Saarbrücken", "Tübingen", "Ulm"]],
+    ["2027-03-15", "BundesUmweltWettbewerb", "Anmelde- und Abgabeschluss für Umweltprojekte", "buw", null, "Wettbewerb", "gmus", "10–20 Jahre am 15. März", "Online"],
     ["2027-03-17", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-18", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-19", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-19", "DOPPLERS", "Physik im Team", "dopplers", "2027-03-21", "Wettbewerb", "s", "Studierende ab 18 Jahren", "Heidelberg"],
     ["2027-03-20", "PhysikOlympiade", "Start der Finalrunde", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Jülich"],
+    ["2027-03-31", "iGEM", "Ende der regulären Teamanmeldung · 16 Uhr MESZ", "igem", null, "Wettbewerb", "muse", "Teams · ab 13 Jahren am 31.03.2027", "Online"],
     ["2027-04-01", "Orpheus-Seminar", "Physikseminar", "orpheus", "2027-04-04", "Workshop", "mu", "Schülerinnen und Schüler", "Heidelberg"],
     ["2027-04-02", "IMO-Auswahl", "3. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-04-06", "Workshop", "mu", "Schule · nur nach Qualifikation", "Bad Homburg"],
     ["2027-04-02", "Bad Honnef Physics School", "Maschinelles Lernen für atomistische Simulationen", "ml", "2027-04-07", "Workshop", "se", "Studierende & Forschende", "Bad Honnef"],
@@ -216,8 +226,9 @@
     ["2027-05-13", "Jugend musiziert", "Bundeswettbewerb", "bonn", "2027-05-19", "Wettbewerb", "mus", "Ab Jahrgang 2006 · je nach Kategorie", "Bonn"],
     ["2027-05-14", "KoMa 96", "Austausch der Mathematikfachschaften im Sommersemester", "koma", "2027-05-19", "Netzwerktreffen", "s", "Mathematikstudierende", "Hannover"],
     ["2027-05-15", "IMO-Auswahl", "Abschlussseminar für das deutsche Team", "imoTeam", "2027-05-22", "Workshop", "mu", "Schule · nur nach Qualifikation", "Oberwolfach"],
-    ["2027-05-17", "BiologieOlympiade", "Start der vierten Runde", "ibo", null, "Wettbewerb", "mu", "Schule · geboren ab 30.06.2007", "Kiel"],
+    ["2027-05-17", "BiologieOlympiade", "Vierte Runde am IPN", "ibo", "2027-05-22", "Wettbewerb", "mu", "Schule · geboren ab 30.06.2007", "Kiel"],
     ["2027-05-18", "Tag der Mathematik Schleswig-Holstein", "Teamwettbewerb an der CAU Kiel", "tdmSH", null, "Wettbewerb", "mu", "Schulteams aus Schleswig-Holstein", "Kiel"],
+    ["2027-05-26", "iGEM", "Letzte Anmeldefrist für Teams · 16 Uhr MESZ", "igem", null, "Wettbewerb", "muse", "Teams · ab 13 Jahren am 31.03.2027", "Online"],
     ["2027-05-28", "DPG-Laborbesichtigung", "Heraeus Quarzglas", "heraeus", null, "Netzwerktreffen", "s", "Studierende", "Kleinostheim"],
     ["2027-05-30", "Mathematik-Olympiade", "Bundesrunde der 66. Olympiade", "mo", "2027-06-02", "Wettbewerb", "mu", "Ab Klasse 8 · nur nach Qualifikation", "Kaiserslautern"],
     ["2027-06-02", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
@@ -248,6 +259,7 @@
     ["2027-09-08", "DMV-Studierendenkonferenz", "Eigene Arbeiten vorstellen und andere Mathematikstudierende treffen", "stukon", "2027-09-10", "Netzwerktreffen", "s", "Studierende & Absolventen der Mathematik", "Marburg"],
     ["2027-09-13", "Deutscher Kongress für Geographie", "Mit Tag der Jungen Geographie", "dkg", "2027-09-17", "Netzwerktreffen", "se", "Studierende & Fachpublikum", "Bonn"],
     ["2027-09-20", "JuniorScienceOlympiade", "Start des Bundesfinales", "ijso", null, "Wettbewerb", "gm", "Unter 16 Jahren am Jahresende", "Hannover"],
+    ["2027-10-18", "iGEM Grand Jamboree", "Projektpräsentationen und Austausch im Paris Convention Centre", "jamboree", "2027-10-21", "Netzwerktreffen", "muse", "Schulteams, Studierende & Fachpublikum", "Paris, Frankreich"],
     ["2027-10-29", "KoMa 97", "Austausch der Mathematikfachschaften im Wintersemester", "koma", "2027-11-02", "Netzwerktreffen", "s", "Mathematikstudierende", "Wien, Österreich"]
   ].map(([date,title,detail,source,end,type,groups,audience,place]) =>
     ({date,title,detail,source,end,type,groups,audience,place}));
@@ -354,20 +366,20 @@
     return li;
   }
 
-  let selected = '', expanded = false, current, columns;
-  let age, locationFilter, historyButton, count, path, types;
-  function select(label,all,options) {
+  let selected = '', earlierRows = 0, laterRows = 0, current, columns = 1;
+  let age, locationFilter, historyButton, futureButton, lessPast, lessFuture, count, path, types;
+  function select(label,all,options,container = strip.querySelector('.filters'),change = filter) {
     const box = node('label','',label);
     const field = node('select');
     field.add(new Option(all,''));
     for (const [value,name] of options) field.add(new Option(name,value));
-    field.onchange = filter;
+    field.onchange = change;
     box.append(field);
-    strip.querySelector('.filters').append(box);
+    container.append(box);
     return field;
   }
   function filter() {
-    expanded = false;
+    earlierRows = laterRows = 0;
     draw();
   }
   function setup() {
@@ -375,14 +387,28 @@
       <div class="board-title"><h2><span class="fach" aria-hidden="true"></span>Fachticker</h2>
       <span role="status"></span></div>
       <div class="filters"><div class="types" role="group" aria-label="Veranstaltungsart"></div></div>
-      <div class="board-tools"><button aria-controls="termine"></button><button>Filter zurücksetzen</button></div>
-      <div id="termine"></div>`;
+      <div class="board-tools">
+        <button aria-controls="termine"></button>
+        <button aria-controls="termine">Frühere ausblenden</button>
+        <button>Filter zurücksetzen</button>
+      </div>
+      <div id="termine"></div>
+      <div class="more-tools">
+        <button aria-controls="termine"></button>
+        <button aria-controls="termine">Spätere ausblenden</button>
+      </div>`;
     count = strip.querySelector('[role=status]');
     types = strip.querySelector('.types');
     path = strip.querySelector('#termine');
     historyButton = strip.querySelector('.board-tools button');
-    historyButton.onclick = () => {expanded = !expanded; draw();};
-    historyButton.nextElementSibling.onclick = () => {selected = age.value = locationFilter.value = ''; filter();};
+    lessPast = historyButton.nextElementSibling;
+    futureButton = strip.querySelector('.more-tools button');
+    lessFuture = futureButton.nextElementSibling;
+    historyButton.onclick = () => {earlierRows++; draw(); if (historyButton.hidden) lessPast.focus({preventScroll:true});};
+    lessPast.onclick = () => {earlierRows = 0; draw(); historyButton.focus({preventScroll:true});};
+    futureButton.onclick = () => {laterRows += 2; draw(); if (futureButton.hidden) lessFuture.focus({preventScroll:true});};
+    lessFuture.onclick = () => {laterRows = 0; draw(); futureButton.focus();};
+    lessPast.nextElementSibling.onclick = () => {selected = age.value = locationFilter.value = ''; filter();};
     for (const key of ['',...Object.keys(icons)]) {
       const btn = node('button',key ? 'ico-'+icons[key] : '',key || 'Alle');
       btn.value = key;
@@ -406,18 +432,24 @@
     const rows = groupedEvents(matches,current);
     const past = rows.filter(e => last(e) < current).sort((a,b) => last(a).localeCompare(last(b)));
     const upcoming = rows.filter(e => last(e) >= current);
-    const preview = upcoming.length ? 1 : columns || 1;
-    const earlier = Math.max(0,past.length-preview);
-    historyButton.hidden = !earlier;
-    historyButton.setAttribute('aria-expanded',String(expanded));
-    historyButton.textContent = expanded ? '− Frühere ausblenden' : '+ Frühere Termine ('+earlier+')';
-    count.textContent = matches.length + (matches.length === 1 ? ' Termin' : ' Termine');
+    // Drei Startreihen. Jede Richtung lässt sich unabhängig weiter öffnen.
+    const preview = Math.min(past.length,upcoming.length ? 1 : columns);
+    const start = Math.max(0,past.length - preview - earlierRows * columns);
+    const end = (3 + laterRows) * columns - preview;
+    const more = Math.max(0,upcoming.length - end);
+    historyButton.hidden = !start;
+    lessPast.hidden = !earlierRows || past.length <= preview;
+    futureButton.hidden = !more;
+    lessFuture.hidden = !laterRows || upcoming.length <= 3 * columns - preview;
+    historyButton.textContent = '+ Frühere Termine ('+Math.min(start,columns)+')';
+    futureButton.textContent = '+ Spätere Termine ('+Math.min(more,2 * columns)+')';
+    const shown = [...past.slice(start), ...upcoming.slice(0,end)];
+    count.textContent = shown.length + ' von ' + rows.length + (rows.length === 1 ? ' Eintrag' : ' Einträgen');
     path.replaceChildren();
     if (!rows.length) {
       path.append(node('p','no-results','Keine passenden Termine. Wähle eine andere Altersgruppe, Veranstaltungsart oder einen anderen Ort.'));
       return;
     }
-    const shown = [...past.slice(expanded ? 0 : earlier), ...upcoming];
     let row;
     const width = columns || 1;
     for (let i=0; i<shown.length; i++) {
@@ -442,6 +474,40 @@
       path.append(pin,node('p','no-results','Für diese Auswahl sind keine weiteren Termine angekündigt.'));
     }
   }
+  const finder = document.querySelector('.finder');
+  let finderAge, finderType;
+  function updateFinder() {
+    if (!finder) return;
+    if (!finderAge) {
+      const fields = finder.querySelector('.finder-fields');
+      finderAge = select('Altersgruppe','Alle Altersgruppen',Object.entries(levels),fields,updateFinder);
+      finderType = select('Veranstaltungsart','Alle Arten',Object.keys(icons).map(k => [k,k]),fields,updateFinder);
+      finder.hidden = false;
+    }
+    const result = finder.querySelector('.suggestions');
+    result.replaceChildren();
+    const seen = new Set();
+    const matches = local.filter(e => last(e) >= current && e.groups.includes(finderAge.value) &&
+      (!finderType.value || finderType.value === e.type));
+    for (const e of groupedEvents(matches,current)) {
+      const subject = category[e.source];
+      if (seen.has(subject)) continue;
+      seen.add(subject);
+      const link = node('a','suggestion');
+      link.href = sources[e.source];
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      const date = node('time','',format(e.date)+(e.end ? ' – '+format(e.end) : ''));
+      date.dateTime = e.date;
+      const heading = node('div','date-row');
+      heading.append(node('span','fach fach-'+subject,subjects[subject]),date);
+      link.append(heading,node('strong','',e.title+' ↗'),node('span','',e.detail),
+        node('span','',e.audience+' · '+(Array.isArray(e.place) ? e.place.length+' Standorte' : e.place)));
+      result.append(link);
+      if (seen.size === 3) break;
+    }
+    if (!seen.size) result.append(node('p','','Zurzeit keine passenden Termine. Probiere eine andere Auswahl.'));
+  }
   function refresh() {
     const today = berlin.format(new Date());
     if (current === today) return;
@@ -449,9 +515,10 @@
     document.getElementById('y').textContent = current.slice(0,4);
     if (strip) {draw(); return;}
     const rows = groupedEvents(local,today);
+    updateFinder();
     function render(id,items) {
       const list = document.getElementById(id);
-      list.replaceChildren(...items.slice(0,5).map(e => card(e,today)));
+      list.replaceChildren(...items.slice(0,10).map(e => card(e,today)));
       if (!items.length) list.textContent = 'Noch keine Termine verfügbar.';
     }
     render('past',rows.filter(e => last(e)<today).sort((a,b) => last(b).localeCompare(last(a))));
