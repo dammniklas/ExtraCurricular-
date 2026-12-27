@@ -57,12 +57,19 @@
     
     <section class="hero">
       <h1 class="title">ExtraCurricular</h1>
-      <p class="subtitle">
-        
-      </p>
+      <p class="subtitle">Live-Ticker · Wettbewerbe und Fristen</p>
     </section>
 
-    <!-- Textblock -->
+    <div class="home-grid">
+      <section class="card-inner timeline history" aria-labelledby="past-title">
+        <h2 class="pill" id="past-title">Zuletzt</h2>
+        <ol tabindex="0" aria-label="Vergangene Termine" id="past"></ol>
+      </section>
+      <section class="card-inner timeline upcoming" aria-labelledby="next-title">
+        <h2 class="pill" id="next-title">Als Nächstes</h2>
+        <ol tabindex="0" aria-label="Anstehende Termine" id="next"></ol>
+      </section>
+      
     <section class="card text-card" aria-labelledby="intro">
       <div class="card-inner">
         <span class="pill" id="intro">DIE IDEE</span>
@@ -73,7 +80,7 @@
             besonders begeistern und solche, die von ihrem versteckten Talent noch nicht wissen.
           </p>
           <br>
-          <p><strong>Klickt einfach auf <a href="uebersicht.html">Übersicht</a> und findet das passende für euch!</strong></p><br>
+          <p><strong>Klickt einfach auf <a href="uebersicht.html">Übersicht</a> und findet das Passende für euch!</strong></p><br>
           <p>
             <strong>ExtraCurricular</strong> bündelt alles, was außerhalb des Stundenplans passiert.
           </p>
@@ -87,12 +94,15 @@
       </div>
     </section>
 
+    </div>
+    <noscript>Für den Live-Ticker bitte JavaScript aktivieren.</noscript>
+    <script defer src="termine.js"></script>
   </main>
 
   <!-- Platzhalter-Abschnitte, falls du später mehr Inhalte verlinken willst -->
 
   <footer>
-    @ExtraCurricular 2025. Alle Rechte vorbehalten. <a href="impressum.html">Impressum</a> 
+    @ExtraCurricular <span id="y">2026</span>. Alle Rechte vorbehalten. <a href="impressum.html">Impressum</a> 
   </footer>
 
 
