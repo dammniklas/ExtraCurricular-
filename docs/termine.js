@@ -1,6 +1,22 @@
 // Pro Eintrag ein Stichtag in deutscher Ortszeit. Bei mehrtägigen Runden den Beginn kennzeichnen.
 (() => {
+  const subjects = {
+    physik:'Physik', mathematik:'Mathematik', philosophie:'Philosophie',
+    geschichte:'Geschichte', politik:'Politik', chemie:'Chemie', informatik:'Informatik',
+    musik:'Musik', begabt:'Begabtenstiftungen', sprachen:'Sprachen', biologie:'Biologie',
+    geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
+  };
+  const category = {
+    dopplers:'physik', ipho:'physik', ibo:'biologie', icho:'chemie', ijso:'wissenschaften',
+    forschung:'wissenschaften', advent:'mathematik', math:'mathematik', bwinf:'informatik',
+    essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
+  };
   const sources = {
+    dopplers:'https://www.dpg-physik.de/veranstaltungen/2027/dopplers-2027',
+    essay:'https://phil-essay.de/',
+    jumu:'https://www.jugend-musiziert.org/teilnehmen/anmelden',
+    bwfs:'https://www.bundeswettbewerb-fremdsprachen.de/solo',
+    koerber:'https://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen/beitrag-einreichen/',
     advent: 'https://www.mathe-im-advent.de/de/',
     forschung: 'https://www.jugend-forscht.de/presse/pressemitteilungen/archiv/endspurt-bei-jugend-forscht-am-30-november-ist-anmeldeschluss-fuer-die-wettbewerbsrunde-2027.html',
     ipho: 'https://www.scienceolympiaden.de/ipho',
@@ -10,7 +26,14 @@
     bwinf: 'https://bwinf.de/aktuelles/termine/',
     math: 'https://www.mathe-kaenguru.de/'
   };
+  // Start, Titel, Kurztext, Quelle, optional letzter Veranstaltungstag (inklusive).
   const events = [
+    ['2026-11-15','Jugend musiziert','Anmeldeschluss für 2027','jumu'],
+    ['2026-11-19','Philosophischer Essay','Einsendeschluss','essay'],
+    ['2026-11-23','Jugendwettbewerb Informatik','Abgabeschluss der dritten Runde','bwinf'],
+    ['2027-01-21','Bundeswettbewerb Fremdsprachen','SOLO · Wettbewerbstag','bwfs'],
+    ['2027-02-28','Geschichtswettbewerb des Bundespräsidenten','Einsendeschluss um 23:59 Uhr','koerber'],
+    ['2027-03-19','DOPPLERS','Physik-Teamwettbewerb für Studierende · Heidelberg','dopplers','2027-03-21'],
     ['2026-09-25','BiologieOlympiade','Ende der ersten Runde','ibo'],
     ['2026-11-01','JuniorScienceOlympiade','Start der Aufgabenrunde','ijso'],
     ['2026-11-09','Informatik-Biber','Start der Biberwochen','bwinf'],
@@ -49,7 +72,7 @@
     function render(id, rows) {
       const list = document.getElementById(id);
       list.replaceChildren();
-      for (const [date,title,detail,source] of rows.slice(0,10)) {
+      for (const [date,title,detail,source,end] of rows.slice(0,15)) {
         const li = document.createElement('li');
         const a = document.createElement('a');
         a.href = sources[source];
@@ -58,18 +81,29 @@
         const time = document.createElement('time');
         time.dateTime = date;
         time.textContent = (date === today ? 'Heute · ' : '') + date.split('-').reverse().join('.');
+        if (end) {
+          const first = date.slice(0,7) === end.slice(0,7) ? date.slice(-2)+'.' : date.split('-').reverse().join('.');
+          time.textContent = first + '–' + end.split('-').reverse().join('.');
+          if (date <= today && today <= end) time.textContent = 'Läuft · ' + time.textContent;
+        }
+        const badge = document.createElement('span');
+        badge.className = 'fach fach-' + category[source];
+        badge.textContent = subjects[category[source]];
+        const row = document.createElement('div');
+        row.className = 'date-row';
+        row.append(time,badge);
         const name = document.createElement('strong');
         name.textContent = title;
         const note = document.createElement('span');
         note.textContent = detail;
-        a.append(time,name,note);
+        a.append(row,name,note);
         li.append(a);
         list.append(li);
       }
       if (!rows.length) list.textContent = 'Noch keine Termine verfügbar.';
     }
-    render('past', events.filter(e => e[0] < today).reverse());
-    render('next', events.filter(e => e[0] >= today));
+    render('past', events.filter(e => (e[4] || e[0]) < today).sort((a,b) => (b[4] || b[0]).localeCompare(a[4] || a[0])));
+    render('next', events.filter(e => (e[4] || e[0]) >= today));
   }
   refresh();
   document.getElementById('y').textContent = current.slice(0,4);
