@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Gustav-Adolf-Werk
+BEGIN:VEVENT
+UID:gaw%7C2027-01-31%7CGustav-Adolf-Werk%7C%C3%9Cber%20die%20Partnerkirche@
+ extra-curricular.de
+DTSTAMP:20261228T111023Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Frist · Gustav-Adolf-Werk
+DESCRIPTION:Bewerbungsschluss bei der GAW-Zentrale · über die Partnerkirc
+ he bewerben · Theologie · zweite Ausbildungshälfte\nhttps://www.gustav-
+ adolf-werk.de/stipendien.html
+LOCATION:Über die Partnerkirche
+URL:https://www.gustav-adolf-werk.de/stipendien.html
+END:VEVENT
+END:VCALENDAR

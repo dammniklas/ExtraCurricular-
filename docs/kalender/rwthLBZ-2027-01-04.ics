@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Aachener Schul-Hochschul-Fachtag
+BEGIN:VEVENT
+UID:rwthLBZ%7C2027-01-04%7CAachener%20Schul-Hochschul-Fachtag%7COnline@extr
+ a-curricular.de
+DTSTAMP:20261228T111023Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Frist · Aachener Schul-Hochschul-Fachtag
+DESCRIPTION:Anmeldeschluss für die Workshops am 6. Januar · Studierende u
+ nd Lehrkräfte\nhttps://www.lbz.rwth-aachen.de/cms/lbz/forschung/Forschung
+ skooperation/Aachener-Schul-Hochschul-Fachtag/~rnvxt/Aachener-Schul-Hochsc
+ hul-Fachtag-2027/
+LOCATION:Online
+URL:https://www.lbz.rwth-aachen.de/cms/lbz/forschung/Forschungskooperation/
+ Aachener-Schul-Hochschul-Fachtag/~rnvxt/Aachener-Schul-Hochschul-Fachtag-2
+ 027/
+END:VEVENT
+END:VCALENDAR

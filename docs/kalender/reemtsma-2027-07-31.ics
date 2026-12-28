@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Reemtsma Begabtenförderungswerk
+BEGIN:VEVENT
+UID:reemtsma%7C2027-07-31%7CReemtsma%20Begabtenf%C3%B6rderungswerk%7COnline
+ @extra-curricular.de
+DTSTAMP:20261228T111024Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Frist · Reemtsma Begabtenförderungswerk
+DESCRIPTION:Bewerbungsschluss für das Wintersemester 2027/28 · Oberstufe 
+ oder Studium · 1.–9. Semester\nhttps://reemtsma-stipendium.de/bewerbung
+ -faq/
+LOCATION:Online
+URL:https://reemtsma-stipendium.de/bewerbung-faq/
+END:VEVENT
+END:VCALENDAR

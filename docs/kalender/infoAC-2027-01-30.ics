@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:InfoSphere · Tag der offenen Tür
+BEGIN:VEVENT
+UID:infoAC%7C2027-01-30%7CInfoSphere%20%C2%B7%20Tag%20der%20offenen%20T%C3%
+ BCr%7CAachen@extra-curricular.de
+DTSTAMP:20261228T111023Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:InfoSphere · Tag der offenen Tür
+DESCRIPTION:Informatik zum Ausprobieren an der RWTH · 11–14 Uhr · Alle 
+ Altersgruppen\nhttps://www.infosphere.rwth-aachen.de/go/id/bphaef/
+LOCATION:Aachen
+URL:https://www.infosphere.rwth-aachen.de/go/id/bphaef/
+END:VEVENT
+END:VCALENDAR

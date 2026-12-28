@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:World Robot Olympiad · Aachen
+BEGIN:VEVENT
+UID:wroAC%7C2027-04-24%7CWorld%20Robot%20Olympiad%20%C2%B7%20Aachen%7CAache
+ n@extra-curricular.de
+DTSTAMP:20261228T111023Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:World Robot Olympiad · Aachen
+DESCRIPTION:Regionalwettbewerb am St. Leonhard Gymnasium · Eintritt frei 
+ · Kinder- und Jugendteams · Publikum willkommen\nhttps://www.worldroboto
+ lympiad.de/saison-2027/wettbewerbe/640/aachen
+LOCATION:Aachen
+URL:https://www.worldrobotolympiad.de/saison-2027/wettbewerbe/640/aachen
+END:VEVENT
+END:VCALENDAR

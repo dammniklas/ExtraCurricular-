@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:bonding · RWTH Aachen
+BEGIN:VEVENT
+UID:bondAC%7C2027-11-02%7Cbonding%20%C2%B7%20RWTH%20Aachen%7CAachen@extra-c
+ urricular.de
+DTSTAMP:20261228T111024Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:bonding · RWTH Aachen
+DESCRIPTION:Fachübergreifende Firmenkontaktmesse · Studierende und Absolv
+ enten\nhttps://firmenkontaktmesse.de/aachen/messe/die-messe
+LOCATION:Aachen
+URL:https://firmenkontaktmesse.de/aachen/messe/die-messe
+END:VEVENT
+END:VCALENDAR
