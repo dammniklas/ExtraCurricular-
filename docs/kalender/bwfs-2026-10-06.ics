@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundeswettbewerb Fremdsprachen
+BEGIN:VEVENT
+UID:bwfs%7C2026-10-06%7CBundeswettbewerb%20Fremdsprachen%7COnline@extra-cur
+ ricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Frist · Bundeswettbewerb Fremdsprachen
+DESCRIPTION:Anmeldeschluss für SOLO\, SOLO Plus und TEAM Schule · Ab Klas
+ se 6 je nach Format\nhttps://www.bundeswettbewerb-fremdsprachen.de/solo
+LOCATION:Online
+URL:https://www.bundeswettbewerb-fremdsprachen.de/solo
+END:VEVENT
+END:VCALENDAR

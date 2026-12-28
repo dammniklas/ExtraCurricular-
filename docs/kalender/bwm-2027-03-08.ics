@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundeswettbewerb Mathematik
+BEGIN:VEVENT
+UID:bwm%7C2027-03-08%7CBundeswettbewerb%20Mathematik%7CPostversand@extra-cu
+ rricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Frist · Bundeswettbewerb Mathematik
+DESCRIPTION:Einsendeschluss der ersten Runde · nur per Post · Alle Klasse
+ n mit Bildungsziel Abitur\nhttps://www.mathe-wettbewerbe.de/bundeswettbewe
+ rb-mathematik
+LOCATION:Postversand
+URL:https://www.mathe-wettbewerbe.de/bundeswettbewerb-mathematik
+END:VEVENT
+END:VCALENDAR

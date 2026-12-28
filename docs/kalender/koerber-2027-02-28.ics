@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Geschichtswettbewerb des Bundespräsidenten
+BEGIN:VEVENT
+UID:koerber%7C2027-02-28%7CGeschichtswettbewerb%20des%20Bundespr%C3%A4siden
+ ten%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Frist · Geschichtswettbewerb des Bundespräsidenten
+DESCRIPTION:Einsendeschluss um 23:59 Uhr · Bis 21 Jahre\nhttps://koerber-s
+ tiftung.de/projekte/geschichtswettbewerb/mitmachen/beitrag-einreichen/
+LOCATION:Online
+URL:https://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen/bei
+ trag-einreichen/
+END:VEVENT
+END:VCALENDAR

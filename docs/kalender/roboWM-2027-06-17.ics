@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:RoboCup
+BEGIN:VEVENT
+UID:roboWM%7C2027-06-17%7CRoboCup%7CN%C3%BCrnberg@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270622
+SUMMARY:RoboCup
+DESCRIPTION:Robotik-WM mit RoboCupJunior · Schulteams\, Studium & Forschun
+ g\nhttps://2027.robocup.org/de/
+LOCATION:Nürnberg
+URL:https://2027.robocup.org/de/
+END:VEVENT
+END:VCALENDAR

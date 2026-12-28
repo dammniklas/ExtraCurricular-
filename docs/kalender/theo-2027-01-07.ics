@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:jDPG-Theoworkshop
+BEGIN:VEVENT
+UID:theo%7C2027-01-07%7CjDPG-Theoworkshop%7CAltleiningen@extra-curricular.d
+ e
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:jDPG-Theoworkshop
+DESCRIPTION:Symmetries in Physics · Fortgeschrittenes Studium & Promotion\
+ nhttps://www.dpg-physik.de/veranstaltungen/2027/theoworkshop-2027-symmetri
+ es-in-physics-jdpg?set_language=de
+LOCATION:Altleiningen
+URL:https://www.dpg-physik.de/veranstaltungen/2027/theoworkshop-2027-symmet
+ ries-in-physics-jdpg?set_language=de
+END:VEVENT
+END:VCALENDAR

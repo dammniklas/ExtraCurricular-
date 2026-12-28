@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:COMAP · MCM & ICM
+BEGIN:VEVENT
+UID:mcm%7C2027-01-28%7CCOMAP%20%C2%B7%20MCM%20%26%20ICM%7COnline@extra-curr
+ icular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270203
+SUMMARY:COMAP · MCM & ICM
+DESCRIPTION:Mathematische Modellierung in Teams bis drei Personen · Ende 2
+ . Februar um 2 Uhr MEZ · Schule & Bachelorstudium\nhttps://www.contest.co
+ map.com/undergraduate/contests/mcm/instructions.php
+LOCATION:Online
+URL:https://www.contest.comap.com/undergraduate/contests/mcm/instructions.p
+ hp
+END:VEVENT
+END:VCALENDAR

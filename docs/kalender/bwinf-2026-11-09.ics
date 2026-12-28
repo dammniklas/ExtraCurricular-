@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Informatik-Biber
+BEGIN:VEVENT
+UID:bwinf%7C2026-11-09%7CInformatik-Biber%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Informatik-Biber
+DESCRIPTION:Start der Biberwochen · Klasse 3–13\nhttps://bwinf.de/aktuel
+ les/termine/
+LOCATION:Online
+URL:https://bwinf.de/aktuelles/termine/
+END:VEVENT
+END:VCALENDAR

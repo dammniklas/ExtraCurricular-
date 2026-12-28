@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:BundesUmweltWettbewerb
+BEGIN:VEVENT
+UID:buw%7C2027-03-15%7CBundesUmweltWettbewerb%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Frist · BundesUmweltWettbewerb
+DESCRIPTION:Anmelde- und Abgabeschluss für Umweltprojekte · 10–20 Jahre
+  am 15. März\nhttps://www.scienceolympiaden.de/buw/termine/teilnahmeschlu
+ ss
+LOCATION:Online
+URL:https://www.scienceolympiaden.de/buw/termine/teilnahmeschluss
+END:VEVENT
+END:VCALENDAR

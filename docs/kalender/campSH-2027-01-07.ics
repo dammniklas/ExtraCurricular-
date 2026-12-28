@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Frühlingscamp Lübeck
+BEGIN:VEVENT
+UID:campSH%7C2027-01-07%7CFr%C3%BChlingscamp%20L%C3%BCbeck%7COnline@extra-c
+ urricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Frühlingscamp Lübeck
+DESCRIPTION:Anmeldestart für das Mathe-Camp im April · Klasse 5–10 in S
+ chleswig-Holstein\nhttps://www.mathe-sh.de/fruehlingscamp-der-universitaet
+ -zu-luebeck-2027/
+LOCATION:Online
+URL:https://www.mathe-sh.de/fruehlingscamp-der-universitaet-zu-luebeck-2027
+ /
+END:VEVENT
+END:VCALENDAR

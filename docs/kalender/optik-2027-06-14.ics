@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DPG-Fortbildung Optik
+BEGIN:VEVENT
+UID:optik%7C2027-06-14%7CDPG-Fortbildung%20Optik%7CBad%20Honnef@extra-curri
+ cular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:DPG-Fortbildung Optik
+DESCRIPTION:Optik im Unterricht · Lehramtsstudierende & Lehrkräfte\nhttps
+ ://www.dpg-physik.de/veranstaltungen/2027/optik?set_language=de
+LOCATION:Bad Honnef
+URL:https://www.dpg-physik.de/veranstaltungen/2027/optik?set_language=de
+END:VEVENT
+END:VCALENDAR

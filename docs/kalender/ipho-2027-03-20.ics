@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:PhysikOlympiade
+BEGIN:VEVENT
+UID:ipho%7C2027-03-20%7CPhysikOlympiade%7CJ%C3%BClich@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:PhysikOlympiade
+DESCRIPTION:Start der Finalrunde · Schule · geboren ab 01.07.2007\nhttps:
+ //www.scienceolympiaden.de/ipho
+LOCATION:Jülich
+URL:https://www.scienceolympiaden.de/ipho
+END:VEVENT
+END:VCALENDAR

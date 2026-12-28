@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:START-Stipendium
+BEGIN:VEVENT
+UID:start%7C2027-02-01%7CSTART-Stipendium%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:START-Stipendium
+DESCRIPTION:Bewerbungsstart für das Schuljahr 2027/28 · Schule · mit Mig
+ rationsbezug\nhttps://start-stiftung.de/fuer-schueler/fragen-antworten/
+LOCATION:Online
+URL:https://start-stiftung.de/fuer-schueler/fragen-antworten/
+END:VEVENT
+END:VCALENDAR

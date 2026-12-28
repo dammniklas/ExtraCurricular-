@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:ATLAS-Masterclass
+BEGIN:VEVENT
+UID:mainz%7C2027-03-09%7CATLAS-Masterclass%7CMainz@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ATLAS-Masterclass
+DESCRIPTION:Netzwerk Teilchenwelt · Ab Klasse 10\nhttps://teilchenwelt.de/
+ event/international-masterclass-atlas-in-mainz-2027-03-09-85105/
+LOCATION:Mainz
+URL:https://teilchenwelt.de/event/international-masterclass-atlas-in-mainz-
+ 2027-03-09-85105/
+END:VEVENT
+END:VCALENDAR

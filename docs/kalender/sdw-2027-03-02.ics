@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Studienförderwerk Klaus Murmann
+BEGIN:VEVENT
+UID:sdw%7C2027-03-02%7CStudienf%C3%B6rderwerk%20Klaus%20Murmann%7COnline@ex
+ tra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Frist · Studienförderwerk Klaus Murmann
+DESCRIPTION:Bewerbungsschluss um 13 Uhr MEZ · ab 11. Januar · Studierende
+ \nhttps://www.sdw.org/studierende-und-promovierende/stipendien-fuer-studie
+ rende/
+LOCATION:Online
+URL:https://www.sdw.org/studierende-und-promovierende/stipendien-fuer-studi
+ erende/
+END:VEVENT
+END:VCALENDAR

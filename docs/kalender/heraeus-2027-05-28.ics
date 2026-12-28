@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DPG-Laborbesichtigung
+BEGIN:VEVENT
+UID:heraeus%7C2027-05-28%7CDPG-Laborbesichtigung%7CKleinostheim@extra-curri
+ cular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:DPG-Laborbesichtigung
+DESCRIPTION:Heraeus Quarzglas · Studierende\nhttps://www.dpg-physik.de/akt
+ ivitaeten-und-programme/programme/laborbesichtigungsprogramm/programmtermi
+ ne/laborbesichtigung-heraeus-quarzglas-gmbh-co-kg
+LOCATION:Kleinostheim
+URL:https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbes
+ ichtigungsprogramm/programmtermine/laborbesichtigung-heraeus-quarzglas-gmb
+ h-co-kg
+END:VEVENT
+END:VCALENDAR

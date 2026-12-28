@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Internationale Linguistik-Olympiade
+BEGIN:VEVENT
+UID:iol%7C2027-07-21%7CInternationale%20Linguistik-Olympiade%7CBangkok%2C%2
+ 0Thailand@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270729
+SUMMARY:Internationale Linguistik-Olympiade
+DESCRIPTION:24. Olympiade · Nationalteams · Deutsche Auswahl · 14–19 J
+ ahre empfohlen\nhttps://ioling.org/upcoming/
+LOCATION:Bangkok\, Thailand
+URL:https://ioling.org/upcoming/
+END:VEVENT
+END:VCALENDAR

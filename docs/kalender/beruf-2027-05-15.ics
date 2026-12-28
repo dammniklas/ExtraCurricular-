@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundeswettbewerb Fremdsprachen
+BEGIN:VEVENT
+UID:beruf%7C2027-05-15%7CBundeswettbewerb%20Fremdsprachen%7COnline@extra-cu
+ rricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Frist · Bundeswettbewerb Fremdsprachen
+DESCRIPTION:TEAM Beruf · Einsendeschluss · Ausbildung oder berufliche Sch
+ ule · bis 27 Jahre\nhttps://www.bundeswettbewerb-fremdsprachen.de/team-be
+ ruf
+LOCATION:Online
+URL:https://www.bundeswettbewerb-fremdsprachen.de/team-beruf
+END:VEVENT
+END:VCALENDAR

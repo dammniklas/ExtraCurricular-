@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Deutsche Linguistik-Olympiade
+BEGIN:VEVENT
+UID:dlo%7C2027-02-27%7CDeutsche%20Linguistik-Olympiade%7COnline@extra-curri
+ cular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270308
+SUMMARY:Deutsche Linguistik-Olympiade
+DESCRIPTION:Zweite Runde · nach Qualifikation · Empfohlen ab Klasse 8\nht
+ tps://linguistikolympiade.de/auswahlwettbewerb/
+LOCATION:Online
+URL:https://linguistikolympiade.de/auswahlwettbewerb/
+END:VEVENT
+END:VCALENDAR

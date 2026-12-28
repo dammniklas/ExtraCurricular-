@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:IMO-Auswahl
+BEGIN:VEVENT
+UID:imoTeam%7C2027-05-15%7CIMO-Auswahl%7COberwolfach@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270523
+SUMMARY:IMO-Auswahl
+DESCRIPTION:Abschlussseminar für das deutsche Team · Schule · nur nach Q
+ ualifikation\nhttps://www.mathe-wettbewerbe.de/internationale-mathematik-o
+ lympiade
+LOCATION:Oberwolfach
+URL:https://www.mathe-wettbewerbe.de/internationale-mathematik-olympiade
+END:VEVENT
+END:VCALENDAR

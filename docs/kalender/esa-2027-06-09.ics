@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:ESA · Geant4 Space Users Workshop
+BEGIN:VEVENT
+UID:esa%7C2027-06-09%7CESA%20%C2%B7%20Geant4%20Space%20Users%20Workshop%7CN
+ oordwijk%2C%20Niederlande@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:ESA · Geant4 Space Users Workshop
+DESCRIPTION:Strahlungssimulation · Forschende & Fachleute\nhttps://indico.
+ esa.int/event/699/overview
+LOCATION:Noordwijk\, Niederlande
+URL:https://indico.esa.int/event/699/overview
+END:VEVENT
+END:VCALENDAR

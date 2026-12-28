@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Deutsche SchülerAkademie
+BEGIN:VEVENT
+UID:akademie%7C2027-07-15%7CDeutsche%20Sch%C3%BClerAkademie%7CRo%C3%9Fleben
+ @extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270801
+SUMMARY:Deutsche SchülerAkademie
+DESCRIPTION:Sommerakademie · Klasse 10–12\nhttps://www.schuelerakademien
+ .de/deutsche-schuelerakademie
+LOCATION:Roßleben
+URL:https://www.schuelerakademien.de/deutsche-schuelerakademie
+END:VEVENT
+END:VCALENDAR

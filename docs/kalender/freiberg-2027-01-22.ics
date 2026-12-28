@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Frühjahrsakademie Mathematik
+BEGIN:VEVENT
+UID:freiberg%7C2027-01-22%7CFr%C3%BChjahrsakademie%20Mathematik%7COnline@ex
+ tra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Frist · Frühjahrsakademie Mathematik
+DESCRIPTION:Bewerbung mit Aufgabenlösung per E-Mail bis heute · Ab Klasse
+  10\nhttps://tu-freiberg.de/events/fruehjahrsakademie-mathematik-2027
+LOCATION:Online
+URL:https://tu-freiberg.de/events/fruehjahrsakademie-mathematik-2027
+END:VEVENT
+END:VCALENDAR

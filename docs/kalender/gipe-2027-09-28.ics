@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:GIPE · German Italian Physics Exchange
+BEGIN:VEVENT
+UID:gipe%7C2027-09-28%7CGIPE%20%C2%B7%20German%20Italian%20Physics%20Exchan
+ ge%7CPerugia%2C%20Italien@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271003
+SUMMARY:GIPE · German Italian Physics Exchange
+DESCRIPTION:Deutsch-italienischer Physikaustausch · Programm auf Englisch 
+ · Physikstudierende\nhttps://www.dpg-physik.de/vereinigungen/fachuebergre
+ ifend/ak/akjdpg/events/internationales
+LOCATION:Perugia\, Italien
+URL:https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/eve
+ nts/internationales
+END:VEVENT
+END:VCALENDAR

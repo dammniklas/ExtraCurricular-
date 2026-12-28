@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DPG-Laborbesichtigung
+BEGIN:VEVENT
+UID:leybold%7C2027-04-08%7CDPG-Laborbesichtigung%7CK%C3%B6ln@extra-curricul
+ ar.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:DPG-Laborbesichtigung
+DESCRIPTION:Leybold Vacuum · Studierende\nhttps://www.dpg-physik.de/aktivi
+ taeten-und-programme/programme/laborbesichtigungsprogramm/programmtermine/
+ laborbesichtigung-leybold-vacuum-gmbh
+LOCATION:Köln
+URL:https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbes
+ ichtigungsprogramm/programmtermine/laborbesichtigung-leybold-vacuum-gmbh
+END:VEVENT
+END:VCALENDAR

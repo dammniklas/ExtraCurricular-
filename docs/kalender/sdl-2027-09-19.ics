@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Schultheater der Länder
+BEGIN:VEVENT
+UID:sdl%7C2027-09-19%7CSchultheater%20der%20L%C3%A4nder%7CHamburg@extra-cur
+ ricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270925
+SUMMARY:Schultheater der Länder
+DESCRIPTION:Bundeswettbewerb „Schultheater.Baustelle“ · Schultheatergr
+ uppen\nhttps://schul.theater/
+LOCATION:Hamburg
+URL:https://schul.theater/
+END:VEVENT
+END:VCALENDAR

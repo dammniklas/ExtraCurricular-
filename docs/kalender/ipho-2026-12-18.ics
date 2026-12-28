@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:PhysikOlympiade
+BEGIN:VEVENT
+UID:ipho%7C2026-12-18%7CPhysikOlympiade%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:PhysikOlympiade
+DESCRIPTION:Ergebnisse der zweiten Runde · Schule · geboren ab 01.07.2007
+ \nhttps://www.scienceolympiaden.de/ipho
+LOCATION:Online
+URL:https://www.scienceolympiaden.de/ipho
+END:VEVENT
+END:VCALENDAR

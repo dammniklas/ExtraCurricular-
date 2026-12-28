@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:QuantenAkademie
+BEGIN:VEVENT
+UID:akademie%7C2027-08-15%7CQuantenAkademie%7COrt%20offen@extra-curricular.
+ de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270831
+SUMMARY:QuantenAkademie
+DESCRIPTION:Sommerakademie · Klasse 10–12\nhttps://www.schuelerakademien
+ .de/deutsche-schuelerakademie
+LOCATION:Ort offen
+URL:https://www.schuelerakademien.de/deutsche-schuelerakademie
+END:VEVENT
+END:VCALENDAR

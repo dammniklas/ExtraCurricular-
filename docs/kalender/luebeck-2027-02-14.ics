@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Lübecker Jugendbuchtage
+BEGIN:VEVENT
+UID:luebeck%7C2027-02-14%7CL%C3%BCbecker%20Jugendbuchtage%7CL%C3%BCbeck@ext
+ ra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270221
+SUMMARY:Lübecker Jugendbuchtage
+DESCRIPTION:Lesungen und Begegnungen rund um Jugendbücher · Jugendliche 
+ · je nach Veranstaltung\nhttps://buecherpiraten.de/de/jugendbuchtage
+LOCATION:Lübeck
+URL:https://buecherpiraten.de/de/jugendbuchtage
+END:VEVENT
+END:VCALENDAR

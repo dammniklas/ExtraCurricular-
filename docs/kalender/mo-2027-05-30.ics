@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Mathematik-Olympiade
+BEGIN:VEVENT
+UID:mo%7C2027-05-30%7CMathematik-Olympiade%7CKaiserslautern@extra-curricula
+ r.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270603
+SUMMARY:Mathematik-Olympiade
+DESCRIPTION:Bundesrunde der 66. Olympiade · Ab Klasse 8 · nur nach Qualif
+ ikation\nhttps://mo-by.de/olympiade/termine/
+LOCATION:Kaiserslautern
+URL:https://mo-by.de/olympiade/termine/
+END:VEVENT
+END:VCALENDAR

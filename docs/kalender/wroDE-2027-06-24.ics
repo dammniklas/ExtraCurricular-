@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:World Robot Olympiad
+BEGIN:VEVENT
+UID:wroDE%7C2027-06-24%7CWorld%20Robot%20Olympiad%7CM%C3%BCnchen@extra-curr
+ icular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270626
+SUMMARY:World Robot Olympiad
+DESCRIPTION:Deutschlandfinale auf der automatica · Qualifizierte Jugendtea
+ ms\nhttps://www.worldrobotolympiad.de/
+LOCATION:München
+URL:https://www.worldrobotolympiad.de/
+END:VEVENT
+END:VCALENDAR

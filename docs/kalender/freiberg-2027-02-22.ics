@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Frühjahrsakademie Mathematik
+BEGIN:VEVENT
+UID:freiberg%7C2027-02-22%7CFr%C3%BChjahrsakademie%20Mathematik%7CFreiberg@
+ extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270227
+SUMMARY:Frühjahrsakademie Mathematik
+DESCRIPTION:Eine Woche Mathematik studieren an der TU Bergakademie · Ab Kl
+ asse 10\nhttps://tu-freiberg.de/events/fruehjahrsakademie-mathematik-2027
+LOCATION:Freiberg
+URL:https://tu-freiberg.de/events/fruehjahrsakademie-mathematik-2027
+END:VEVENT
+END:VCALENDAR

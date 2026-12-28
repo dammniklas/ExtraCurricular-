@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Geschichtswettbewerb des Bundespräsidenten
+BEGIN:VEVENT
+UID:historisch%7C2026-09-01%7CGeschichtswettbewerb%20des%20Bundespr%C3%A4si
+ denten%7CBundesweit@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Geschichtswettbewerb des Bundespräsidenten
+DESCRIPTION:Start der 30. Runde · Bis 21 Jahre\nhttps://koerber-stiftung.d
+ e/projekte/geschichtswettbewerb/mitmachen/
+LOCATION:Bundesweit
+URL:https://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen/
+END:VEVENT
+END:VCALENDAR

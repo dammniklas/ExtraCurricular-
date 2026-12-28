@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Jessup Moot Court
+BEGIN:VEVENT
+UID:jessupDE%7C2027-02-24%7CJessup%20Moot%20Court%7CBerlin@extra-curricular
+ .de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:Jessup Moot Court
+DESCRIPTION:Deutscher Vorentscheid im Völkerrecht · Studierende · Hochsc
+ hulteams\nhttps://www.jura.fu-berlin.de/fachbereich/einrichtungen/oeffentl
+ iches-recht/lehrende/kriegerh/Jessup-2027/index.html
+LOCATION:Berlin
+URL:https://www.jura.fu-berlin.de/fachbereich/einrichtungen/oeffentliches-r
+ echt/lehrende/kriegerh/Jessup-2027/index.html
+END:VEVENT
+END:VCALENDAR

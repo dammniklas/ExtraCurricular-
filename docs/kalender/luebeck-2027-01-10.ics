@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Lübecker Jugendbuchtage
+BEGIN:VEVENT
+UID:luebeck%7C2027-01-10%7CL%C3%BCbecker%20Jugendbuchtage%7COnline@extra-cu
+ rricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Frist · Lübecker Jugendbuchtage
+DESCRIPTION:Schreibwettbewerb „neu verflechten“ · Einsendeschluss · U
+ nter 21 Jahren\nhttps://buecherpiraten.de/de/jugendbuchtage
+LOCATION:Online
+URL:https://buecherpiraten.de/de/jugendbuchtage
+END:VEVENT
+END:VCALENDAR

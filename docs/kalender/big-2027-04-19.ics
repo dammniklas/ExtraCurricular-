@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:The Big Challenge
+BEGIN:VEVENT
+UID:big%7C2027-04-19%7CThe%20Big%20Challenge%7CIn%20der%20Schule@extra-curr
+ icular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270424
+SUMMARY:The Big Challenge
+DESCRIPTION:Englischwettbewerb auf Papier · Klasse 3–9\nhttps://www.theb
+ igchallenge.com/de
+LOCATION:In der Schule
+URL:https://www.thebigchallenge.com/de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Schwimmen
+BEGIN:VEVENT
+UID:adh%7C2027-06-25%7CDHM%20%C2%B7%20Schwimmen%7CSchw%C3%A4bisch%20Gm%C3%B
+ Cnd@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:DHM · Schwimmen
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Schwäbisch Gmünd
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

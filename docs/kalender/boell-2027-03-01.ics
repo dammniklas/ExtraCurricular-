@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Heinrich-Böll-Stiftung
+BEGIN:VEVENT
+UID:boell%7C2027-03-01%7CHeinrich-B%C3%B6ll-Stiftung%7COnline@extra-curricu
+ lar.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Frist · Heinrich-Böll-Stiftung
+DESCRIPTION:Bewerbungsschluss · Voraussetzungen der jeweiligen Runde beach
+ ten · Studierende\nhttps://www.boell.de/de/stipendium-studium?dimension1=
+ sw
+LOCATION:Online
+URL:https://www.boell.de/de/stipendium-studium?dimension1=sw
+END:VEVENT
+END:VCALENDAR

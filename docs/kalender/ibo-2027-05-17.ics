@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:BiologieOlympiade
+BEGIN:VEVENT
+UID:ibo%7C2027-05-17%7CBiologieOlympiade%7CKiel@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270523
+SUMMARY:BiologieOlympiade
+DESCRIPTION:Vierte Runde am IPN · Schule · geboren ab 30.06.2007\nhttps:/
+ /www.scienceolympiaden.de/ibo
+LOCATION:Kiel
+URL:https://www.scienceolympiaden.de/ibo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:The Big Challenge
+BEGIN:VEVENT
+UID:bigReg%7C2027-03-20%7CThe%20Big%20Challenge%7COnline@extra-curricular.d
+ e
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Frist · The Big Challenge
+DESCRIPTION:Anmeldeschluss für Schulen · Klasse 3–9\nhttps://www.thebig
+ challenge.com/de/knowledgebase/der-wettbewerb/die-anmeldung
+LOCATION:Online
+URL:https://www.thebigchallenge.com/de/knowledgebase/der-wettbewerb/die-anm
+ eldung
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Mathenacht
+BEGIN:VEVENT
+UID:nacht%7C2027-01-11%7CMathenacht%7CReutlingen@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Mathenacht
+DESCRIPTION:Prüfungsvorbereitung mit der Mathewerkstatt · 18–22 Uhr · 
+ Studierende mit Mathevorlesung\nhttps://www.reutlingen-university.de/aktue
+ lles/veranstaltungen-und-termine/event-detail/mathenacht-januar-2027
+LOCATION:Reutlingen
+URL:https://www.reutlingen-university.de/aktuelles/veranstaltungen-und-term
+ ine/event-detail/mathenacht-januar-2027
+END:VEVENT
+END:VCALENDAR

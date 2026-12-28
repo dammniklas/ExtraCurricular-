@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DFJW · Tandemkurse leiten
+BEGIN:VEVENT
+UID:dftrain%7C2027-03-15%7CDFJW%20%C2%B7%20Tandemkurse%20leiten%7CFrankfurt
+ %20am%20Main@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270322
+SUMMARY:DFJW · Tandemkurse leiten
+DESCRIPTION:Basisfortbildung für angehende Kursleitungen · Ab 18 Jahren 
+ · mindestens B2\nhttps://www.dfjw.org/programme-aus-und-fortbildungen/for
+ tbildung-zur-tandemkursleitung
+LOCATION:Frankfurt am Main
+URL:https://www.dfjw.org/programme-aus-und-fortbildungen/fortbildung-zur-ta
+ ndemkursleitung
+END:VEVENT
+END:VCALENDAR

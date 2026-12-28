@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Leichtathletik in der Halle
+BEGIN:VEVENT
+UID:adh%7C2027-01-23%7CDHM%20%C2%B7%20Leichtathletik%20in%20der%20Halle%7CS
+ indelfingen@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:DHM · Leichtathletik in der Halle
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Sindelfingen
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

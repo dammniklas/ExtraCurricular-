@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Maker Faire Hannover
+BEGIN:VEVENT
+UID:maker%7C2027-08-21%7CMaker%20Faire%20Hannover%7CHannover@extra-curricul
+ ar.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:Maker Faire Hannover
+DESCRIPTION:Technikprojekte und Mitmachstationen im HCC · Alle Altersgrupp
+ en\nhttps://maker-faire.de/hannover/
+LOCATION:Hannover
+URL:https://maker-faire.de/hannover/
+END:VEVENT
+END:VCALENDAR

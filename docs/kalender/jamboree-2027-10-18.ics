@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:iGEM Grand Jamboree
+BEGIN:VEVENT
+UID:jamboree%7C2027-10-18%7CiGEM%20Grand%20Jamboree%7CParis%2C%20Frankreich
+ @extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:iGEM Grand Jamboree
+DESCRIPTION:Projektpräsentationen und Austausch im Paris Convention Centre
+  · Schulteams\, Studierende & Fachpublikum\nhttps://jamboree.igem.org/
+LOCATION:Paris\, Frankreich
+URL:https://jamboree.igem.org/
+END:VEVENT
+END:VCALENDAR

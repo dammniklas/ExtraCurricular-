@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Vorlesewettbewerb
+BEGIN:VEVENT
+UID:read%7C2027-02-28%7CVorlesewettbewerb%7CBundesweit@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Frist · Vorlesewettbewerb
+DESCRIPTION:Meldeschluss der Stadt- und Kreisentscheide · Klasse 6 · nach
+  Qualifikation\nhttps://www.vorlesewettbewerb.de/fuer-regionalveranstalter
+ /verwaltung/termine-meldefristen
+LOCATION:Bundesweit
+URL:https://www.vorlesewettbewerb.de/fuer-regionalveranstalter/verwaltung/t
+ ermine-meldefristen
+END:VEVENT
+END:VCALENDAR

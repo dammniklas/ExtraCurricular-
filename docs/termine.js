@@ -1,20 +1,46 @@
 // Pro Eintrag ein Stichtag in deutscher Ortszeit. Bei mehrtägigen Runden den Beginn kennzeichnen.
 (() => {
   const subjects = {
-    "technik": "Technik & Robotik", "psychologie": "Psychologie & Pädagogik", "theater": "Theater & Film", "umwelt": "Umwelt & Nachhaltigkeit", "recht": "Rechtswissenschaften",
+    "technik": "Technik & Robotik", "psychologie": "Psychologie & Pädagogik", "stipendien":"Stipendien", "recht": "Rechtswissenschaften",
     sport:'Sport', deutsch:'Deutsch & Literatur',
     physik:'Physik', mathematik:'Mathematik', philosophie:'Philosophie',
     geschichte:'Geschichte', politik:'Politik & Wirtschaft', chemie:'Chemie', informatik:'Informatik',
-    musik:'Musik', begabt:'Begabtenförderung', sprachen:'Sprachen', biologie:'Biologie',
-    geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst'
+    musik:'Musik', begabt:'Begabtenförderung', sprachen:'Sprachen', biologie:'Biologie, Umwelt & Nachhaltigkeit',
+    geographie:'Geographie', wissenschaften:'Wissenschaften', kunst:'Kunst und Film'
   };
   const category = {
-    "roboWM": "technik", "wroDE": "technik", "didacta": "psychologie", "dgvt": "psychologie", "bein": "psychologie", "jungfilm": "theater", "sdl": "theater", "bfnPreis": "umwelt", "meerDE": "umwelt", "jessupDE": "recht", "iqbJura": "recht",
+    "fll": "technik",
+  "junioring": "technik",
+  "fsg": "technik",
+  "maker": "technik",
+  "rjunior": "technik",
+  "start": "stipendien",
+  "hbsAbi": "stipendien",
+  "studst": "stipendien",
+  "sdw": "stipendien",
+  "hbs": "stipendien",
+  "boell": "stipendien",
+  "aufstieg": "stipendien",
+  "weiterbildung": "stipendien",
+  "ppp": "stipendien",
+  "erasmus": "stipendien",
+  "fulbright": "stipendien",
+  "deutschland": "stipendien",
+  "avicenna-studienwerk": "stipendien",
+  "cusanuswerk-ev": "stipendien",
+  "ernst-ludwig-ehrlich-studienwerk": "stipendien",
+  "evangelisches-studienwerk-ev-villigst": "stipendien",
+  "friedrich-ebert-stiftung": "stipendien",
+  "friedrich-naumann-stiftung-fuer-die-freiheit": "stipendien",
+  "hanns-seidel-stiftung": "stipendien",
+  "konrad-adenauer-stiftung": "stipendien",
+  "rosa-luxemburg-stiftung": "stipendien",
+    "roboWM": "technik", "wroDE": "technik", "didacta": "psychologie", "dgvt": "psychologie", "bein": "psychologie", "jungfilm": "kunst", "sdl": "kunst", "bfnPreis": "biologie", "meerDE": "biologie", "jessupDE": "recht", "iqbJura": "recht",
     mafihe:'physik',
     pssf:'physik',
     icps:'physik',
     ilc:'sprachen',
-    dlo:'sprachen',
+    dlo:'deutsch',
     iol:'sprachen',
     french:'sprachen',
     bigReg:'sprachen',
@@ -79,6 +105,32 @@
     essay:'philosophie', jumu:'musik', bwfs:'sprachen', koerber:'geschichte'
   };
   const sources = {
+    "fll": "https://www.first-lego-league.org/en/2026-27-season/bioglow",
+  "junioring": "https://www.junioring.ingenieure.de/",
+  "fsg": "https://www.formulastudent.de/",
+  "maker": "https://maker-faire.de/hannover/",
+  "rjunior": "https://robocup.de/events/junior-finale-2027/page/1",
+  "start": "https://start-stiftung.de/fuer-schueler/fragen-antworten/",
+  "hbsAbi": "https://www.boeckler.de/de/bewerbungsfristen-2669.htm",
+  "studst": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
+  "sdw": "https://www.sdw.org/studierende-und-promovierende/stipendien-fuer-studierende/",
+  "hbs": "https://www.boeckler.de/de/bewerbungsfristen-2669.htm",
+  "boell": "https://www.boell.de/de/stipendium-studium?dimension1=sw",
+  "aufstieg": "https://www.sbb-stipendien.de/aufstiegsstipendium/bewerben/termine-und-fristen",
+  "weiterbildung": "https://www.sbb-stipendien.de/weiterbildungsstipendium/bewerben",
+  "ppp": "https://www.bundestag.de/europa_internationales/ppp/",
+  "erasmus": "https://erasmus-plus.ec.europa.eu/de/opportunities/individuals/students/studying-abroad",
+  "fulbright": "https://www.fulbright.de/stipendien/programm/studienstipendium-uni-und-haw-1",
+  "deutschland": "https://www.deutschlandstipendium.de/",
+  "avicenna-studienwerk": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/avicenna-studienwerk/",
+  "cusanuswerk-ev": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/cusanuswerk-ev/",
+  "ernst-ludwig-ehrlich-studienwerk": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/ernst-ludwig-ehrlich-studienwerk/",
+  "evangelisches-studienwerk-ev-villigst": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/evangelisches-studienwerk-ev-villigst/",
+  "friedrich-ebert-stiftung": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/friedrich-ebert-stiftung/",
+  "friedrich-naumann-stiftung-fuer-die-freiheit": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/friedrich-naumann-stiftung-fuer-die-freiheit/",
+  "hanns-seidel-stiftung": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/hanns-seidel-stiftung/",
+  "konrad-adenauer-stiftung": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/konrad-adenauer-stiftung/",
+  "rosa-luxemburg-stiftung": "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/rosa-luxemburg-stiftung/",
     "roboWM": "https://2027.robocup.org/de/", "wroDE": "https://www.worldrobotolympiad.de/", "didacta": "https://www.didacta-hannover.de/", "dgvt": "https://www.dgvt-kongress.de/", "bein": "https://www.bdp-verband.de/be-in", "jungfilm": "https://junger-film.de/", "sdl": "https://schul.theater/", "bfnPreis": "https://www.bfn.de/deutscher-jugend-naturschutzpreis", "meerDE": "https://www.meeresstiftung.de/meereswettbewerb", "jessupDE": "https://www.jura.fu-berlin.de/fachbereich/einrichtungen/oeffentliches-recht/lehrende/kriegerh/Jessup-2027/index.html", "iqbJura": "https://iqb.de/events/jurakarriere/",
     mafihe:'https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales',
     pssf:'https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales',
@@ -232,9 +284,13 @@
     ["2027-01-31", "Deutscher Jugend-Naturschutzpreis", "Einsendeschluss für Naturschutzprojekte", "bfnPreis", null, "Wettbewerb", "muas", "13–21 Jahre", "Bundesweit"],
     ["2027-02-01", "PhysikOlympiade", "Start der Bundesrunde", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Hamburg"],
     ["2027-02-01", "Jugendwettbewerb Informatik", "Start des Probewettbewerbs", "bwinf", null, "Wettbewerb", "gmu", "Alle Klassenstufen", "Online"],
+    ["2027-02-01", "Hans-Böckler-Stiftung", "Bewerbungsschluss für die Studienförderung", "hbs", null, "Studium", "s", "Studieninteressierte und Studierende", "Online"],
+    ["2027-02-01", "Hans-Böckler-Stiftung · (Fach-)Abitur", "Bewerbungsschluss für das (Fach-)Abitur", "hbsAbi", null, "Schule", "ua", "Zweiter Bildungsweg", "Online"],
+    ["2027-02-01", "START-Stipendium", "Bewerbungsstart für das Schuljahr 2027/28", "start", null, "Schule", "mua", "Schule · mit Migrationsbezug", "Online"],
     ["2027-02-03", "Geschichtswettbewerb", "Online-Sprechstunde für Teilnehmende · 16–17 Uhr", "historisch", null, "Workshop", "gmus", "Bis 21 Jahre", "Online"],
     ["2027-02-04", "Geschichtswettbewerb", "Online-Sprechstunde für Tutorinnen und Tutoren · 16–17 Uhr", "historisch", null, "Workshop", "se", "Tutorinnen & Tutoren", "Online"],
     ["2027-02-06", "DHM · Trampolinturnen", "Deutsche Hochschulmeisterschaft", "adh", null, "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Karlsruhe"],
+    ["2027-02-11", "Studienstiftung des deutschen Volkes", "Anmeldeschluss für den Auswahltest · ab 7. Januar", "studst", null, "Studium", "s", "Studienanfängerinnen und -anfänger", "Online"],
     ["2027-02-14", "BiologieOlympiade", "Dritte Runde am IPN", "ibo", "2027-02-19", "Wettbewerb", "mu", "Schule · geboren ab 30.06.2007", "Kiel"],
     ["2027-02-14", "Lübecker Jugendbuchtage", "Lesungen und Begegnungen rund um Jugendbücher", "luebeck", "2027-02-20", "Netzwerktreffen", "mu", "Jugendliche · je nach Veranstaltung", "Lübeck"],
     ["2027-02-15", "Bundeswettbewerb Fremdsprachen", "TEAM Schule · Einsendeschluss", "team", null, "Wettbewerb", "m", "Klasse 6–10", "Online"],
@@ -257,11 +313,14 @@
     ["2027-02-28", "Geschichtswettbewerb des Bundespräsidenten", "Einsendeschluss um 23:59 Uhr", "koerber", null, "Wettbewerb", "gmus", "Bis 21 Jahre", "Online"],
     ["2027-02-28", "International Linguistics Challenge", "Halbfinale · Onlineprüfung", "ilc", "2027-03-02", "Wettbewerb", "mus", "Schule & Studium · bis 26 Jahre", "Online"],
     ["2027-02-28", "Vorlesewettbewerb", "Meldeschluss der Stadt- und Kreisentscheide", "read", null, "Wettbewerb", "m", "Klasse 6 · nach Qualifikation", "Bundesweit"],
+    ["2027-03-01", "Heinrich-Böll-Stiftung", "Bewerbungsschluss · Voraussetzungen der jeweiligen Runde beachten", "boell", null, "Studium", "s", "Studierende", "Online"],
+    ["2027-03-02", "Studienförderwerk Klaus Murmann", "Bewerbungsschluss um 13 Uhr MEZ · ab 11. Januar", "sdw", null, "Studium", "s", "Studierende", "Online"],
     ["2027-03-03", "DGVT-Kongress", "Klinische Psychologie, Psychotherapie und Beratung", "dgvt", "2027-03-06", "Netzwerktreffen", "se", "Studierende & Fachpublikum", "Berlin"],
     ["2027-03-05", "IMO-Auswahl", "2. Vorbereitungsseminar für die internationale Olympiade", "imoTeam", "2027-03-08", "Workshop", "mu", "Schule · nur nach Qualifikation", "Bad Homburg"],
     ["2027-03-08", "Bundeswettbewerb Mathematik", "Einsendeschluss der ersten Runde · nur per Post", "bwm", null, "Wettbewerb", "gmu", "Alle Klassen mit Bildungsziel Abitur", "Postversand"],
     ["2027-03-09", "ATLAS-Masterclass", "Netzwerk Teilchenwelt", "dresden", null, "Workshop", "mu", "Ab Klasse 10", "Dresden"],
     ["2027-03-09", "ATLAS-Masterclass", "Netzwerk Teilchenwelt", "mainz", null, "Workshop", "mu", "Ab Klasse 10", "Mainz"],
+    ["2027-03-09", "RoboCupJunior", "Deutsches Finale auf der Messe Nürnberg", "rjunior", "2027-03-12", "Wettbewerb", "mu", "Qualifizierte Junior-Teams", "Nürnberg"],
     ["2027-03-10", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-10", "DHM · Ski Alpin", "Deutsche Hochschulmeisterschaft", "adh", "2027-03-12", "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Les Crosets, Schweiz"],
     ["2027-03-11", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
@@ -277,6 +336,7 @@
     ["2027-03-18", "Vorlesewettbewerb", "Bezirksentscheide · regional unterschiedliche Termine", "read", "2027-04-22", "Wettbewerb", "m", "Klasse 6 · nach Qualifikation", "Bundesweit"],
     ["2027-03-19", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-03-19", "DOPPLERS", "Physik im Team", "dopplers", "2027-03-21", "Wettbewerb", "s", "Studierende ab 18 Jahren", "Heidelberg"],
+    ["2027-03-19", "World Robot Olympiad", "Anmeldeschluss für die Saison 2027 · 16 Uhr", "wroDE", null, "Wettbewerb", "gmu", "Kinder- und Jugendteams", "Online"],
     ["2027-03-20", "PhysikOlympiade", "Start der Finalrunde", "ipho", null, "Wettbewerb", "mu", "Schule · geboren ab 01.07.2007", "Jülich"],
     ["2027-03-20", "The Big Challenge", "Anmeldeschluss für Schulen", "bigReg", null, "Wettbewerb", "gm", "Klasse 3–9", "Online"],
     ["2027-03-27", "DHM · Halbmarathon und 10-km-Straßenlauf", "Deutsche Hochschulmeisterschaft", "adh", null, "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Paderborn"],
@@ -292,6 +352,7 @@
     ["2027-04-08", "Känguru der Mathematik", "Wettbewerbstag", "math", null, "Wettbewerb", "gmu", "Klasse 3–13", "In der Schule"],
     ["2027-04-09", "Frühlingscamp Lübeck", "Mathematische Workshops und Vorträge", "campSH", "2027-04-11", "Workshop", "m", "Klasse 5–10 in Schleswig-Holstein", "Lübeck"],
     ["2027-04-09", "DPG-Laborbesichtigung", "Fraunhofer ISE", "ise", null, "Netzwerktreffen", "s", "Studierende", "Freiburg"],
+    ["2027-04-09", "FIRST LEGO League", "Finale für Deutschland, Österreich und die Schweiz", "fll", "2027-04-10", "Wettbewerb", "gmu", "Qualifizierte Schulteams", "Paderborn"],
     ["2027-04-10", "Chemnitzer Tag der Mathematik", "Teamwettbewerb der TU Chemnitz in Gruppen von drei bis fünf Personen", "chemnitz", null, "Wettbewerb", "mu", "Klasse 8–13", "Chemnitz"],
     ["2027-04-11", "European Girls’ Mathematical Olympiad", "Europäische Mathematik-Olympiade für Schülerinnen · Nationalteams", "egmo", "2027-04-17", "Wettbewerb", "mu", "Schülerinnen · geboren ab 02.04.2007", "Šibenik, Kroatien"],
     ["2027-04-12", "Matheakademie Brandenburg", "Schülerakademie im Störitzland", "akbb", "2027-04-16", "Workshop", "m", "Klasse 5–8 · 9–10 auf Einladung", "Grünheide"],
@@ -326,6 +387,7 @@
     ["2027-05-28", "DPG-Laborbesichtigung", "Heraeus Quarzglas", "heraeus", null, "Netzwerktreffen", "s", "Studierende", "Kleinostheim"],
     ["2027-05-30", "Mathematik-Olympiade", "Bundesrunde der 66. Olympiade", "mo", "2027-06-02", "Wettbewerb", "mu", "Ab Klasse 8 · nur nach Qualifikation", "Kaiserslautern"],
     ["2027-05-31", "DHM · Beachvolleyball", "Deutsche Hochschulmeisterschaft", "adh", "2027-06-02", "Wettbewerb", "se", "Studierende & Hochschulbeschäftigte", "Berlin"],
+    ["2027-05-31", "SBB · Aufstiegsstipendium", "Bewerbungsschluss für Stufe 1 · ab 23. März", "aufstieg", null, "Beruf", "aes", "Berufserfahrene vor oder zu Beginn des Erststudiums", "Online"],
     ["2027-06-02", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-06-03", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-06-04", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
@@ -334,6 +396,7 @@
     ["2027-06-09", "Bundesfestival junger Film", "Kurzfilme, Musikvideos und Drehbuchideen", "jungfilm", "2027-06-13", "Wettbewerb", "muase", "Filmnachwuchs & Publikum", "St. Ingbert"],
     ["2027-06-11", "JuLab · Supraleitung", "Experimentiertag für Schulklassen", "julab", null, "Workshop", "mu", "Klasse 8–13", "Jülich"],
     ["2027-06-11", "Diercke WISSEN", "Bundesfinale", "diercke", null, "Wettbewerb", "m", "Klasse 7–10 · bis 16 Jahre", "Ort offen"],
+    ["2027-06-11", "Junior.ING · Skywalk", "Bundespreisverleihung im Deutschen Technikmuseum", "junioring", null, "Wettbewerb", "gmu", "Ausgezeichnete Schulteams", "Berlin"],
     ["2027-06-14", "DPG-Fortbildung Optik", "Optik im Unterricht", "optik", "2027-06-18", "Workshop", "se", "Lehramtsstudierende & Lehrkräfte", "Bad Honnef"],
     ["2027-06-17", "RoboCup", "Robotik-WM mit RoboCupJunior", "roboWM", "2027-06-21", "Wettbewerb", "muse", "Schulteams, Studium & Forschung", "Nürnberg"],
     ["2027-06-24", "World Robot Olympiad", "Deutschlandfinale auf der automatica", "wroDE", "2027-06-25", "Wettbewerb", "gmu", "Qualifizierte Jugendteams", "München"],
@@ -351,13 +414,18 @@
     ["2027-07-22", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-08-07", "Workshop", "mu", "Klasse 10–12", "Grovesmühle"],
     ["2027-07-22", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-08-07", "Workshop", "mu", "Klasse 10–12", "Torgelow"],
     ["2027-07-29", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-08-14", "Workshop", "mu", "Klasse 10–12", "Waldenburg (Sachsen)"],
+    ["2027-08-01", "Hans-Böckler-Stiftung", "Bewerbungsschluss für die Studienförderung", "hbs", null, "Studium", "s", "Studieninteressierte und Studierende", "Online"],
+    ["2027-08-01", "Hans-Böckler-Stiftung · (Fach-)Abitur", "Bewerbungsschluss für das (Fach-)Abitur", "hbsAbi", null, "Schule", "ua", "Zweiter Bildungsweg", "Online"],
     ["2027-08-02", "IMC · Mathematik für Studierende", "International Mathematics Competition for University Students", "imc", "2027-08-09", "Wettbewerb", "s", "1.–4. Studienjahr · bis 23 Jahre", "Blagoewgrad, Bulgarien"],
     ["2027-08-03", "JGW-SchülerAkademie", "Sommerakademie 2", "akademie", "2027-08-15", "Workshop", "mu", "Klasse 10–12", "Papenburg"],
     ["2027-08-07", "European Summer Program in Rationality", "Sommerprogramm zu rationalem Denken · Termin vorläufig", "espr", "2027-08-17", "Workshop", "mus", "16–19 Jahre", "Somerset, Großbritannien"],
     ["2027-08-07", "Deutsch-französischer Tandemkurs", "Sprachpraxis in Deutschland und Frankreich", "tandem", "2027-08-21", "Workshop", "mu", "14–17 Jahre · Grundkenntnisse", "Grainau & Marines (Frankreich)"],
+    ["2027-08-10", "Formula Student Germany", "Hochschulteams mit selbst konstruierten Rennwagen", "fsg", "2027-08-15", "Wettbewerb", "s", "Studierende", "Hockenheim"],
     ["2027-08-12", "Deutsche SchülerAkademie", "Sommerakademie", "akademie", "2027-08-28", "Workshop", "mu", "Klasse 10–12", "Schwäbisch Gmünd"],
     ["2027-08-15", "QuantenAkademie", "Sommerakademie", "akademie", "2027-08-30", "Workshop", "mu", "Klasse 10–12", "Ort offen"],
     ["2027-08-17", "JGW-NachhaltigkeitsAkademie", "Sommerakademie", "akademie", "2027-08-31", "Workshop", "mu", "Klasse 10–12", "Papenburg"],
+    ["2027-08-21", "Maker Faire Hannover", "Technikprojekte und Mitmachstationen im HCC", "maker", "2027-08-22", "Netzwerktreffen", "gmuase", "Alle Altersgruppen", "Hannover"],
+    ["2027-09-01", "Heinrich-Böll-Stiftung", "Bewerbungsschluss · Voraussetzungen der jeweiligen Runde beachten", "boell", null, "Studium", "s", "Studierende", "Online"],
     ["2027-09-08", "DMV-Studierendenkonferenz", "Eigene Arbeiten vorstellen und andere Mathematikstudierende treffen", "stukon", "2027-09-10", "Netzwerktreffen", "s", "Studierende & Absolventen der Mathematik", "Marburg"],
     ["2027-09-13", "Deutscher Kongress für Geographie", "Mit Tag der Jungen Geographie", "dkg", "2027-09-17", "Netzwerktreffen", "se", "Studierende & Fachpublikum", "Bonn"],
     ["2027-09-19", "Jugend trainiert für Olympia & Paralympics", "Herbstfinale", "jt", "2027-09-23", "Wettbewerb", "mu", "Qualifizierte Schulteams · je nach Sportart", "Berlin"],
@@ -369,6 +437,54 @@
     ["2027-11-18", "Treffen junger Autor*innen", "Literaturfestival der Berliner Festspiele", "berlin", "2027-11-22", "Netzwerktreffen", "mus", "Ausgewählte Schreibende · 11–21 Jahre", "Berlin"]
   ].map(([date,title,detail,source,end,type,groups,audience,place]) =>
     ({date,title,detail,source,end,type,groups,audience,place}));
+  const key26=e=>[e.source,e.date,e.title,e.place].join('|');
+  function file28(e){
+    const same=events.filter(x=>x.source===e.source && x.date===e.date);
+    const n=same.findIndex(x=>key26(x)===key26(e));
+    return e.source+'-'+e.date+(n>0?'-'+(n+1):'')+'.ics';
+  }
+  function isDue28(e){
+    return !!e.date && /meldeschluss|registrierungsschluss|einsendeschluss|abgabeschluss|bewerbungsschluss|anmeldefrist|^Abgabe der|Bewerbung .*bis heute|Ende der regulären Teamanmeldung/i.test(e.detail);
+  }
+  function subscription28(e){
+    const clean=x=>String(x).replace(/([\\;,])/g,'\\$1').replace(/\r?\n/g,'\\n');
+    const date=d=>d.replaceAll('-','');
+    const end=new Date(Date.parse((e.end||e.date))+86400000).toISOString().slice(0,10);
+    const title=(isDue28(e)?'Frist · ':'')+e.title;
+    const desc=e.detail+' · '+e.audience+'\n'+sources[e.source];
+    const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ExtraCurricular//DE','X-WR-CALNAME:'+clean(e.title),'BEGIN:VEVENT','UID:'+encodeURIComponent(key26(e))+'@extra-curricular.de','DTSTAMP:'+'20261228T090000Z','DTSTART;VALUE=DATE:'+date(e.date),'DTEND;VALUE=DATE:'+date(end),'SUMMARY:'+clean(title),'DESCRIPTION:'+clean(desc),'LOCATION:'+clean(e.place),'URL:'+sources[e.source],'END:VEVENT','END:VCALENDAR'];
+    const fold=line=>{
+      let out='',size=0;
+      for(const ch of line){
+        const n=new TextEncoder().encode(ch).length;
+        if(size+n>75){out+='\r\n ';size=1;}
+        size+=n;out+=ch;
+      }
+      return out;
+    };
+    return lines.map(fold).join('\r\n')+'\r\n';
+  }
+  // Im Projektverzeichnis nach Änderungen ausführen: node docs/termine.js
+  if(typeof document==='undefined' && typeof module!=='undefined'){
+    const fs=require('node:fs'),path=require('node:path');
+    const dir=path.join(__dirname,'kalender');
+    fs.mkdirSync(dir,{recursive:true});
+    const names=new Set();
+    for(const e of events){
+      const name=file28(e);
+      if(!/^[a-zA-Z0-9_-]+\.ics$/.test(name)||names.has(name)||!sources[e.source])throw Error(name);
+      names.add(name);
+      const target=path.join(dir,name);
+      const data=subscription28(e);
+      const old=fs.existsSync(target)?fs.readFileSync(target,'utf8'):'';
+      const stable=t=>t.replace(/DTSTAMP:.+\r\n/,'');
+      if(stable(old)!==stable(data)){
+        const now=new Date().toISOString().replace(/[-:]|\.\d{3}/g,'');
+        fs.writeFileSync(target,data.replace(/DTSTAMP:.+\r\n/,'DTSTAMP:'+now+'\r\n'));
+      }
+    }
+    return;
+  }
   function addChoices(li, rows, today) {
     const button = document.createElement('button');
     const count = new Set(rows.map(e => e.date)).size;
@@ -409,7 +525,10 @@
   const berlin = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Berlin'});
   const strip = document.querySelector('.subject-strip');
   const series = new Set(['Jugendbuchtage-Crew','ATLAS-Masterclass','JuLab · Supraleitung','DPG-Laborbesichtigung']);
-  const icons = {Wettbewerb:'trophy', Workshop:'hammer', Netzwerktreffen:'users'};
+  const funding = strip?.dataset.subject==='stipendien';
+  const funds = {Schule:'school', Studium:'graduation-cap', Beruf:'briefcase', Ausland:'globe'};
+  let offset28 = null;
+  const icons = funding ? funds : {Wettbewerb:'trophy', Workshop:'hammer', Netzwerktreffen:'users'};
   const levels = {g:'Grundschule',m:'Klasse 5–10',u:'Oberstufe',a:'Ausbildung',s:'Studium',e:'Beruf & Forschung'};
   // Unbestätigte Tage getrennt halten, damit keine Platzhalter im Live-Ticker landen.
   const openEvents = [
@@ -420,7 +539,7 @@
     source,title,period,detail,place,type:'Netzwerktreffen',groups:'s',audience:'Physikstudierende'
   }));
   const announced = openEvents.filter(e => strip && category[e.source] === strip.dataset.subject);
-  const local = events.filter(e => !strip || category[e.source] === strip.dataset.subject || (strip.dataset.subject==="umwelt" && (e.source==="buw" || e.title.includes("Nachhaltigkeit"))));
+  const local = events.filter(e => !strip || category[e.source] === strip.dataset.subject || (strip.dataset.subject==="biologie" && (e.source==="buw" || e.title.includes("Nachhaltigkeit"))));
   const last = e => e.end || e.date;
   const format = d => d.split('-').reverse().join('.');
   function node(tag, name, text) {
@@ -496,6 +615,7 @@
     return field;
   }
   function filter() {
+    offset28=null;
     earlierRows = laterRows = 0;
     draw();
   }
@@ -515,6 +635,10 @@
         <button aria-controls="termine">Spätere ausblenden</button>
       </div>
       <section class="announced" hidden></section>`;
+    if(funding){
+      strip.querySelector('h2').lastChild.textContent='Bewerbungstermine';
+      strip.querySelector('.types').setAttribute('aria-label','Förderbereich');
+    }
     count = strip.querySelector('[role=status]');
     types = strip.querySelector('.types');
     path = strip.querySelector('#termine');
@@ -537,6 +661,14 @@
     const places = [...new Set([...local,...announced].flatMap(e => e.place))].sort((a,b) => a.localeCompare(b,'de'));
     if (places.includes('Online')) places.unshift(...places.splice(places.indexOf('Online'),1));
     locationFilter = select('Ort','Alle Orte',places.map(p => [p,p]));
+    if(funding){
+      locationFilter.parentElement.hidden=true;
+      const pages=node('div','pages28');
+      pages.append(historyButton,futureButton);
+      strip.querySelector('.board-tools').prepend(pages);
+      historyButton.onclick=()=>{offset28=Math.max(0,offset28-columns);draw();};
+      futureButton.onclick=()=>{offset28+=columns;draw();};
+    }
     strip.hidden = false;
     new ResizeObserver(() => {
       const n = +getComputedStyle(strip).getPropertyValue('--cols');
@@ -578,14 +710,34 @@
     lessFuture.hidden = !laterRows || upcoming.length <= 3 * columns - preview;
     historyButton.textContent = '+ Frühere Termine ('+Math.min(start,columns)+')';
     futureButton.textContent = '+ Spätere Termine ('+Math.min(more,2 * columns)+')';
-    const shown = [...past.slice(start), ...upcoming.slice(0,end)];
+    let shown = [...past.slice(start), ...upcoming.slice(0,end)];
+    let first=upcoming[0];
+    if(funding){
+      const size=Math.max(1,columns);
+      const all=[...past,...upcoming];
+      if(offset28===null)offset28=upcoming.length?past.length:Math.max(0,all.length-size);
+      offset28=Math.min(offset28,Math.max(0,all.length-1));
+      shown=all.slice(offset28,offset28+size);
+      if(offset28<past.length && offset28+size>past.length)shown=all.slice(offset28,past.length);
+      first=shown.includes(upcoming[0])?upcoming[0]:null;
+      historyButton.textContent='← Zurück';
+      futureButton.textContent='Weiter →';
+      historyButton.hidden=futureButton.hidden=false;
+      historyButton.disabled=offset28===0;
+      futureButton.disabled=offset28+shown.length>=all.length;
+      futureButton.onclick=()=>{offset28+=shown.length;draw();};
+      const programs=[...document.querySelectorAll('.offers [data-kind]')];
+      for(const item of programs)item.hidden=!!((selected&&item.dataset.kind!==selected)||!item.dataset.groups.includes(age.value));
+      document.getElementById('none28').hidden=programs.some(item=>!item.hidden);
+    }
     count.textContent = shown.length + ' von ' + rows.length + (rows.length === 1 ? ' Eintrag' : ' Einträgen');
+    if(funding)count.textContent=rows.length?(offset28+1)+'–'+(offset28+shown.length)+' von '+rows.length+' Terminen':'Keine festen Termine';
     if (plans.length) count.textContent = (rows.length ? count.textContent+' · ' : '') + plans.length+' offen';
     path.replaceChildren();
     path.hidden = !rows.length && plans.length > 0;
     if (path.hidden) return;
     if (!rows.length) {
-      path.append(node('p','no-results','Keine passenden Termine. Wähle eine andere Altersgruppe, Veranstaltungsart oder einen anderen Ort.'));
+      path.append(node('p','no-results',funding?'Noch keine festen Termine für diese Auswahl. Die Förderprogramme findest du unten.':'Keine passenden Termine. Wähle eine andere Altersgruppe, Veranstaltungsart oder einen anderen Ort.'));
       return;
     }
     let row;
@@ -597,7 +749,7 @@
         path.append(row);
       }
       const li = card(shown[i],current);
-      if (shown[i] === upcoming[0]) {
+      if (shown[i] === first) {
         const pin = node('time','today-pin','Jetzt · '+format(current));
         pin.dateTime = current;
         pin.setAttribute('aria-current','date');
@@ -605,7 +757,7 @@
       }
       row.append(li);
     }
-    if (!upcoming.length) {
+    if (!upcoming.length && !funding) {
       const pin = node('time','today-pin','Jetzt · '+format(current));
       pin.dateTime = current;
       pin.setAttribute('aria-current','date');
@@ -619,7 +771,7 @@
     if (!finderAge) {
       const fields = finder.querySelector('.finder-fields');
       finderAge = select('Altersgruppe','Alle Altersgruppen',Object.entries(levels),fields,updateFinder);
-      finderType = select('Veranstaltungsart','Alle Arten',Object.keys(icons).map(k => [k,k]),fields,updateFinder);
+      finderType = select('Veranstaltungsart','Alle Arten',[...Object.keys(icons),...Object.keys(funds)].map(k => [k,k]),fields,updateFinder);
       finder.hidden = false;
     }
     const result = finder.querySelector('.suggestions');
@@ -665,11 +817,11 @@
     render('next',rows.filter(e => last(e)>=today));
   }
   function deadline(e) {
-    if (!e.date || !/meldeschluss|registrierungsschluss|einsendeschluss|abgabeschluss|bewerbungsschluss|anmeldefrist|^Abgabe der|Bewerbung .*bis heute|Ende der regulären Teamanmeldung/i.test(e.detail)) return '';
+    if (!isDue28(e)) return '';
     const n=(Date.parse(e.date)-Date.parse(current))/86400000;
     return n<0?'Frist vorbei':n===0?'Frist heute':n===1?'Frist morgen':'Noch '+n+' Tage bis zur Frist';
   }
-  const key26=e=>[e.source,e.date,e.title,e.place].join('|');
+
   let saved=new Set();
   try {saved=new Set(JSON.parse(localStorage.getItem('ec-favs')||'[]'));} catch {}
   function calendar(e) {
@@ -684,23 +836,14 @@
     close.onclick=()=>dialog.close();
     dialog.onclose=()=>dialog.remove();
     dialog.append(node('h3','',title),node('p','',format(e.date)+(e.end?' – '+format(e.end):'')+' · '+e.place),node('p','',e.detail),node('p','','Ganztägiger Eintrag. Bitte prüfe die genaue Uhrzeit beim Veranstalter.'));
-    const ics=node('a','','Apple / Outlook (.ics)');
+    const apple=node('a','apple28','Apple Kalender öffnen · Abo');
+    const ics=node('a','','Einmalig importieren (.ics)');
+    ics.href='kalender/'+file28(e);
+    apple.href='webcal://www.extra-curricular.de/'+ics.getAttribute('href');
+    dialog.append(apple,node('small','','Apple öffnet ein schreibgeschütztes Abo nur für diesen Termin. Bestätige es in der Kalender-App.'));
     const link=node('a','','Google Kalender ↗');
     link.href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:title,dates,details:desc,location:String(e.place)});
     link.target='_blank';link.rel='noopener noreferrer';
-    const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ExtraCurricular//DE','BEGIN:VEVENT','UID:'+encodeURIComponent(key26(e))+'@extra-curricular.de','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d{3}/g,''),'DTSTART;VALUE=DATE:'+date(e.date),'DTEND;VALUE=DATE:'+date(end),'SUMMARY:'+clean(title),'DESCRIPTION:'+clean(desc),'LOCATION:'+clean(e.place),'URL:'+sources[e.source],'END:VEVENT','END:VCALENDAR'];
-    const fold=line=>{
-      let out='',size=0;
-      for(const ch of line){
-        const n=new TextEncoder().encode(ch).length;
-        if(size+n>75){out+='\r\n ';size=1;}
-        size+=n;out+=ch;
-      }
-      return out;
-    };
-    ics.href=URL.createObjectURL(new Blob([lines.map(fold).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}));
-    ics.download=e.source+'-'+e.date+'.ics';
-    dialog.addEventListener('close',()=>setTimeout(()=>URL.revokeObjectURL(ics.href),30000));
     dialog.append(ics,link,close);document.body.append(dialog);dialog.showModal();
   }
   function actions(e){
@@ -728,7 +871,7 @@
     if(!document.querySelector('#explore'))row.append(star);
     return row;
   }
-  const cities={
+  const cities={Hockenheim:[49.32,8.55],
     Altleiningen:[49.51,8.07],Augsburg:[48.37,10.90],'Bad Homburg':[50.23,8.62],'Bad Honnef':[50.645,7.23],Bensheim:[49.68,8.62],Berlin:[52.52,13.405],Bonn:[50.737,7.10],Chemnitz:[50.83,12.92],Clemenswerth:[52.84,7.55],Cottbus:[51.76,14.33],Darmstadt:[49.87,8.65],Dresden:[51.05,13.74],Düsseldorf:[51.23,6.78],Erlangen:[49.59,11.0],'Frankfurt am Main':[50.11,8.68],Freiberg:[50.91,13.34],Freiburg:[47.997,7.85],Fulda:[50.55,9.68],'Grainau & Marines (Frankreich)':[47.48,11.025],Grovesmühle:[51.94,10.72],Grünheide:[52.425,13.82],Hamburg:[53.55,9.99],Hannover:[52.375,9.74],Heidelberg:[49.40,8.69],Hofgeismar:[51.5,9.38],'Homburg/Saar':[49.32,7.34],Ingolstadt:[48.76,11.43],Jülich:[50.92,6.36],Kaiserslautern:[49.44,7.77],Karlsruhe:[49.01,8.40],Kassel:[51.31,9.49],Kiel:[54.323,10.14],Kleinostheim:[50,9.06],Konstanz:[47.66,9.175],Korb:[48.84,9.36],Köln:[50.94,6.96],Lübeck:[53.87,10.69],Mainz:[50,8.27],Mannheim:[49.49,8.47],Marburg:[50.81,8.77],Münster:[51.96,7.63],Neubiberg:[48.077,11.66],Oberwolfach:[48.317,8.22],Paderborn:[51.72,8.75],Papenburg:[53.08,7.40],Reutlingen:[48.49,9.21],Roßleben:[51.30,11.435],Saarbrücken:[49.23,7],Schonach:[48.14,8.20],'Schwäbisch Gmünd':[48.80,9.80],Sindelfingen:[48.71,9.0],Torgelow:[53.57,12.78],Tübingen:[48.52,9.06],Ulm:[48.40,9.99],'Waldenburg (Sachsen)':[50.875,12.6],Welzheim:[48.874,9.635],Wetzlar:[50.56,8.50],Würzburg:[49.79,9.93],Nürnberg:[49.45,11.08],München:[48.137,11.575],'St. Ingbert':[49.28,7.115],Eckernförde:[54.47,9.84],Bremen:[53.08,8.80],Dortmund:[51.51,7.47],Essen:[51.46,7.01],Stuttgart:[48.78,9.18],Leipzig:[51.34,12.37],Rostock:[54.09,12.14],Oldenburg:[53.14,8.21],Osnabrück:[52.28,8.05],Magdeburg:[52.13,11.63],Erfurt:[50.98,11.03],Potsdam:[52.4,13.06],Schwerin:[53.63,11.415],Flensburg:[54.78,9.44],Bielefeld:[52.02,8.53],Göttingen:[51.53,9.94],Aachen:[50.78,6.08],Wiesbaden:[50.08,8.24],Bamberg:[49.89,10.89],Regensburg:[49.02,12.10],Passau:[48.57,13.46],Stralsund:[54.31,13.09],Halle:[51.48,11.97],Braunschweig:[52.27,10.52],Jena:[50.93,11.59]
   };
   const rad=Math.PI/180;
@@ -741,7 +884,7 @@
     if(field.options.length){field.onchange();return;}
     field.add(new Option('Alle Fächer',''));
     for(const [k,v] of Object.entries(subjects).sort((a,b)=>a[1].localeCompare(b[1],'de')))field.add(new Option(v,k));
-    const subjectMatch=e=>!field.value||category[e.source]===field.value||(field.value==='umwelt'&&(e.source==='buw'||e.title.includes('Nachhaltigkeit')));
+    const subjectMatch=e=>!field.value||category[e.source]===field.value||(field.value==='biologie'&&(e.source==='buw'||e.title.includes('Nachhaltigkeit')));
     const toggle=node('button','toggle27');
     toggle.type='button';
     toggle.setAttribute('aria-controls',list.id);
@@ -920,7 +1063,7 @@
     drawMap();
   }
 
-  const directory26 = [["begabt", "DEUTSCHE SCHÜLERAKADEMIE", "https://www.schuelerakademien.de/deutsche-schuelerakademie"], ["begabt", "ENRICHMENT", "https://enrichment.schleswig-holstein.de/content/index.php"], ["begabt", "Club der Ehemaligen", "https://www.cde-ev.de/"], ["begabt", "JUGENDBILDUNG IN GESELLSCHAFT UND WISSENSCHAFT", "https://jgw-ev.de/"], ["begabt", "JUNIORSTUDIUM", "https://de.wikipedia.org/wiki/Juniorstudium"], ["begabt", "MINT-EC", "https://www.begabungslotse.de/anbieter/mint-ec-nationale-excellence-schulnetzwerk"], ["biologie", "INTERNATIONAL YOUTH NEUROSCIENCE ASSOCIATION", "https://youthneuro.org"], ["biologie", "INTERNATIONALE BIOLOGIEOLYMPIADE", "https://www.scienceolympiaden.de/ibo"], ["biologie", "BUNDESPREIS ECODESIGN", "https://bundespreis-ecodesign.de/de"], ["biologie", "BUNDESUMWELTWETTBEWERB", "https://www.scienceolympiaden.de/buw"], ["biologie", "BIO-LOGISCH!", "https://www.bio-logisch-nrw.de/"], ["biologie", "INTERNATIONAL GENETICALLY ENGINEERED MACHINE", "https://competition.igem.org/"], ["chemie", "INTERNATIONALE CHEMIEOLYMPIADE", "https://www.scienceolympiaden.de/icho"], ["chemie", "GESELLSCHAFT DEUTSCHER CHEMIKER", "https://www.gdch.de/"], ["chemie", "FERIENPRAKTIKUM UHH", "https://www.chemie.uni-hamburg.de/studium/ferienkurse.html"], ["deutsch", "LÜBECKER JUGENDBUCHTAGE", "https://buecherpiraten.de/de/jugendbuchtage"], ["deutsch", "VORLESEWETTBEWERB", "https://www.vorlesewettbewerb.de/"], ["deutsch", "TREFFEN JUNGER AUTOR*INNEN", "https://www.berlinerfestspiele.de/treffen-junge-szene/treffen-junger-autorinnen"], ["geographie", "DIERCKE WISSEN", "https://diercke.de/wissen"], ["geographie", "GIS DAY", "https://www.gisday.com/en-us/overview"], ["geographie", "DEUTSCHER KONGRESS FÜR GEOGRAPHIE", "https://geographie.de/dkg27/"], ["geschichte", "GESCHICHTSWETTBEWERB DES BUNDESPRÄSIDENTEN", "https://koerber-stiftung.de/projekte/geschichtswettbewerb/"], ["informatik", "GIRLS CODE @ CAU KIEL", "https://www.uni-kiel.de/de/tf/detailansicht/news/girls-codecau-kiel"], ["informatik", "JUGENDWETTBEWERB INFORMATIK", "https://jwinf.de/"], ["informatik", "BUNDESWETTBEWERB INFORMATIK", "https://bwinf.de/bundeswettbewerb/"], ["informatik", "INTERNATIONALE INFORMATIKOLYMPIADE", "https://bwinf.de/olympiade/"], ["informatik", "BUNDESWETTBEWERB KÜNSTLICHE INTELLIGENZ", "https://www.bw-ki.de/"], ["informatik", "JUGEND HACKT", "https://jugendhackt.org/"], ["informatik", "FIRST ROBOTICS", "https://www.firstinspires.org/"], ["informatik", "GAUSS-WORKSHOPS", "https://www.gauss-centre.eu/trainingsworkshops"], ["informatik", "CODERDOJO", "https://www.coderdojo.de/"], ["informatik", "INFORMATIK-BIBER", "https://wettbewerb.informatik-biber.de/index.php?action=welcome"], ["informatik", "PAIR", "https://pair.camp/"], ["kunst", "DEUTSCHER JUGENDFOTOPREIS", "https://www.jugendfotopreis.de/home.html"], ["kunst", "YOUNGARTS", "https://youngarts.org/programs/"], ["kunst", "YOUNG ARTISTS AND AUTHORS SHOWCASE", "https://sistercities.org/what-we-do/programs/yaas/"], ["kunst", "INTERNATIONAL YOUTH COMPETITION", "https://internationalyouthcompetition.org/"], ["kunst", "JUGEND GESTALTET", "https://jugendgestaltet.de/"], ["kunst", "PROJEKTFABRIK SUMMERCAMP", "https://www.projektfabrik.org/index.php/summercamp-2025.html"], ["kunst", "INTERNATIONAL YOUTH MEDIA SUMMIT", "https://iyms.org/"], ["kunst", "JUGEND CREATIV", "https://www.jugendcreativ.de/Mitmachen/"], ["mathematik", "BUNDESWETTBEWERB MATHEMATIK", "https://www.mathe-wettbewerbe.de/bundeswettbewerb-mathematik"], ["mathematik", "INTERNATIONALE MATHEMATIK-OLYMPIADE", "https://www.imo-official.org/?language=de"], ["mathematik", "KÄNGURU-WETTBEWERB", "https://www.mathe-kaenguru.de"], ["mathematik", "MATHECLUB BONN", "https://www.mathematics.uni-bonn.de/de/outreach/fuer-schuelerinnen-und-lehrerinnen/bonner-matheclub"], ["mathematik", "MATHE IM ADVENT", "https://www.mathe-im-advent.de/de/"], ["mathematik", "INTERNATIONAL YOUTH MATH CHALLENGE", "https://iymc.info/de/"], ["mathematik", "EUROPEAN SUMMER PROGRAM IN RATIONALITY", "https://espr.camp/"], ["mathematik", "MATHEMATIK-OLYMPIADE", "https://www.mathe-wettbewerbe.de/mathematik-olympiade"], ["mathematik", "MATHE HOCH SH", "https://www.mathe-sh.de/"], ["mathematik", "TAG DER MATHEMATIK", "https://zfm.education/tdm/"], ["mathematik", "EUROPEAN GIRLS’ MATHEMATICAL OLYMPIAD", "https://www.egmo.org/egmos/egmo16/"], ["mathematik", "COMAP · MCM & ICM", "https://www.contest.comap.com/undergraduate/contests/mcm/instructions.php"], ["mathematik", "INTERNATIONAL MATHEMATICS COMPETITION", "https://www.imc-math.org.uk/?item=info&year=2027"], ["mathematik", "KONFERENZ DER MATHEMATIKFACHSCHAFTEN", "https://die-koma.org/"], ["mathematik", "DMV-STUDIERENDENKONFERENZ", "https://www.mathematik.de/stukon"], ["musik", "JUGEND MUSIZIERT", "https://www.jugend-musiziert.org/"], ["musik", "JUGEND KOMPONIERT", "https://www.jugend-komponiert.org/jugend-komponiert/bundeswettbewerb-jugend-komponiert"], ["musik", "BUNDESWETTBEWERB GESANG", "https://www.bwgesang.de/mc/"], ["musik", "GLOBAL YOUNG MUSICIANS COMPETITION", "https://young-musicians.online/"], ["musik", "INTERNATIONAL YOUTH MUSIC COMPETITION", "https://www.internationalyouthmusiccompetitions.org/"], ["musik", "PODIUM JAZZ.POP.ROCK", "https://musikderjugend.at/podium-jazzpoprock"], ["musik", "JUGEND JAZZT", "https://www.jugendjazzt.eu/startseite"], ["musik", "ROCK UND POP SCHULE KIEL", "https://www.rockpopschule.de/"], ["philosophie", "INTERNATIONAL PHILOSOPHY OLYMPIAD", "http://www.philosophy-olympiad.org/"], ["philosophie", "ESSAYWETTBEWERB DER DGPhil", "https://phil-essay.de/"], ["physik", "jDPG · MAFIHE", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "jDPG · PSSF", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "ICPS · INTERNATIONAL CONFERENCE OF PHYSICS STUDENTS", "https://iaps.info/events/icps/"], ["physik", "GIPE · GERMAN ITALIAN PHYSICS EXCHANGE", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "DOPPLERS", "https://www.dpg-physik.de/veranstaltungen/2027/dopplers-2027"], ["physik", "BEAMLINE FOR SCHOOLS", "https://beamlineforschools.cern/"], ["physik", "INTERNATIONAL OLYMPIAD OF ASTRONOMY AND ASTROPHYSICS", "https://ioaa-germany.de/"], ["physik", "INTERNATIONALE PHYSIKOLYMPIADE", "https://www.scienceolympiaden.de/ipho"], ["physik", "GERMAN YOUNG PHYSICISTS TOURNAMENT", "https://www.gypt.org/wettbewerb.html"], ["physik", "PHYSICS CUP", "https://physicscup.ee/"], ["physik", "HIGHLIGHTS DER PHYSIK", "https://www.highlights-physik.de/"], ["physik", "PHYSIK-MARATHON", "https://physikmarathon.de/"], ["physik", "PHYSICS BRAWL", "https://physicsbrawl.org/"], ["physik", "DEUTSCHE PHYSIKALISCHE GESELLSCHAFT", "https://www.dpg-physik.de/"], ["physik", "SATURDAY MORNING PHYSICS", "https://www.uni-kiel.de/de/detailansicht/news/saturday-morning-physics-1"], ["physik", "VEGA", "https://vega-astro.de/"], ["physik", "INTERNATIONAL ASSOCIATION OF PHYSICS STUDENTS (IAPS)", "https://iaps.info/"], ["physik", "STUDENT SOLVAY EDUCATION PROGRAM CERN", "https://solvay-education-programme.web.cern.ch/student-camps"], ["physik", "ORPHEUS · PHYSIKSEMINARE", "https://www.orpheus-verein.de/de/anmeldung/index/"], ["physik", "JUNGE DEUTSCHE PHYSIKALISCHE GESELLSCHAFT", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg"], ["physik", "ELB-AKADEMIE", "https://www.desy.de/schule/schuelerlabore/standort_hamburg/elb_akademie"], ["physik", "JULAB · SUPRALEITUNG", "https://buchungjulab.fz-juelich.de/de/index/thema/supraleitung10.htm"], ["physik", "ESA · GEANT4 SPACE USERS WORKSHOP", "https://indico.esa.int/event/699/overview"], ["politik", "EUROPEAN YOUTH PARLIAMENT", "https://eyp.de/"], ["politik", "JUGEND DEBATTIERT", "https://www.jugend-debattiert.de/"], ["politik", "PLANSPIEL BÖRSE", "https://www.planspiel-boerse.de/"], ["politik", "SCHÜLERWETTBEWERB DER bpb", "https://www.bpb.de/lernen/angebote/schuelerwettbewerb/"], ["psychologie", "DIDACTA", "https://www.didacta-hannover.de/"], ["psychologie", "DGVT-KONGRESS", "https://www.dgvt-kongress.de/"], ["psychologie", "BE-IN PSYCHOLOGIE!", "https://www.bdp-verband.de/be-in"], ["recht", "JESSUP MOOT COURT", "https://www.jura.fu-berlin.de/fachbereich/einrichtungen/oeffentliches-recht/lehrende/kriegerh/Jessup-2027/index.html"], ["recht", "FAKULTÄTSKARRIERETAG JURA", "https://iqb.de/events/jurakarriere/"], ["sport", "JUGEND TRAINIERT FÜR OLYMPIA & PARALYMPICS", "https://www.jugendtrainiert.com/"], ["sport", "DEUTSCHE HOCHSCHULMEISTERSCHAFTEN", "https://www.adh.de/wettkampf/national/"], ["sport", "ALLGEMEINER DEUTSCHER HOCHSCHULSPORTVERBAND", "https://www.adh.de/"], ["sprachen", "THE BIG CHALLENGE", "https://www.thebigchallenge.com/de"], ["sprachen", "INTERNET-TEAMWETTBEWERB FRANZÖSISCH", "https://www.institutfrancais.de/de/bildung/lehrprojekte/alle-unsere-lehrprojekte/internet-teamwettbewerb"], ["sprachen", "DEUTSCH-FRANZÖSISCHES JUGENDWERK", "https://www.dfjw.org/"], ["sprachen", "BUNDESWETTBEWERB FREMDSPRACHEN", "https://www.bundeswettbewerb-fremdsprachen.de"], ["sprachen", "DEUTSCHE LINGUISTIK-OLYMPIADE", "https://linguistikolympiade.de"], ["sprachen", "INTERNATIONAL LINGUISTICS CHALLENGE", "https://lingchallenge.org/en/index"], ["sprachen", "INTERNATIONAL LINGUISTICS OLYMPIAD", "https://ioling.org/index.html"], ["sprachen", "SPRACHZERTIFIKATE", "https://www.europaeischer-referenzrahmen.de/sprachzertifikate.php"], ["technik", "ROBOCUP", "https://2027.robocup.org/de/"], ["technik", "WORLD ROBOT OLYMPIAD", "https://www.worldrobotolympiad.de/"], ["theater", "BUNDESFESTIVAL JUNGER FILM", "https://junger-film.de/"], ["theater", "SCHULTHEATER DER LÄNDER", "https://schul.theater/"], ["umwelt", "DEUTSCHER JUGEND-NATURSCHUTZPREIS", "https://www.bfn.de/deutscher-jugend-naturschutzpreis"], ["umwelt", "MEERESWETTBEWERB", "https://www.meeresstiftung.de/meereswettbewerb"], ["umwelt", "BUNDESUMWELTWETTBEWERB", "https://www.scienceolympiaden.de/buw/termine/teilnahmeschluss"], ["wissenschaften", "INTERNATIONALE JUNIORSCIENCEOLYMPIADE", "https://www.scienceolympiaden.de/ijso"], ["wissenschaften", "EUROPEAN OLYMPIAD OF EXPERIMENTAL SCIENCE", "https://www.scienceolympiaden.de/eoes"], ["wissenschaften", "JUGEND FORSCHT", "https://www.jugend-forscht.de"], ["wissenschaften", "EUROPEAN UNION CONTEST FOR YOUNG SCIENTISTS", "https://www.eucys2025.eu/en/"], ["wissenschaften", "DEUTSCHES JUNGFORSCHERNETZWERK", "https://www.juforum.de"], ["wissenschaften", "PINT OF SCIENCE", "https://pintofscience.de"], ["wissenschaften", "SCIENCECOLLEGE", "https://sciencecollege.de/"]];
+  const directory26 = [["begabt", "DEUTSCHE SCHÜLERAKADEMIE", "https://www.schuelerakademien.de/deutsche-schuelerakademie"], ["begabt", "ENRICHMENT", "https://enrichment.schleswig-holstein.de/content/index.php"], ["begabt", "Club der Ehemaligen", "https://www.cde-ev.de/"], ["begabt", "JUGENDBILDUNG IN GESELLSCHAFT UND WISSENSCHAFT", "https://jgw-ev.de/"], ["begabt", "JUNIORSTUDIUM", "https://de.wikipedia.org/wiki/Juniorstudium"], ["begabt", "MINT-EC", "https://www.begabungslotse.de/anbieter/mint-ec-nationale-excellence-schulnetzwerk"], ["biologie", "INTERNATIONAL YOUTH NEUROSCIENCE ASSOCIATION", "https://youthneuro.org"], ["biologie", "INTERNATIONALE BIOLOGIEOLYMPIADE", "https://www.scienceolympiaden.de/ibo"], ["biologie", "BUNDESPREIS ECODESIGN", "https://bundespreis-ecodesign.de/de"], ["biologie", "BUNDESUMWELTWETTBEWERB", "https://www.scienceolympiaden.de/buw"], ["biologie", "BIO-LOGISCH!", "https://www.bio-logisch-nrw.de/"], ["biologie", "INTERNATIONAL GENETICALLY ENGINEERED MACHINE", "https://competition.igem.org/"], ["biologie", "DEUTSCHER JUGEND-NATURSCHUTZPREIS", "https://www.bfn.de/deutscher-jugend-naturschutzpreis"], ["biologie", "MEERESWETTBEWERB", "https://www.meeresstiftung.de/meereswettbewerb"], ["chemie", "INTERNATIONALE CHEMIEOLYMPIADE", "https://www.scienceolympiaden.de/icho"], ["chemie", "GESELLSCHAFT DEUTSCHER CHEMIKER", "https://www.gdch.de/"], ["chemie", "FERIENPRAKTIKUM UHH", "https://www.chemie.uni-hamburg.de/studium/ferienkurse.html"], ["deutsch", "LÜBECKER JUGENDBUCHTAGE", "https://buecherpiraten.de/de/jugendbuchtage"], ["deutsch", "VORLESEWETTBEWERB", "https://www.vorlesewettbewerb.de/"], ["deutsch", "TREFFEN JUNGER AUTOR*INNEN", "https://www.berlinerfestspiele.de/treffen-junge-szene/treffen-junger-autorinnen"], ["deutsch", "DEUTSCHE LINGUISTIK-OLYMPIADE", "https://linguistikolympiade.de"], ["geographie", "DIERCKE WISSEN", "https://diercke.de/wissen"], ["geographie", "GIS DAY", "https://www.gisday.com/en-us/overview"], ["geographie", "DEUTSCHER KONGRESS FÜR GEOGRAPHIE", "https://geographie.de/dkg27/"], ["geschichte", "GESCHICHTSWETTBEWERB DES BUNDESPRÄSIDENTEN", "https://koerber-stiftung.de/projekte/geschichtswettbewerb/"], ["informatik", "GIRLS CODE @ CAU KIEL", "https://www.uni-kiel.de/de/tf/detailansicht/news/girls-codecau-kiel"], ["informatik", "JUGENDWETTBEWERB INFORMATIK", "https://jwinf.de/"], ["informatik", "BUNDESWETTBEWERB INFORMATIK", "https://bwinf.de/bundeswettbewerb/"], ["informatik", "INTERNATIONALE INFORMATIKOLYMPIADE", "https://bwinf.de/olympiade/"], ["informatik", "BUNDESWETTBEWERB KÜNSTLICHE INTELLIGENZ", "https://www.bw-ki.de/"], ["informatik", "JUGEND HACKT", "https://jugendhackt.org/"], ["informatik", "FIRST ROBOTICS", "https://www.firstinspires.org/"], ["informatik", "GAUSS-WORKSHOPS", "https://www.gauss-centre.eu/trainingsworkshops"], ["informatik", "CODERDOJO", "https://www.coderdojo.de/"], ["informatik", "INFORMATIK-BIBER", "https://wettbewerb.informatik-biber.de/index.php?action=welcome"], ["informatik", "PAIR", "https://pair.camp/"], ["kunst", "DEUTSCHER JUGENDFOTOPREIS", "https://www.jugendfotopreis.de/home.html"], ["kunst", "YOUNGARTS", "https://youngarts.org/programs/"], ["kunst", "YOUNG ARTISTS AND AUTHORS SHOWCASE", "https://sistercities.org/what-we-do/programs/yaas/"], ["kunst", "INTERNATIONAL YOUTH COMPETITION", "https://internationalyouthcompetition.org/"], ["kunst", "JUGEND GESTALTET", "https://jugendgestaltet.de/"], ["kunst", "PROJEKTFABRIK SUMMERCAMP", "https://www.projektfabrik.org/index.php/summercamp-2025.html"], ["kunst", "INTERNATIONAL YOUTH MEDIA SUMMIT", "https://iyms.org/"], ["kunst", "JUGEND CREATIV", "https://www.jugendcreativ.de/Mitmachen/"], ["kunst", "BUNDESFESTIVAL JUNGER FILM", "https://junger-film.de/"], ["kunst", "SCHULTHEATER DER LÄNDER", "https://schul.theater/"], ["mathematik", "BUNDESWETTBEWERB MATHEMATIK", "https://www.mathe-wettbewerbe.de/bundeswettbewerb-mathematik"], ["mathematik", "INTERNATIONALE MATHEMATIK-OLYMPIADE", "https://www.imo-official.org/?language=de"], ["mathematik", "KÄNGURU-WETTBEWERB", "https://www.mathe-kaenguru.de"], ["mathematik", "MATHECLUB BONN", "https://www.mathematics.uni-bonn.de/de/outreach/fuer-schuelerinnen-und-lehrerinnen/bonner-matheclub"], ["mathematik", "MATHE IM ADVENT", "https://www.mathe-im-advent.de/de/"], ["mathematik", "INTERNATIONAL YOUTH MATH CHALLENGE", "https://iymc.info/de/"], ["mathematik", "EUROPEAN SUMMER PROGRAM IN RATIONALITY", "https://espr.camp/"], ["mathematik", "MATHEMATIK-OLYMPIADE", "https://www.mathe-wettbewerbe.de/mathematik-olympiade"], ["mathematik", "MATHE HOCH SH", "https://www.mathe-sh.de/"], ["mathematik", "TAG DER MATHEMATIK", "https://zfm.education/tdm/"], ["mathematik", "EUROPEAN GIRLS’ MATHEMATICAL OLYMPIAD", "https://www.egmo.org/egmos/egmo16/"], ["mathematik", "COMAP · MCM & ICM", "https://www.contest.comap.com/undergraduate/contests/mcm/instructions.php"], ["mathematik", "INTERNATIONAL MATHEMATICS COMPETITION", "https://www.imc-math.org.uk/?item=info&year=2027"], ["mathematik", "KONFERENZ DER MATHEMATIKFACHSCHAFTEN", "https://die-koma.org/"], ["mathematik", "DMV-STUDIERENDENKONFERENZ", "https://www.mathematik.de/stukon"], ["musik", "JUGEND MUSIZIERT", "https://www.jugend-musiziert.org/"], ["musik", "JUGEND KOMPONIERT", "https://www.jugend-komponiert.org/jugend-komponiert/bundeswettbewerb-jugend-komponiert"], ["musik", "BUNDESWETTBEWERB GESANG", "https://www.bwgesang.de/mc/"], ["musik", "GLOBAL YOUNG MUSICIANS COMPETITION", "https://young-musicians.online/"], ["musik", "INTERNATIONAL YOUTH MUSIC COMPETITION", "https://www.internationalyouthmusiccompetitions.org/"], ["musik", "PODIUM JAZZ.POP.ROCK", "https://musikderjugend.at/podium-jazzpoprock"], ["musik", "JUGEND JAZZT", "https://www.jugendjazzt.eu/startseite"], ["musik", "ROCK UND POP SCHULE KIEL", "https://www.rockpopschule.de/"], ["philosophie", "INTERNATIONAL PHILOSOPHY OLYMPIAD", "http://www.philosophy-olympiad.org/"], ["philosophie", "ESSAYWETTBEWERB DER DGPhil", "https://phil-essay.de/"], ["physik", "jDPG · MAFIHE", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "jDPG · PSSF", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "ICPS · INTERNATIONAL CONFERENCE OF PHYSICS STUDENTS", "https://iaps.info/events/icps/"], ["physik", "GIPE · GERMAN ITALIAN PHYSICS EXCHANGE", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg/events/internationales"], ["physik", "DOPPLERS", "https://www.dpg-physik.de/veranstaltungen/2027/dopplers-2027"], ["physik", "BEAMLINE FOR SCHOOLS", "https://beamlineforschools.cern/"], ["physik", "INTERNATIONAL OLYMPIAD OF ASTRONOMY AND ASTROPHYSICS", "https://ioaa-germany.de/"], ["physik", "INTERNATIONALE PHYSIKOLYMPIADE", "https://www.scienceolympiaden.de/ipho"], ["physik", "GERMAN YOUNG PHYSICISTS TOURNAMENT", "https://www.gypt.org/wettbewerb.html"], ["physik", "PHYSICS CUP", "https://physicscup.ee/"], ["physik", "HIGHLIGHTS DER PHYSIK", "https://www.highlights-physik.de/"], ["physik", "PHYSIK-MARATHON", "https://physikmarathon.de/"], ["physik", "PHYSICS BRAWL", "https://physicsbrawl.org/"], ["physik", "DEUTSCHE PHYSIKALISCHE GESELLSCHAFT", "https://www.dpg-physik.de/"], ["physik", "SATURDAY MORNING PHYSICS", "https://www.uni-kiel.de/de/detailansicht/news/saturday-morning-physics-1"], ["physik", "VEGA", "https://vega-astro.de/"], ["physik", "INTERNATIONAL ASSOCIATION OF PHYSICS STUDENTS (IAPS)", "https://iaps.info/"], ["physik", "STUDENT SOLVAY EDUCATION PROGRAM CERN", "https://solvay-education-programme.web.cern.ch/student-camps"], ["physik", "ORPHEUS · PHYSIKSEMINARE", "https://www.orpheus-verein.de/de/anmeldung/index/"], ["physik", "JUNGE DEUTSCHE PHYSIKALISCHE GESELLSCHAFT", "https://www.dpg-physik.de/vereinigungen/fachuebergreifend/ak/akjdpg"], ["physik", "ELB-AKADEMIE", "https://www.desy.de/schule/schuelerlabore/standort_hamburg/elb_akademie"], ["physik", "JULAB · SUPRALEITUNG", "https://buchungjulab.fz-juelich.de/de/index/thema/supraleitung10.htm"], ["physik", "ESA · GEANT4 SPACE USERS WORKSHOP", "https://indico.esa.int/event/699/overview"], ["politik", "EUROPEAN YOUTH PARLIAMENT", "https://eyp.de/"], ["politik", "JUGEND DEBATTIERT", "https://www.jugend-debattiert.de/"], ["politik", "PLANSPIEL BÖRSE", "https://www.planspiel-boerse.de/"], ["politik", "SCHÜLERWETTBEWERB DER bpb", "https://www.bpb.de/lernen/angebote/schuelerwettbewerb/"], ["psychologie", "DIDACTA", "https://www.didacta-hannover.de/"], ["psychologie", "DGVT-KONGRESS", "https://www.dgvt-kongress.de/"], ["psychologie", "BE-IN PSYCHOLOGIE!", "https://www.bdp-verband.de/be-in"], ["recht", "JESSUP MOOT COURT", "https://www.jura.fu-berlin.de/fachbereich/einrichtungen/oeffentliches-recht/lehrende/kriegerh/Jessup-2027/index.html"], ["recht", "FAKULTÄTSKARRIERETAG JURA", "https://iqb.de/events/jurakarriere/"], ["sport", "JUGEND TRAINIERT FÜR OLYMPIA & PARALYMPICS", "https://www.jugendtrainiert.com/"], ["sport", "DEUTSCHE HOCHSCHULMEISTERSCHAFTEN", "https://www.adh.de/wettkampf/national/"], ["sport", "ALLGEMEINER DEUTSCHER HOCHSCHULSPORTVERBAND", "https://www.adh.de/"], ["sprachen", "THE BIG CHALLENGE", "https://www.thebigchallenge.com/de"], ["sprachen", "INTERNET-TEAMWETTBEWERB FRANZÖSISCH", "https://www.institutfrancais.de/de/bildung/lehrprojekte/alle-unsere-lehrprojekte/internet-teamwettbewerb"], ["sprachen", "DEUTSCH-FRANZÖSISCHES JUGENDWERK", "https://www.dfjw.org/"], ["sprachen", "BUNDESWETTBEWERB FREMDSPRACHEN", "https://www.bundeswettbewerb-fremdsprachen.de"], ["sprachen", "INTERNATIONAL LINGUISTICS CHALLENGE", "https://lingchallenge.org/en/index"], ["sprachen", "INTERNATIONAL LINGUISTICS OLYMPIAD", "https://ioling.org/index.html"], ["sprachen", "SPRACHZERTIFIKATE", "https://www.europaeischer-referenzrahmen.de/sprachzertifikate.php"], ["stipendien", "START-STIPENDIUM", "https://start-stiftung.de/fuer-schueler/fragen-antworten/"], ["stipendien", "HANS-BÖCKLER-STIFTUNG · (FACH-)ABITUR", "https://www.boeckler.de/de/bewerbungsfristen-2669.htm"], ["stipendien", "STUDIENSTIFTUNG DES DEUTSCHEN VOLKES", "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung"], ["stipendien", "STUDIENFÖRDERWERK KLAUS MURMANN", "https://www.sdw.org/studierende-und-promovierende/stipendien-fuer-studierende/"], ["stipendien", "HANS-BÖCKLER-STIFTUNG", "https://www.boeckler.de/de/bewerbungsfristen-2669.htm"], ["stipendien", "HEINRICH-BÖLL-STIFTUNG", "https://www.boell.de/de/stipendium-studium?dimension1=sw"], ["stipendien", "SBB · AUFSTIEGSSTIPENDIUM", "https://www.sbb-stipendien.de/aufstiegsstipendium/bewerben/termine-und-fristen"], ["stipendien", "SBB · WEITERBILDUNGSSTIPENDIUM", "https://www.sbb-stipendien.de/weiterbildungsstipendium/bewerben"], ["stipendien", "PARLAMENTARISCHES PATENSCHAFTS-PROGRAMM", "https://www.bundestag.de/europa_internationales/ppp/"], ["stipendien", "ERASMUS+ · AUSLANDSSTUDIUM", "https://erasmus-plus.ec.europa.eu/de/opportunities/individuals/students/studying-abroad"], ["stipendien", "FULBRIGHT · STUDIENSTIPENDIUM USA", "https://www.fulbright.de/stipendien/programm/studienstipendium-uni-und-haw-1"], ["stipendien", "DEUTSCHLANDSTIPENDIUM", "https://www.deutschlandstipendium.de/"], ["stipendien", "AVICENNA-STUDIENWERK", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/avicenna-studienwerk/"], ["stipendien", "CUSANUSWERK", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/cusanuswerk-ev/"], ["stipendien", "ERNST LUDWIG EHRLICH STUDIENWERK", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/ernst-ludwig-ehrlich-studienwerk/"], ["stipendien", "EVANGELISCHES STUDIENWERK VILLIGST", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/evangelisches-studienwerk-ev-villigst/"], ["stipendien", "FRIEDRICH-EBERT-STIFTUNG", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/friedrich-ebert-stiftung/"], ["stipendien", "FRIEDRICH-NAUMANN-STIFTUNG FÜR DIE FREIHEIT", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/friedrich-naumann-stiftung-fuer-die-freiheit/"], ["stipendien", "HANNS-SEIDEL-STIFTUNG", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/hanns-seidel-stiftung/"], ["stipendien", "KONRAD-ADENAUER-STIFTUNG", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/konrad-adenauer-stiftung/"], ["stipendien", "ROSA-LUXEMBURG-STIFTUNG", "https://stipendiumplus.de/die-werke/die-begabtenfoerderungswerke-im-profil/rosa-luxemburg-stiftung/"], ["technik", "ROBOCUP", "https://2027.robocup.org/de/"], ["technik", "WORLD ROBOT OLYMPIAD", "https://www.worldrobotolympiad.de/"], ["technik", "FIRST LEGO LEAGUE", "https://www.first-lego-league.org/en/2026-27-season/bioglow"], ["technik", "JUNIOR.ING", "https://www.junioring.ingenieure.de/"], ["technik", "FORMULA STUDENT GERMANY", "https://www.formulastudent.de/"], ["technik", "MAKER FAIRE HANNOVER", "https://maker-faire.de/hannover/"], ["wissenschaften", "INTERNATIONALE JUNIORSCIENCEOLYMPIADE", "https://www.scienceolympiaden.de/ijso"], ["wissenschaften", "EUROPEAN OLYMPIAD OF EXPERIMENTAL SCIENCE", "https://www.scienceolympiaden.de/eoes"], ["wissenschaften", "JUGEND FORSCHT", "https://www.jugend-forscht.de"], ["wissenschaften", "EUROPEAN UNION CONTEST FOR YOUNG SCIENTISTS", "https://www.eucys2025.eu/en/"], ["wissenschaften", "DEUTSCHES JUNGFORSCHERNETZWERK", "https://www.juforum.de"], ["wissenschaften", "PINT OF SCIENCE", "https://pintofscience.de"], ["wissenschaften", "SCIENCECOLLEGE", "https://sciencecollege.de/"]];
   if (strip) setup();
   refresh();
   setInterval(refresh,60000);

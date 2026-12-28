@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Diercke WISSEN
+BEGIN:VEVENT
+UID:diercke%7C2027-06-11%7CDiercke%20WISSEN%7COrt%20offen@extra-curricular.
+ de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Diercke WISSEN
+DESCRIPTION:Bundesfinale · Klasse 7–10 · bis 16 Jahre\nhttps://diercke.
+ de/wissen
+LOCATION:Ort offen
+URL:https://diercke.de/wissen
+END:VEVENT
+END:VCALENDAR

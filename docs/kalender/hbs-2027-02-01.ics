@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Hans-Böckler-Stiftung
+BEGIN:VEVENT
+UID:hbs%7C2027-02-01%7CHans-B%C3%B6ckler-Stiftung%7COnline@extra-curricular
+ .de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Frist · Hans-Böckler-Stiftung
+DESCRIPTION:Bewerbungsschluss für die Studienförderung · Studieninteress
+ ierte und Studierende\nhttps://www.boeckler.de/de/bewerbungsfristen-2669.h
+ tm
+LOCATION:Online
+URL:https://www.boeckler.de/de/bewerbungsfristen-2669.htm
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:be-in Psychologie!
+BEGIN:VEVENT
+UID:bein%7C2027-03-12%7Cbe-in%20Psychologie!%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270321
+SUMMARY:be-in Psychologie!
+DESCRIPTION:Berufsfelder nach dem Psychologiestudium · Psychologiestudiere
+ nde\nhttps://www.bdp-verband.de/be-in
+LOCATION:Online
+URL:https://www.bdp-verband.de/be-in
+END:VEVENT
+END:VCALENDAR

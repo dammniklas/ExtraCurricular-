@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:IAPS School Day
+BEGIN:VEVENT
+UID:school%7C2026-11-10%7CIAPS%20School%20Day%7CSchulen%20weltweit@extra-cu
+ rricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:IAPS School Day
+DESCRIPTION:Physik des Wetters · internationale Schulaktion · Schulklasse
+ n & Studierende\nhttps://iaps.info/outreach/iaps-school-day/
+LOCATION:Schulen weltweit
+URL:https://iaps.info/outreach/iaps-school-day/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Mountainbike-Downhill
+BEGIN:VEVENT
+UID:adh%7C2027-07-02%7CDHM%20%C2%B7%20Mountainbike-Downhill%7CKorb@extra-cu
+ rricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:DHM · Mountainbike-Downhill
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Korb
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

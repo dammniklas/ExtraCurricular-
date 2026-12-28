@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Girls Code @ CAU Kiel
+BEGIN:VEVENT
+UID:girlsCodeKiel%7C2027-01-23%7CGirls%20Code%20%40%20CAU%20Kiel%7CKiel@ext
+ ra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Girls Code @ CAU Kiel
+DESCRIPTION:Scratch\, Hedy und Python · 15–19 Uhr · kostenlos mit Anmel
+ dung · Schülerinnen der Klassen 5–9\nhttps://www.uni-kiel.de/de/tf/det
+ ailansicht/news/girls-codecau-kiel
+LOCATION:Kiel
+URL:https://www.uni-kiel.de/de/tf/detailansicht/news/girls-codecau-kiel
+END:VEVENT
+END:VCALENDAR

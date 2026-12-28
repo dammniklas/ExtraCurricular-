@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Orpheus-Seminar
+BEGIN:VEVENT
+UID:orpheus%7C2027-04-01%7COrpheus-Seminar%7CHeidelberg@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Orpheus-Seminar
+DESCRIPTION:Physikseminar · Schülerinnen und Schüler\nhttps://www.orpheu
+ s-verein.de/de/anmeldung/index/
+LOCATION:Heidelberg
+URL:https://www.orpheus-verein.de/de/anmeldung/index/
+END:VEVENT
+END:VCALENDAR

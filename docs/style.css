@@ -1838,3 +1838,74 @@ header.nav-wrap .nav-links a[aria-current]{background:#7047c8;box-shadow:inset 0
 @media(max-width:850px){
   .layout26 #list26{flex:none}
 }
+
+/* Gleiche Außenbereiche halten die Marke in der Mitte. */
+header.nav-wrap .nav {
+ display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+ align-items:center!important;max-width:1680px!important;width:100%!important;
+ margin:auto!important;gap:14px!important;padding:18px 22px!important;height:auto!important
+}
+header.nav-wrap .nav .authors {
+ display:flex!important;position:static!important;align-items:center;justify-self:start;
+ text-align:left;gap:14px!important;white-space:normal!important;margin:0!important;
+ font-size:clamp(.75rem,1vw,.94rem);color:#dad2ee
+}
+header.nav-wrap .nav .authors a,.search28 {
+ display:inline-flex;align-items:center;justify-content:center;text-decoration:none;
+ color:white;font-weight:650;background:#5227b6;border:1px solid #8657eb;
+ border-radius:999px;padding:9px 16px;box-shadow:0 0 12px #894eff38
+}
+header.nav-wrap .nav .authors a:hover,.search28:hover{background:#713ac6}
+header.nav-wrap .nav .brand {
+ justify-self:center;align-self:center;position:static!important;transform:none!important;
+ pointer-events:auto!important;text-decoration:none;color:#faf6ff!important;margin:0!important
+}
+header.nav-wrap .nav .nav-links{justify-self:end}
+.search28{margin:18px auto 0;gap:9px;padding:11px 32px}
+.search28::before{content:"";width:13px;height:13px;border:2px solid currentColor;border-radius:50%}
+.search28::after{content:"";position:absolute;width:8px;height:2px;background:white;transform:translate(-23px,7px) rotate(45deg)}
+.hint28,#none28{max-width:780px;text-align:center;margin:10px auto 24px;color:var(--muted);line-height:1.55}
+.offers .card[hidden],.fach-stipendien [hidden],.fach-stipendien .more-tools{display:none!important}
+.pages28{display:flex;gap:6px}
+.pages28 button:disabled{opacity:.42;cursor:default}
+.fach-stipendien .types button[aria-pressed=true]{color:white}
+.fach-stipendien .board-title h2{font-size:clamp(1rem,3vw,1.35rem)}
+.fach-stipendien .turn{flex-wrap:nowrap}
+.cal26 a.apple28{background:#6133ba}
+.cal26 small{display:block;color:#dccff4;margin:8px 0 14px}
+@media(min-width:769px) and (max-width:1190px){
+ header.nav-wrap .nav .nav-links{gap:5px!important}
+ header.nav-wrap .nav .nav-links a{font-size:.8rem;padding:9px 8px}
+ header.nav-wrap .nav .authors span{max-width:154px}
+}
+@media(min-width:769px) and (max-width:1099px){
+ header.nav-wrap .nav .nav-links{grid-column:1/-1;justify-self:center}
+ header.nav-wrap .nav .authors span{max-width:none}
+}
+@media(max-width:768px){
+ header.nav-wrap .nav{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);padding:12px!important;gap:10px!important}
+ header.nav-wrap .nav .authors{display:contents!important}
+ header.nav-wrap .nav .authors span{grid-row:1;grid-column:1/-1;text-align:center;font-size:.75rem}
+ header.nav-wrap .nav .authors a{grid-column:1;grid-row:2;justify-self:start;font-size:.76rem;padding:7px 9px}
+ header.nav-wrap .nav .brand{grid-column:2;grid-row:2;font-size:clamp(.87rem,4vw,1.1rem)!important;gap:4px}
+ header.nav-wrap .nav .brand img{width:24px;height:24px}
+ header.nav-wrap .nav .burger{grid-column:3;grid-row:2;justify-self:end;position:relative!important;inset:auto!important;transform:none!important;margin:0}
+ header.nav-wrap .nav .nav-links{grid-column:1/-1;grid-row:3;position:static!important;transform:none!important}
+ header.nav-wrap .nav .nav-links a{font-size:.85rem;padding:9px 12px}
+ .fach-stipendien .types{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fach-stipendien .types button:first-child{grid-column:1/-1}
+}
+header.nav-wrap .nav a.brand,header.nav-wrap .nav a.brand:hover{display:flex!important;align-items:center!important;gap:7px!important;background:none!important;box-shadow:none!important;border:0!important;padding:0!important;font-size:clamp(.86rem,1.55vw,1.25rem)!important;font-weight:750!important}
+header.nav-wrap .brand img{display:block;filter:drop-shadow(0 0 6px #ad6bfa77)}
+@media(max-width:768px){header.nav-wrap .nav .authors a{padding:7px 9px!important;font-size:.76rem!important}}
+@media(min-width:1191px) and (max-width:1240px){header.nav-wrap .nav .nav-links a{padding-inline:10px}}
+
+.icon28-school,.fach-stipendien .ico-school,.offers .offer.ico-school{--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zY2hvb2wiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik0xNCAyMXYtM2EyIDIgMCAwIDAtNCAwdjMiIC8+CiAgPHBhdGggZD0iTTE4IDQuOTMzVjIxIiAvPgogIDxwYXRoIGQ9Im00IDYgNy4xMDYtMy43OWEyIDIgMCAwIDEgMS43ODggMEwyMCA2IiAvPgogIDxwYXRoIGQ9Im02IDExLTMuNTIgMi4xNDdhMSAxIDAgMCAwLS40OC44NTRWMTlhMiAyIDAgMCAwIDIgMmgxNmEyIDIgMCAwIDAgMi0ydi01YTEgMSAwIDAgMC0uNDgtLjg1M0wxOCAxMSIgLz4KICA8cGF0aCBkPSJNNiA0LjkzM1YyMSIgLz4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjkiIHI9IjIiIC8+Cjwvc3ZnPgo=");color:#96eac4}
+.icon28-graduation-cap,.fach-stipendien .ico-graduation-cap,.offers .offer.ico-graduation-cap{--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1ncmFkdWF0aW9uLWNhcCIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0iTTIxLjQyIDEwLjkyMmExIDEgMCAwIDAtLjAxOS0xLjgzOEwxMi44MyA1LjE4YTIgMiAwIDAgMC0xLjY2IDBMMi42IDkuMDhhMSAxIDAgMCAwIDAgMS44MzJsOC41NyAzLjkwOGEyIDIgMCAwIDAgMS42NiAweiIgLz4KICA8cGF0aCBkPSJNMjIgMTB2NiIgLz4KICA8cGF0aCBkPSJNNiAxMi41VjE2YTYgMyAwIDAgMCAxMiAwdi0zLjUiIC8+Cjwvc3ZnPgo=");color:#d1b3ff}
+.icon28-globe,.fach-stipendien .ico-globe,.offers .offer.ico-globe{--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1nbG9iZSIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIC8+CiAgPHBhdGggZD0iTTEyIDJhMTQuNSAxNC41IDAgMCAwIDAgMjAgMTQuNSAxNC41IDAgMCAwIDAtMjAiIC8+CiAgPHBhdGggZD0iTTIgMTJoMjAiIC8+Cjwvc3ZnPgo=");color:#82e0ff}
+.icon28-briefcase,.fach-stipendien .ico-briefcase,.offers .offer.ico-briefcase{--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1icmllZmNhc2UiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik0xNiAyMFY0YTIgMiAwIDAgMC0yLTJoLTRhMiAyIDAgMCAwLTIgMnYxNiIgLz4KICA8cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIHg9IjIiIHk9IjYiIHJ4PSIyIiAvPgo8L3N2Zz4K");color:#ffc782}
+.icon28-blocks,.fach-stipendien .ico-blocks,.offers .offer.ico-blocks{--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1ibG9ja3MiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik0xMCAyMlY3YTEgMSAwIDAgMC0xLTFINGEyIDIgMCAwIDAtMiAydjEyYTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMnYtNWExIDEgMCAwIDAtMS0xSDIiIC8+CiAgPHJlY3QgeD0iMTQiIHk9IjIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHJ4PSIxIiAvPgo8L3N2Zz4K");color:#f9afcf}
+.icon28-ruler,.fach-stipendien .ico-ruler,.offers .offer.ico-ruler{--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1ydWxlciIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0iTTIxLjMgMTUuM2EyLjQgMi40IDAgMCAxIDAgMy40bC0yLjYgMi42YTIuNCAyLjQgMCAwIDEtMy40IDBMMi43IDguN2EyLjQxIDIuNDEgMCAwIDEgMC0zLjRsMi42LTIuNmEyLjQxIDIuNDEgMCAwIDEgMy40IDBaIiAvPgogIDxwYXRoIGQ9Im0xNC41IDEyLjUgMi0yIiAvPgogIDxwYXRoIGQ9Im0xMS41IDkuNSAyLTIiIC8+CiAgPHBhdGggZD0ibTguNSA2LjUgMi0yIiAvPgogIDxwYXRoIGQ9Im0xNy41IDE1LjUgMi0yIiAvPgo8L3N2Zz4K");color:#ffde7b}
+.icon28-car,.fach-stipendien .ico-car,.offers .offer.ico-car{--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1jYXIiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik0xOSAxN2gyYy42IDAgMS0uNCAxLTF2LTNjMC0uOS0uNy0xLjctMS41LTEuOUMxOC43IDEwLjYgMTYgMTAgMTYgMTBzLTEuMy0xLjQtMi4yLTIuM2MtLjUtLjQtMS4xLS43LTEuOC0uN0g1Yy0uNiAwLTEuMS40LTEuNC45bC0xLjQgMi45QTMuNyAzLjcgMCAwIDAgMiAxMnY0YzAgLjYuNCAxIDEgMWgyIiAvPgogIDxjaXJjbGUgY3g9IjciIGN5PSIxNyIgcj0iMiIgLz4KICA8cGF0aCBkPSJNOSAxN2g2IiAvPgogIDxjaXJjbGUgY3g9IjE3IiBjeT0iMTciIHI9IjIiIC8+Cjwvc3ZnPgo=");color:#9ccaff}
+.icon28-wrench,.fach-stipendien .ico-wrench,.offers .offer.ico-wrench{--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS13cmVuY2giCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik0xNC43IDYuM2ExIDEgMCAwIDAgMCAxLjRsMS42IDEuNmExIDEgMCAwIDAgMS40IDBsMy4xMDYtMy4xMDVjLjMyLS4zMjIuODYzLS4yMi45ODMuMjE4YTYgNiAwIDAgMS04LjI1OSA3LjA1N2wtNy45MSA3LjkxYTEgMSAwIDAgMS0yLjk5OS0zbDcuOTEtNy45MWE2IDYgMCAwIDEgNy4wNTctOC4yNTljLjQzOC4xMi41NC42NjIuMjE5Ljk4NHoiIC8+Cjwvc3ZnPgo=");color:#8ee4c5}
+.fach-stipendien{--fachfarbe:#ffd690;--symbol:url("data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYxLjk2LjAgLSBJU0MgLS0+CjxzdmcKICBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1ncmFkdWF0aW9uLWNhcCIKICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgd2lkdGg9IjI0IgogIGhlaWdodD0iMjQiCiAgdmlld0JveD0iMCAwIDI0IDI0IgogIGZpbGw9Im5vbmUiCiAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgc3Ryb2tlLXdpZHRoPSIyIgogIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICBzdHJva2UtbGluZWpvaW49InJvdW5kIgo+CiAgPHBhdGggZD0iTTIxLjQyIDEwLjkyMmExIDEgMCAwIDAtLjAxOS0xLjgzOEwxMi44MyA1LjE4YTIgMiAwIDAgMC0xLjY2IDBMMi42IDkuMDhhMSAxIDAgMCAwIDAgMS44MzJsOC41NyAzLjkwOGEyIDIgMCAwIDAgMS42NiAweiIgLz4KICA8cGF0aCBkPSJNMjIgMTB2NiIgLz4KICA8cGF0aCBkPSJNNiAxMi41VjE2YTYgMyAwIDAgMCAxMiAwdi0zLjUiIC8+Cjwvc3ZnPgo=")}

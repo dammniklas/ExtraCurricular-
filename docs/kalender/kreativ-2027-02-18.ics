@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:jugend creativ
+BEGIN:VEVENT
+UID:kreativ%7C2027-02-18%7Cjugend%20creativ%7CBei%20teilnehmenden%20Banken@
+ extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Frist · jugend creativ
+DESCRIPTION:Bundesweiter Abgabeschluss · Klasse 1–13 & Jugendzentren\nht
+ tps://www.jugendcreativ.de/Mitmachen/
+LOCATION:Bei teilnehmenden Banken
+URL:https://www.jugendcreativ.de/Mitmachen/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:JuniorScienceOlympiade
+BEGIN:VEVENT
+UID:ijso%7C2027-01-15%7CJuniorScienceOlympiade%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Frist · JuniorScienceOlympiade
+DESCRIPTION:Anmeldeschluss · Finale nur unter 16 am 31.12.2027\nhttps://ww
+ w.scienceolympiaden.de/ijso
+LOCATION:Online
+URL:https://www.scienceolympiaden.de/ijso
+END:VEVENT
+END:VCALENDAR

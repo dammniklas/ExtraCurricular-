@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Vorlesewettbewerb
+BEGIN:VEVENT
+UID:read%7C2026-12-15%7CVorlesewettbewerb%7CIn%20der%20Schule@extra-curricu
+ lar.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Frist · Vorlesewettbewerb
+DESCRIPTION:Meldeschluss für Schulsiegerinnen und Schulsieger · Klasse 6\
+ nhttps://www.vorlesewettbewerb.de/fuer-regionalveranstalter/verwaltung/ter
+ mine-meldefristen
+LOCATION:In der Schule
+URL:https://www.vorlesewettbewerb.de/fuer-regionalveranstalter/verwaltung/t
+ ermine-meldefristen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundesfestival junger Film
+BEGIN:VEVENT
+UID:jungfilm%7C2027-06-09%7CBundesfestival%20junger%20Film%7CSt.%20Ingbert@
+ extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270614
+SUMMARY:Bundesfestival junger Film
+DESCRIPTION:Kurzfilme\, Musikvideos und Drehbuchideen · Filmnachwuchs & Pu
+ blikum\nhttps://junger-film.de/
+LOCATION:St. Ingbert
+URL:https://junger-film.de/
+END:VEVENT
+END:VCALENDAR

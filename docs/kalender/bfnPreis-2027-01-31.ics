@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Deutscher Jugend-Naturschutzpreis
+BEGIN:VEVENT
+UID:bfnPreis%7C2027-01-31%7CDeutscher%20Jugend-Naturschutzpreis%7CBundeswei
+ t@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Frist · Deutscher Jugend-Naturschutzpreis
+DESCRIPTION:Einsendeschluss für Naturschutzprojekte · 13–21 Jahre\nhttp
+ s://www.bfn.de/deutscher-jugend-naturschutzpreis
+LOCATION:Bundesweit
+URL:https://www.bfn.de/deutscher-jugend-naturschutzpreis
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:IMO-Auswahl
+BEGIN:VEVENT
+UID:imoTeam%7C2027-03-05%7CIMO-Auswahl%7CBad%20Homburg@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270309
+SUMMARY:IMO-Auswahl
+DESCRIPTION:2. Vorbereitungsseminar für die internationale Olympiade · Sc
+ hule · nur nach Qualifikation\nhttps://www.mathe-wettbewerbe.de/internati
+ onale-mathematik-olympiade
+LOCATION:Bad Homburg
+URL:https://www.mathe-wettbewerbe.de/internationale-mathematik-olympiade
+END:VEVENT
+END:VCALENDAR

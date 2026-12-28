@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:JuniorScienceOlympiade
+BEGIN:VEVENT
+UID:ijso%7C2027-09-20%7CJuniorScienceOlympiade%7CHannover@extra-curricular.
+ de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:JuniorScienceOlympiade
+DESCRIPTION:Start des Bundesfinales · Unter 16 Jahren am Jahresende\nhttps
+ ://www.scienceolympiaden.de/ijso
+LOCATION:Hannover
+URL:https://www.scienceolympiaden.de/ijso
+END:VEVENT
+END:VCALENDAR

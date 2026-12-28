@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:iGEM
+BEGIN:VEVENT
+UID:igem%7C2027-03-31%7CiGEM%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Frist · iGEM
+DESCRIPTION:Ende der regulären Teamanmeldung · 16 Uhr MESZ · Teams · ab
+  13 Jahren am 31.03.2027\nhttps://competition.igem.org/registration/overvi
+ ew
+LOCATION:Online
+URL:https://competition.igem.org/registration/overview
+END:VEVENT
+END:VCALENDAR

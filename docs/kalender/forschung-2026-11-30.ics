@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Jugend forscht
+BEGIN:VEVENT
+UID:forschung%7C2026-11-30%7CJugend%20forscht%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Frist · Jugend forscht
+DESCRIPTION:Anmeldeschluss für die Runde 2027 · 15–21 Jahre · Junior a
+ b Klasse 4\nhttps://www.jugend-forscht.de/presse/pressemitteilungen/archiv
+ /endspurt-bei-jugend-forscht-am-30-november-ist-anmeldeschluss-fuer-die-we
+ ttbewerbsrunde-2027.html
+LOCATION:Online
+URL:https://www.jugend-forscht.de/presse/pressemitteilungen/archiv/endspurt
+ -bei-jugend-forscht-am-30-november-ist-anmeldeschluss-fuer-die-wettbewerbs
+ runde-2027.html
+END:VEVENT
+END:VCALENDAR

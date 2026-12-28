@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Junior.ING · Skywalk
+BEGIN:VEVENT
+UID:junioring%7C2027-06-11%7CJunior.ING%20%C2%B7%20Skywalk%7CBerlin@extra-c
+ urricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Junior.ING · Skywalk
+DESCRIPTION:Bundespreisverleihung im Deutschen Technikmuseum · Ausgezeichn
+ ete Schulteams\nhttps://www.junioring.ingenieure.de/
+LOCATION:Berlin
+URL:https://www.junioring.ingenieure.de/
+END:VEVENT
+END:VCALENDAR

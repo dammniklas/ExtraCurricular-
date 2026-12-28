@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Jugend trainiert für Olympia & Paralympics
+BEGIN:VEVENT
+UID:jt%7C2027-02-21%7CJugend%20trainiert%20f%C3%BCr%20Olympia%20%26%20Paral
+ ympics%7CSchonach@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270226
+SUMMARY:Jugend trainiert für Olympia & Paralympics
+DESCRIPTION:Winterfinale · Qualifizierte Schulteams · je nach Sportart\nh
+ ttps://www.jugendtrainiert.com/bundeswettbewerb/2027/termine-bundesfinalve
+ ranstaltungen/
+LOCATION:Schonach
+URL:https://www.jugendtrainiert.com/bundeswettbewerb/2027/termine-bundesfin
+ alveranstaltungen/
+END:VEVENT
+END:VCALENDAR

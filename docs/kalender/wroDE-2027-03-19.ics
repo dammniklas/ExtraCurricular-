@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:World Robot Olympiad
+BEGIN:VEVENT
+UID:wroDE%7C2027-03-19%7CWorld%20Robot%20Olympiad%7COnline@extra-curricular
+ .de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Frist · World Robot Olympiad
+DESCRIPTION:Anmeldeschluss für die Saison 2027 · 16 Uhr · Kinder- und Ju
+ gendteams\nhttps://www.worldrobotolympiad.de/
+LOCATION:Online
+URL:https://www.worldrobotolympiad.de/
+END:VEVENT
+END:VCALENDAR

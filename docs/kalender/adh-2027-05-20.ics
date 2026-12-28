@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Roundnet
+BEGIN:VEVENT
+UID:adh%7C2027-05-20%7CDHM%20%C2%B7%20Roundnet%7CMarburg@extra-curricular.d
+ e
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:DHM · Roundnet
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Marburg
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

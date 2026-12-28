@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Ski Alpin
+BEGIN:VEVENT
+UID:adh%7C2027-03-10%7CDHM%20%C2%B7%20Ski%20Alpin%7CLes%20Crosets%2C%20Schw
+ eiz@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:DHM · Ski Alpin
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Les Crosets\, Schweiz
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

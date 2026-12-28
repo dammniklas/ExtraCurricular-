@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundeswettbewerb Fremdsprachen
+BEGIN:VEVENT
+UID:soloPlus%7C2027-03-18%7CBundeswettbewerb%20Fremdsprachen%7CHofgeismar@e
+ xtra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Bundeswettbewerb Fremdsprachen
+DESCRIPTION:SOLO Plus · Finale · Klasse 10–13 · nach Qualifikation\nht
+ tps://www.bundeswettbewerb-fremdsprachen.de/solo-plus
+LOCATION:Hofgeismar
+URL:https://www.bundeswettbewerb-fremdsprachen.de/solo-plus
+END:VEVENT
+END:VCALENDAR

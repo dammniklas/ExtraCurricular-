@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:IMO-Auswahl
+BEGIN:VEVENT
+UID:imoTeam%7C2026-11-25%7CIMO-Auswahl%7CIn%20der%20Schule@extra-curricular
+ .de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:IMO-Auswahl
+DESCRIPTION:2. Auswahlklausur für das deutsche Team · Qualifizierte Schü
+ lerinnen und Schüler\nhttps://www.mathe-wettbewerbe.de/internationale-mat
+ hematik-olympiade
+LOCATION:In der Schule
+URL:https://www.mathe-wettbewerbe.de/internationale-mathematik-olympiade
+END:VEVENT
+END:VCALENDAR

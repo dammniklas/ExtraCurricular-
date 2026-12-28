@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:GIS Day
+BEGIN:VEVENT
+UID:gis%7C2026-11-18%7CGIS%20Day%7CWeltweit@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:GIS Day
+DESCRIPTION:Aktionstag für Geographie und Karten · Alle Altersgruppen\nht
+ tps://www.gisday.com/en-us/overview
+LOCATION:Weltweit
+URL:https://www.gisday.com/en-us/overview
+END:VEVENT
+END:VCALENDAR

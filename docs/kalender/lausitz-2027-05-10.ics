@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DPG-Laborbesichtigung
+BEGIN:VEVENT
+UID:lausitz%7C2027-05-10%7CDPG-Laborbesichtigung%7CCottbus@extra-curricular
+ .de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:DPG-Laborbesichtigung
+DESCRIPTION:Medizinische Universität Lausitz – Carl Thiem · Studierende
+ \nhttps://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbesi
+ chtigungsprogramm/programmtermine/laborbesichtigung-medizinische-universit
+ aet-lausitz-carl-thiem
+LOCATION:Cottbus
+URL:https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbes
+ ichtigungsprogramm/programmtermine/laborbesichtigung-medizinische-universi
+ taet-lausitz-carl-thiem
+END:VEVENT
+END:VCALENDAR

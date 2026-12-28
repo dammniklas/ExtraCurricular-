@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:didacta
+BEGIN:VEVENT
+UID:didacta%7C2027-02-23%7Cdidacta%7CHannover@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:didacta
+DESCRIPTION:Bildungsmesse für Kita\, Schule und Weiterbildung · Ausbildun
+ g\, Studium & Beruf\nhttps://www.didacta-hannover.de/
+LOCATION:Hannover
+URL:https://www.didacta-hannover.de/
+END:VEVENT
+END:VCALENDAR

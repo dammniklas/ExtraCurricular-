@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:ChemieOlympiade
+BEGIN:VEVENT
+UID:icho%7C2027-02-21%7CChemieOlympiade%7COrt%20offen@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270227
+SUMMARY:ChemieOlympiade
+DESCRIPTION:Bundesrunde · Unter 20 am 01.07.2027\nhttps://www.scienceolymp
+ iaden.de/icho
+LOCATION:Ort offen
+URL:https://www.scienceolympiaden.de/icho
+END:VEVENT
+END:VCALENDAR

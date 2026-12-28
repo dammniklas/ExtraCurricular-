@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Geschichtswettbewerb
+BEGIN:VEVENT
+UID:historisch%7C2027-02-04%7CGeschichtswettbewerb%7COnline@extra-curricula
+ r.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Geschichtswettbewerb
+DESCRIPTION:Online-Sprechstunde für Tutorinnen und Tutoren · 16–17 Uhr 
+ · Tutorinnen & Tutoren\nhttps://koerber-stiftung.de/projekte/geschichtswe
+ ttbewerb/mitmachen/
+LOCATION:Online
+URL:https://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen/
+END:VEVENT
+END:VCALENDAR

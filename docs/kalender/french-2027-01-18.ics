@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Internet-Teamwettbewerb Französisch
+BEGIN:VEVENT
+UID:french%7C2027-01-18%7CInternet-Teamwettbewerb%20Franz%C3%B6sisch%7COnli
+ ne@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:Internet-Teamwettbewerb Französisch
+DESCRIPTION:Im Team Frankreich entdecken · auch ohne Vorkenntnisse · Ab K
+ lasse 3\nhttps://www.institutfrancais.de/de/bildung/lehrprojekte/alle-unse
+ re-lehrprojekte/internet-teamwettbewerb
+LOCATION:Online
+URL:https://www.institutfrancais.de/de/bildung/lehrprojekte/alle-unsere-leh
+ rprojekte/internet-teamwettbewerb
+END:VEVENT
+END:VCALENDAR

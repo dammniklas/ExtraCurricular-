@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundeswettbewerb Fremdsprachen
+BEGIN:VEVENT
+UID:bwfs%7C2027-01-21%7CBundeswettbewerb%20Fremdsprachen%7CIn%20der%20Schul
+ e@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Bundeswettbewerb Fremdsprachen
+DESCRIPTION:SOLO · Wettbewerbstag · Klasse 8–10\nhttps://www.bundeswett
+ bewerb-fremdsprachen.de/solo
+LOCATION:In der Schule
+URL:https://www.bundeswettbewerb-fremdsprachen.de/solo
+END:VEVENT
+END:VCALENDAR

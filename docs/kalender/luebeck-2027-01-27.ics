@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Jugendbuchtage-Crew
+BEGIN:VEVENT
+UID:luebeck%7C2027-01-27%7CJugendbuchtage-Crew%7CL%C3%BCbeck@extra-curricul
+ ar.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Jugendbuchtage-Crew
+DESCRIPTION:Festival mitgestalten · 18–19:30 Uhr · 14–19 Jahre\nhttps
+ ://buecherpiraten.de/de/jugendbuchtage
+LOCATION:Lübeck
+URL:https://buecherpiraten.de/de/jugendbuchtage
+END:VEVENT
+END:VCALENDAR

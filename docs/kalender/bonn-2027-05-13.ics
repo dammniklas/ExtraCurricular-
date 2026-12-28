@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Jugend musiziert
+BEGIN:VEVENT
+UID:bonn%7C2027-05-13%7CJugend%20musiziert%7CBonn@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270520
+SUMMARY:Jugend musiziert
+DESCRIPTION:Bundeswettbewerb · Ab Jahrgang 2006 · je nach Kategorie\nhttp
+ s://www.jugend-musiziert.org/wettbewerbe/bundeswettbewerb
+LOCATION:Bonn
+URL:https://www.jugend-musiziert.org/wettbewerbe/bundeswettbewerb
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:BiologieOlympiade
+BEGIN:VEVENT
+UID:ibo%7C2026-09-25%7CBiologieOlympiade%7CIn%20der%20Schule@extra-curricul
+ ar.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:BiologieOlympiade
+DESCRIPTION:Ende der ersten Runde · Schule · geboren ab 30.06.2007\nhttps
+ ://www.scienceolympiaden.de/ibo
+LOCATION:In der Schule
+URL:https://www.scienceolympiaden.de/ibo
+END:VEVENT
+END:VCALENDAR

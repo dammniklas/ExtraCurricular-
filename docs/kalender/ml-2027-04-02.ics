@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bad Honnef Physics School
+BEGIN:VEVENT
+UID:ml%7C2027-04-02%7CBad%20Honnef%20Physics%20School%7CBad%20Honnef@extra-
+ curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270408
+SUMMARY:Bad Honnef Physics School
+DESCRIPTION:Maschinelles Lernen für atomistische Simulationen · Studieren
+ de & Forschende\nhttps://www.dpg-physik.de/veranstaltungen/2027/machine_le
+ arning_for_atomistic_simulations_of_materials
+LOCATION:Bad Honnef
+URL:https://www.dpg-physik.de/veranstaltungen/2027/machine_learning_for_ato
+ mistic_simulations_of_materials
+END:VEVENT
+END:VCALENDAR

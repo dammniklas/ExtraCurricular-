@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:JGW-NachhaltigkeitsAkademie
+BEGIN:VEVENT
+UID:akademie%7C2027-08-17%7CJGW-NachhaltigkeitsAkademie%7CPapenburg@extra-c
+ urricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270901
+SUMMARY:JGW-NachhaltigkeitsAkademie
+DESCRIPTION:Sommerakademie · Klasse 10–12\nhttps://www.schuelerakademien
+ .de/deutsche-schuelerakademie
+LOCATION:Papenburg
+URL:https://www.schuelerakademien.de/deutsche-schuelerakademie
+END:VEVENT
+END:VCALENDAR

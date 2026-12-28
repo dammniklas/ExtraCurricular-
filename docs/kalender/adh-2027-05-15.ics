@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Bogenschießen
+BEGIN:VEVENT
+UID:adh%7C2027-05-15%7CDHM%20%C2%B7%20Bogenschie%C3%9Fen%7CWelzheim@extra-c
+ urricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:DHM · Bogenschießen
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Welzheim
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

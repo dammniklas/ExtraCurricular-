@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Mathematik-Olympiade
+BEGIN:VEVENT
+UID:mo%7C2027-04-07%7CMathematik-Olympiade%7CW%C3%BCrzburg@extra-curricular
+ .de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:Mathematik-Olympiade
+DESCRIPTION:Trainingsseminar in Bayern · Klasse 7–13\nhttps://mo-by.de/o
+ lympiade/termine/
+LOCATION:Würzburg
+URL:https://mo-by.de/olympiade/termine/
+END:VEVENT
+END:VCALENDAR

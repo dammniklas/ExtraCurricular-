@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DPG-Laborbesichtigung
+BEGIN:VEVENT
+UID:basycon%7C2027-04-14%7CDPG-Laborbesichtigung%7COnline@extra-curricular.
+ de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:DPG-Laborbesichtigung
+DESCRIPTION:Basycon · Studierende\nhttps://www.dpg-physik.de/aktivitaeten-
+ und-programme/programme/laborbesichtigungsprogramm/programmtermine/laborbe
+ sichtigung-basycon-unternehmensberatung-gmbh
+LOCATION:Online
+URL:https://www.dpg-physik.de/aktivitaeten-und-programme/programme/laborbes
+ ichtigungsprogramm/programmtermine/laborbesichtigung-basycon-unternehmensb
+ eratung-gmbh
+END:VEVENT
+END:VCALENDAR

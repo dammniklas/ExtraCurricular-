@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Kasseler Tag der Mathematik
+BEGIN:VEVENT
+UID:kassel%7C2027-02-19%7CKasseler%20Tag%20der%20Mathematik%7CKassel@extra-
+ curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Kasseler Tag der Mathematik
+DESCRIPTION:Experimente\, Vorträge und Workshops an der Universität · Ob
+ erstufe & Lehrkräfte\nhttps://www.uni-kassel.de/fb10/institute/mathematik
+ /studium/tag-der-mathematik.html
+LOCATION:Kassel
+URL:https://www.uni-kassel.de/fb10/institute/mathematik/studium/tag-der-mat
+ hematik.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:jugend creativ
+BEGIN:VEVENT
+UID:kreativ%7C2026-10-01%7Cjugend%20creativ%7CBei%20teilnehmenden%20Banken@
+ extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:jugend creativ
+DESCRIPTION:Start der 57. Wettbewerbsrunde · Klasse 1–13 & Jugendzentren
+ \nhttps://www.jugendcreativ.de/Mitmachen/
+LOCATION:Bei teilnehmenden Banken
+URL:https://www.jugendcreativ.de/Mitmachen/
+END:VEVENT
+END:VCALENDAR

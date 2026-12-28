@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Deutscher Kongress für Geographie
+BEGIN:VEVENT
+UID:dkg%7C2027-09-13%7CDeutscher%20Kongress%20f%C3%BCr%20Geographie%7CBonn@
+ extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270918
+SUMMARY:Deutscher Kongress für Geographie
+DESCRIPTION:Mit Tag der Jungen Geographie · Studierende & Fachpublikum\nht
+ tps://geographie.de/dkg27/
+LOCATION:Bonn
+URL:https://geographie.de/dkg27/
+END:VEVENT
+END:VCALENDAR

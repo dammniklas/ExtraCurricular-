@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:International Youth Math Challenge
+BEGIN:VEVENT
+UID:iymc%7C2026-12-08%7CInternational%20Youth%20Math%20Challenge%7COnline@e
+ xtra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:International Youth Math Challenge
+DESCRIPTION:Finalklausur · Schule & Studium\nhttps://iymc.info/docs/IYMC_D
+ eadlines.pdf
+LOCATION:Online
+URL:https://iymc.info/docs/IYMC_Deadlines.pdf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Chemnitzer Tag der Mathematik
+BEGIN:VEVENT
+UID:chemnitz%7C2027-04-10%7CChemnitzer%20Tag%20der%20Mathematik%7CChemnitz@
+ extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Chemnitzer Tag der Mathematik
+DESCRIPTION:Teamwettbewerb der TU Chemnitz in Gruppen von drei bis fünf Pe
+ rsonen · Klasse 8–13\nhttps://www.tu-chemnitz.de/mathematik/tdm/2027/
+LOCATION:Chemnitz
+URL:https://www.tu-chemnitz.de/mathematik/tdm/2027/
+END:VEVENT
+END:VCALENDAR

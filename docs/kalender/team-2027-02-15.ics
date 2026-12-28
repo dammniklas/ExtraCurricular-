@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundeswettbewerb Fremdsprachen
+BEGIN:VEVENT
+UID:team%7C2027-02-15%7CBundeswettbewerb%20Fremdsprachen%7COnline@extra-cur
+ ricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Frist · Bundeswettbewerb Fremdsprachen
+DESCRIPTION:TEAM Schule · Einsendeschluss · Klasse 6–10\nhttps://www.bu
+ ndeswettbewerb-fremdsprachen.de/team-schule
+LOCATION:Online
+URL:https://www.bundeswettbewerb-fremdsprachen.de/team-schule
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:IAPS · PLANCKS
+BEGIN:VEVENT
+UID:plancks%7C2027-05-01%7CIAPS%20%C2%B7%20PLANCKS%7CSan%20Pedro%20Sula%2C%
+ 20Honduras@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:IAPS · PLANCKS
+DESCRIPTION:Internationales Finale · Bachelor & Master\nhttps://iaps.info/
+ events/plancks/
+LOCATION:San Pedro Sula\, Honduras
+URL:https://iaps.info/events/plancks/
+END:VEVENT
+END:VCALENDAR

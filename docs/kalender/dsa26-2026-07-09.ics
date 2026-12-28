@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Deutsche SchülerAkademie
+BEGIN:VEVENT
+UID:dsa26%7C2026-07-09%7CDeutsche%20Sch%C3%BClerAkademie%7CRo%C3%9Fleben@ex
+ tra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260726
+SUMMARY:Deutsche SchülerAkademie
+DESCRIPTION:Sommerakademie · Klasse 10–12\nhttps://www.schuelerakademien
+ .de/fileadmin/Akademien/DSA/Ausschreibung/DSA_Flyer_2026.pdf#page=2
+LOCATION:Roßleben
+URL:https://www.schuelerakademien.de/fileadmin/Akademien/DSA/Ausschreibung/
+ DSA_Flyer_2026.pdf#page=2
+END:VEVENT
+END:VCALENDAR

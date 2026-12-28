@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:The Big Challenge
+BEGIN:VEVENT
+UID:big%7C2027-04-12%7CThe%20Big%20Challenge%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270424
+SUMMARY:The Big Challenge
+DESCRIPTION:Englischwettbewerb · digitale Runde · Klasse 3–9\nhttps://w
+ ww.thebigchallenge.com/de
+LOCATION:Online
+URL:https://www.thebigchallenge.com/de
+END:VEVENT
+END:VCALENDAR

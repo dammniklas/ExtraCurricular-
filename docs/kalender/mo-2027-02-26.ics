@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Mathematik-Olympiade
+BEGIN:VEVENT
+UID:mo%7C2027-02-26%7CMathematik-Olympiade%7CW%C3%BCrzburg@extra-curricular
+ .de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mathematik-Olympiade
+DESCRIPTION:Zentrale Landesrunde Bayern · Klasse 7–13 · qualifizierte S
+ chülerinnen und Schüler\nhttps://mo-by.de/olympiade/termine/
+LOCATION:Würzburg
+URL:https://mo-by.de/olympiade/termine/
+END:VEVENT
+END:VCALENDAR

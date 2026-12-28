@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:JuniorScienceOlympiade
+BEGIN:VEVENT
+UID:ijso%7C2026-12-02%7CJuniorScienceOlympiade%7CSofia%2C%20Bulgarien@extra
+ -curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:JuniorScienceOlympiade
+DESCRIPTION:Auftakt der 23. internationalen Olympiade · Unter 16 Jahren am
+  Jahresende\nhttps://www.scienceolympiaden.de/ijso
+LOCATION:Sofia\, Bulgarien
+URL:https://www.scienceolympiaden.de/ijso
+END:VEVENT
+END:VCALENDAR

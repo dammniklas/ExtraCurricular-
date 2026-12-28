@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Treffen junger Autor*innen
+BEGIN:VEVENT
+UID:berlin%7C2027-11-18%7CTreffen%20junger%20Autor*innen%7CBerlin@extra-cur
+ ricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271123
+SUMMARY:Treffen junger Autor*innen
+DESCRIPTION:Literaturfestival der Berliner Festspiele · Ausgewählte Schre
+ ibende · 11–21 Jahre\nhttps://www.berlinerfestspiele.de/treffen-junge-s
+ zene/treffen-junger-autorinnen/besuch/tickets
+LOCATION:Berlin
+URL:https://www.berlinerfestspiele.de/treffen-junge-szene/treffen-junger-au
+ torinnen/besuch/tickets
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Deutsche SchülerAkademie
+BEGIN:VEVENT
+UID:akademie%7C2027-08-12%7CDeutsche%20Sch%C3%BClerAkademie%7CSchw%C3%A4bis
+ ch%20Gm%C3%BCnd@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270829
+SUMMARY:Deutsche SchülerAkademie
+DESCRIPTION:Sommerakademie · Klasse 10–12\nhttps://www.schuelerakademien
+ .de/deutsche-schuelerakademie
+LOCATION:Schwäbisch Gmünd
+URL:https://www.schuelerakademien.de/deutsche-schuelerakademie
+END:VEVENT
+END:VCALENDAR

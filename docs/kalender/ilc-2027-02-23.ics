@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:International Linguistics Challenge
+BEGIN:VEVENT
+UID:ilc%7C2027-02-23%7CInternational%20Linguistics%20Challenge%7COnline@ext
+ ra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Frist · International Linguistics Challenge
+DESCRIPTION:Anmeldeschluss für das Halbfinale · Schule & Studium · bis 2
+ 6 Jahre\nhttps://www.lingchallenge.org/en/rounds
+LOCATION:Online
+URL:https://www.lingchallenge.org/en/rounds
+END:VEVENT
+END:VCALENDAR

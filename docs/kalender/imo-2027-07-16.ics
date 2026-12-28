@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Internationale Mathematik-Olympiade
+BEGIN:VEVENT
+UID:imo%7C2027-07-16%7CInternationale%20Mathematik-Olympiade%7CBudapest%2C%
+ 20Ungarn@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270727
+SUMMARY:Internationale Mathematik-Olympiade
+DESCRIPTION:68. IMO · Klausuren am 21. und 22. Juli · Schule · Auswahlte
+ ams unter 20 am 1. Juli\nhttps://www.imo-official.org/editions/2027/
+LOCATION:Budapest\, Ungarn
+URL:https://www.imo-official.org/editions/2027/
+END:VEVENT
+END:VCALENDAR

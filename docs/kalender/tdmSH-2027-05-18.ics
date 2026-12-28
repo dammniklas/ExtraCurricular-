@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Tag der Mathematik Schleswig-Holstein
+BEGIN:VEVENT
+UID:tdmSH%7C2027-05-18%7CTag%20der%20Mathematik%20Schleswig-Holstein%7CKiel
+ @extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Tag der Mathematik Schleswig-Holstein
+DESCRIPTION:Teamwettbewerb an der CAU Kiel · Schulteams aus Schleswig-Hols
+ tein\nhttps://www.mathe-sh.de/tag-der-mathematik-2027/
+LOCATION:Kiel
+URL:https://www.mathe-sh.de/tag-der-mathematik-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Geschichtswettbewerb
+BEGIN:VEVENT
+UID:historisch%7C2027-02-03%7CGeschichtswettbewerb%7COnline@extra-curricula
+ r.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Geschichtswettbewerb
+DESCRIPTION:Online-Sprechstunde für Teilnehmende · 16–17 Uhr · Bis 21 
+ Jahre\nhttps://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen
+ /
+LOCATION:Online
+URL:https://koerber-stiftung.de/projekte/geschichtswettbewerb/mitmachen/
+END:VEVENT
+END:VCALENDAR

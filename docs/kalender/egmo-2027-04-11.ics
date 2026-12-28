@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:European Girls’ Mathematical Olympiad
+BEGIN:VEVENT
+UID:egmo%7C2027-04-11%7CEuropean%20Girls%E2%80%99%20Mathematical%20Olympiad
+ %7C%C5%A0ibenik%2C%20Kroatien@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270418
+SUMMARY:European Girls’ Mathematical Olympiad
+DESCRIPTION:Europäische Mathematik-Olympiade für Schülerinnen · Nationa
+ lteams · Schülerinnen · geboren ab 02.04.2007\nhttps://www.egmo.org/egm
+ os/egmo16/
+LOCATION:Šibenik\, Kroatien
+URL:https://www.egmo.org/egmos/egmo16/
+END:VEVENT
+END:VCALENDAR

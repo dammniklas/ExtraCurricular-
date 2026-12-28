@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:IMC · Mathematik für Studierende
+BEGIN:VEVENT
+UID:imc%7C2027-08-02%7CIMC%20%C2%B7%20Mathematik%20f%C3%BCr%20Studierende%7
+ CBlagoewgrad%2C%20Bulgarien@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270810
+SUMMARY:IMC · Mathematik für Studierende
+DESCRIPTION:International Mathematics Competition for University Students 
+ · 1.–4. Studienjahr · bis 23 Jahre\nhttps://www.imc-math.org.uk/?item=
+ info&year=2027
+LOCATION:Blagoewgrad\, Bulgarien
+URL:https://www.imc-math.org.uk/?item=info&year=2027
+END:VEVENT
+END:VCALENDAR

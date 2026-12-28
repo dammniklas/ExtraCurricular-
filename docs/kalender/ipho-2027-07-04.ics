@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:PhysikOlympiade
+BEGIN:VEVENT
+UID:ipho%7C2027-07-04%7CPhysikOlympiade%7CRiad%2C%20Saudi-Arabien@extra-cur
+ ricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:PhysikOlympiade
+DESCRIPTION:Auftakt der 57. internationalen Olympiade · Schule · geboren 
+ ab 01.07.2007\nhttps://www.scienceolympiaden.de/ipho
+LOCATION:Riad\, Saudi-Arabien
+URL:https://www.scienceolympiaden.de/ipho
+END:VEVENT
+END:VCALENDAR

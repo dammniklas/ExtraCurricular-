@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Tischtennis
+BEGIN:VEVENT
+UID:adh%7C2027-05-14%7CDHM%20%C2%B7%20Tischtennis%7CUlm@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270518
+SUMMARY:DHM · Tischtennis
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Ulm
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

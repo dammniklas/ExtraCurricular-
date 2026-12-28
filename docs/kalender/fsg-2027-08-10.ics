@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Formula Student Germany
+BEGIN:VEVENT
+UID:fsg%7C2027-08-10%7CFormula%20Student%20Germany%7CHockenheim@extra-curri
+ cular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270816
+SUMMARY:Formula Student Germany
+DESCRIPTION:Hochschulteams mit selbst konstruierten Rennwagen · Studierend
+ e\nhttps://www.formulastudent.de/
+LOCATION:Hockenheim
+URL:https://www.formulastudent.de/
+END:VEVENT
+END:VCALENDAR

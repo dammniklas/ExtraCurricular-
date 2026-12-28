@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Beamline for Schools
+BEGIN:VEVENT
+UID:beam%7C2027-03-12%7CBeamline%20for%20Schools%7COnline@extra-curricular.
+ de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Frist · Beamline for Schools
+DESCRIPTION:CERN · Abgabeschluss um 23:59 Uhr MEZ · Sekundarstufe · Reis
+ e ab 16\nhttps://beamlineforschools.cern/about/
+LOCATION:Online
+URL:https://beamlineforschools.cern/about/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Trampolinturnen
+BEGIN:VEVENT
+UID:adh%7C2027-02-06%7CDHM%20%C2%B7%20Trampolinturnen%7CKarlsruhe@extra-cur
+ ricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:DHM · Trampolinturnen
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Karlsruhe
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

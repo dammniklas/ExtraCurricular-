@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Frühlingscamp Lübeck
+BEGIN:VEVENT
+UID:campSH%7C2027-04-09%7CFr%C3%BChlingscamp%20L%C3%BCbeck%7CL%C3%BCbeck@ex
+ tra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:Frühlingscamp Lübeck
+DESCRIPTION:Mathematische Workshops und Vorträge · Klasse 5–10 in Schle
+ swig-Holstein\nhttps://www.mathe-sh.de/fruehlingscamp-der-universitaet-zu-
+ luebeck-2027/
+LOCATION:Lübeck
+URL:https://www.mathe-sh.de/fruehlingscamp-der-universitaet-zu-luebeck-2027
+ /
+END:VEVENT
+END:VCALENDAR

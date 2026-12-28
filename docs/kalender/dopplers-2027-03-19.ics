@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DOPPLERS
+BEGIN:VEVENT
+UID:dopplers%7C2027-03-19%7CDOPPLERS%7CHeidelberg@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:DOPPLERS
+DESCRIPTION:Physik im Team · Studierende ab 18 Jahren\nhttps://www.dpg-phy
+ sik.de/veranstaltungen/2027/dopplers-2027
+LOCATION:Heidelberg
+URL:https://www.dpg-physik.de/veranstaltungen/2027/dopplers-2027
+END:VEVENT
+END:VCALENDAR

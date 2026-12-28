@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:KoMa 97
+BEGIN:VEVENT
+UID:koma%7C2027-10-29%7CKoMa%2097%7CWien%2C%20%C3%96sterreich@extra-curricu
+ lar.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271103
+SUMMARY:KoMa 97
+DESCRIPTION:Austausch der Mathematikfachschaften im Wintersemester · Mathe
+ matikstudierende\nhttps://die-koma.org/
+LOCATION:Wien\, Österreich
+URL:https://die-koma.org/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:European Summer Program in Rationality
+BEGIN:VEVENT
+UID:espr%7C2027-08-07%7CEuropean%20Summer%20Program%20in%20Rationality%7CSo
+ merset%2C%20Gro%C3%9Fbritannien@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270818
+SUMMARY:European Summer Program in Rationality
+DESCRIPTION:Sommerprogramm zu rationalem Denken · Termin vorläufig · 16
+ –19 Jahre\nhttps://espr.camp/
+LOCATION:Somerset\, Großbritannien
+URL:https://espr.camp/
+END:VEVENT
+END:VCALENDAR

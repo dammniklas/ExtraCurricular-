@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:BiologieOlympiade
+BEGIN:VEVENT
+UID:ibo%7C2027-07-18%7CBiologieOlympiade%7CWarschau%2C%20Polen@extra-curric
+ ular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:BiologieOlympiade
+DESCRIPTION:Internationales Finale · Schule · geboren ab 30.06.2007\nhttp
+ s://www.scienceolympiaden.de/ibo
+LOCATION:Warschau\, Polen
+URL:https://www.scienceolympiaden.de/ibo
+END:VEVENT
+END:VCALENDAR

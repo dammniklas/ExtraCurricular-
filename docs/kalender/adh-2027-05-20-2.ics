@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · Tennis
+BEGIN:VEVENT
+UID:adh%7C2027-05-20%7CDHM%20%C2%B7%20Tennis%7CMarburg@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:DHM · Tennis
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Marburg
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

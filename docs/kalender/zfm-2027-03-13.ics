@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Tag der Mathematik · ZFM
+BEGIN:VEVENT
+UID:zfm%7C2027-03-13%7CTag%20der%20Mathematik%20%C2%B7%20ZFM%7CAugsburg%2CB
+ ensheim%2CDarmstadt%2CErlangen%2CFrankfurt%20am%20Main%2CFulda%2CIngolstad
+ t%2CKassel%2CM%C3%BCnster%2CWetzlar%2CKarlsruhe%2CKonstanz%2CSaarbr%C3%BCc
+ ken%2CT%C3%BCbingen%2CUlm@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Tag der Mathematik · ZFM
+DESCRIPTION:Gruppen- und Einzelwettbewerb des Zentrums für Mathematik · E
+ in Jahr vor dem Abitur\nhttps://zfm.education/tdm/
+LOCATION:Augsburg\,Bensheim\,Darmstadt\,Erlangen\,Frankfurt am Main\,Fulda\
+ ,Ingolstadt\,Kassel\,Münster\,Wetzlar\,Karlsruhe\,Konstanz\,Saarbrücken\
+ ,Tübingen\,Ulm
+URL:https://zfm.education/tdm/
+END:VEVENT
+END:VCALENDAR

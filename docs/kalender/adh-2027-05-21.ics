@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DHM · 3×3-Basketball
+BEGIN:VEVENT
+UID:adh%7C2027-05-21%7CDHM%20%C2%B7%203%C3%973-Basketball%7CMarburg@extra-c
+ urricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270523
+SUMMARY:DHM · 3×3-Basketball
+DESCRIPTION:Deutsche Hochschulmeisterschaft · Studierende & Hochschulbesch
+ äftigte\nhttps://www.adh.de/wettkampf/national/
+LOCATION:Marburg
+URL:https://www.adh.de/wettkampf/national/
+END:VEVENT
+END:VCALENDAR

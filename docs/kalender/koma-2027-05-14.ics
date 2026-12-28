@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:KoMa 96
+BEGIN:VEVENT
+UID:koma%7C2027-05-14%7CKoMa%2096%7CHannover@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270520
+SUMMARY:KoMa 96
+DESCRIPTION:Austausch der Mathematikfachschaften im Sommersemester · Mathe
+ matikstudierende\nhttps://die-koma.org/
+LOCATION:Hannover
+URL:https://die-koma.org/
+END:VEVENT
+END:VCALENDAR

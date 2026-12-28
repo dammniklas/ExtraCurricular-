@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Fakultätskarrieretag Jura
+BEGIN:VEVENT
+UID:iqbJura%7C2027-05-26%7CFakult%C3%A4tskarrieretag%20Jura%7CHamburg@extra
+ -curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Fakultätskarrieretag Jura
+DESCRIPTION:Juristische Berufsfelder an der Universität Hamburg · Jurastu
+ dierende & Absolventen\nhttps://iqb.de/events/jurakarriere/
+LOCATION:Hamburg
+URL:https://iqb.de/events/jurakarriere/
+END:VEVENT
+END:VCALENDAR

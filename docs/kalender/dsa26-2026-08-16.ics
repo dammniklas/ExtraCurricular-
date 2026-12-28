@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:QuantenAkademie
+BEGIN:VEVENT
+UID:dsa26%7C2026-08-16%7CQuantenAkademie%7CJ%C3%BClich@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260901
+SUMMARY:QuantenAkademie
+DESCRIPTION:Sommerakademie · Klasse 10–12\nhttps://www.schuelerakademien
+ .de/fileadmin/Akademien/DSA/Ausschreibung/DSA_Flyer_2026.pdf#page=2
+LOCATION:Jülich
+URL:https://www.schuelerakademien.de/fileadmin/Akademien/DSA/Ausschreibung/
+ DSA_Flyer_2026.pdf#page=2
+END:VEVENT
+END:VCALENDAR

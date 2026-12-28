@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundeswettbewerb Informatik
+BEGIN:VEVENT
+UID:bwinf%7C2026-11-23%7CBundeswettbewerb%20Informatik%7COnline@extra-curri
+ cular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Frist · Bundeswettbewerb Informatik
+DESCRIPTION:Abgabeschluss der ersten Runde · Schülerinnen und Schüler\nh
+ ttps://bwinf.de/aktuelles/termine/
+LOCATION:Online
+URL:https://bwinf.de/aktuelles/termine/
+END:VEVENT
+END:VCALENDAR

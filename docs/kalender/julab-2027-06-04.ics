@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:JuLab · Supraleitung
+BEGIN:VEVENT
+UID:julab%7C2027-06-04%7CJuLab%20%C2%B7%20Supraleitung%7CJ%C3%BClich@extra-
+ curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:JuLab · Supraleitung
+DESCRIPTION:Experimentiertag für Schulklassen · Klasse 8–13\nhttps://bu
+ chungjulab.fz-juelich.de/de/index/thema/supraleitung10.htm
+LOCATION:Jülich
+URL:https://buchungjulab.fz-juelich.de/de/index/thema/supraleitung10.htm
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Mathe im Advent
+BEGIN:VEVENT
+UID:advent%7C2026-12-24%7CMathe%20im%20Advent%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Mathe im Advent
+DESCRIPTION:Letzte Tagesaufgabe · Klasse 4–9 · regulär\nhttps://www.ma
+ the-im-advent.de/de/
+LOCATION:Online
+URL:https://www.mathe-im-advent.de/de/
+END:VEVENT
+END:VCALENDAR

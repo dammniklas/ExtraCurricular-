@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:RoboCupJunior
+BEGIN:VEVENT
+UID:rjunior%7C2027-03-09%7CRoboCupJunior%7CN%C3%BCrnberg@extra-curricular.d
+ e
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:RoboCupJunior
+DESCRIPTION:Deutsches Finale auf der Messe Nürnberg · Qualifizierte Junio
+ r-Teams\nhttps://robocup.de/events/junior-finale-2027/page/1
+LOCATION:Nürnberg
+URL:https://robocup.de/events/junior-finale-2027/page/1
+END:VEVENT
+END:VCALENDAR

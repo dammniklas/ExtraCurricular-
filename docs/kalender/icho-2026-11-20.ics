@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:ChemieOlympiade
+BEGIN:VEVENT
+UID:icho%7C2026-11-20%7CChemieOlympiade%7CIn%20der%20Schule@extra-curricula
+ r.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:ChemieOlympiade
+DESCRIPTION:Zweite Runde · Weiterführende Schule\nhttps://www.scienceolym
+ piaden.de/icho
+LOCATION:In der Schule
+URL:https://www.scienceolympiaden.de/icho
+END:VEVENT
+END:VCALENDAR

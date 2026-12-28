@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Vorlesewettbewerb
+BEGIN:VEVENT
+UID:read%7C2027-05-07%7CVorlesewettbewerb%7CBundesweit@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270521
+SUMMARY:Vorlesewettbewerb
+DESCRIPTION:Landesentscheide · regional unterschiedliche Termine · Klasse
+  6 · nach Qualifikation\nhttps://www.vorlesewettbewerb.de/fuer-regionalve
+ ranstalter/verwaltung/termine-meldefristen
+LOCATION:Bundesweit
+URL:https://www.vorlesewettbewerb.de/fuer-regionalveranstalter/verwaltung/t
+ ermine-meldefristen
+END:VEVENT
+END:VCALENDAR

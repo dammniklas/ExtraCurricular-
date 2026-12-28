@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundeswettbewerb Fremdsprachen
+BEGIN:VEVENT
+UID:bwfs%7C2027-01-14%7CBundeswettbewerb%20Fremdsprachen%7COnline@extra-cur
+ ricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Frist · Bundeswettbewerb Fremdsprachen
+DESCRIPTION:SOLO · Einsendeschluss · Klasse 8–10\nhttps://www.bundeswet
+ tbewerb-fremdsprachen.de/solo
+LOCATION:Online
+URL:https://www.bundeswettbewerb-fremdsprachen.de/solo
+END:VEVENT
+END:VCALENDAR

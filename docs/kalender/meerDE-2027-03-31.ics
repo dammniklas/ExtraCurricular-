@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Meereswettbewerb
+BEGIN:VEVENT
+UID:meerDE%7C2027-03-31%7CMeereswettbewerb%7CBundesweit@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Frist · Meereswettbewerb
+DESCRIPTION:Bewerbungsschluss für Forschungsideen · Ab Klasse 9 · Teams 
+ mit 2–4 Personen\nhttps://www.meeresstiftung.de/meereswettbewerb
+LOCATION:Bundesweit
+URL:https://www.meeresstiftung.de/meereswettbewerb
+END:VEVENT
+END:VCALENDAR

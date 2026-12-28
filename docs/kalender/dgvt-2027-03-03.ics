@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DGVT-Kongress
+BEGIN:VEVENT
+UID:dgvt%7C2027-03-03%7CDGVT-Kongress%7CBerlin@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:DGVT-Kongress
+DESCRIPTION:Klinische Psychologie\, Psychotherapie und Beratung · Studiere
+ nde & Fachpublikum\nhttps://www.dgvt-kongress.de/
+LOCATION:Berlin
+URL:https://www.dgvt-kongress.de/
+END:VEVENT
+END:VCALENDAR

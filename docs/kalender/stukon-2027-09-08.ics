@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:DMV-Studierendenkonferenz
+BEGIN:VEVENT
+UID:stukon%7C2027-09-08%7CDMV-Studierendenkonferenz%7CMarburg@extra-curricu
+ lar.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:DMV-Studierendenkonferenz
+DESCRIPTION:Eigene Arbeiten vorstellen und andere Mathematikstudierende tre
+ ffen · Studierende & Absolventen der Mathematik\nhttps://www.mathematik.d
+ e/stukon
+LOCATION:Marburg
+URL:https://www.mathematik.de/stukon
+END:VEVENT
+END:VCALENDAR

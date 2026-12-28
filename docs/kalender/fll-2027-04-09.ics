@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:FIRST LEGO League
+BEGIN:VEVENT
+UID:fll%7C2027-04-09%7CFIRST%20LEGO%20League%7CPaderborn@extra-curricular.d
+ e
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270411
+SUMMARY:FIRST LEGO League
+DESCRIPTION:Finale für Deutschland\, Österreich und die Schweiz · Qualif
+ izierte Schulteams\nhttps://www.first-lego-league.org/en/2026-27-season/bi
+ oglow
+LOCATION:Paderborn
+URL:https://www.first-lego-league.org/en/2026-27-season/bioglow
+END:VEVENT
+END:VCALENDAR

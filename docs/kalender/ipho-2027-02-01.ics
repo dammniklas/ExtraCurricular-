@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:PhysikOlympiade
+BEGIN:VEVENT
+UID:ipho%7C2027-02-01%7CPhysikOlympiade%7CHamburg@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:PhysikOlympiade
+DESCRIPTION:Start der Bundesrunde · Schule · geboren ab 01.07.2007\nhttps
+ ://www.scienceolympiaden.de/ipho
+LOCATION:Hamburg
+URL:https://www.scienceolympiaden.de/ipho
+END:VEVENT
+END:VCALENDAR

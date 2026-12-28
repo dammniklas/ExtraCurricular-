@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Philosophische Winterakademie
+BEGIN:VEVENT
+UID:winter%7C2027-02-16%7CPhilosophische%20Winterakademie%7CM%C3%BCnster@ex
+ tra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:Philosophische Winterakademie
+DESCRIPTION:Bundesentscheid · Oberstufe\nhttps://phil-essay.de/winterakade
+ mie/
+LOCATION:Münster
+URL:https://phil-essay.de/winterakademie/
+END:VEVENT
+END:VCALENDAR

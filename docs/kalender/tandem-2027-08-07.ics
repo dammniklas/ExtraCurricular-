@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Deutsch-französischer Tandemkurs
+BEGIN:VEVENT
+UID:tandem%7C2027-08-07%7CDeutsch-franz%C3%B6sischer%20Tandemkurs%7CGrainau
+ %20%26%20Marines%20(Frankreich)@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270822
+SUMMARY:Deutsch-französischer Tandemkurs
+DESCRIPTION:Sprachpraxis in Deutschland und Frankreich · 14–17 Jahre · 
+ Grundkenntnisse\nhttps://www.dfjw.org/programme-aus-und-fortbildungen/spra
+ chkurs-im-tandem-grainau-bayern-und-marines-im-gruenen
+LOCATION:Grainau & Marines (Frankreich)
+URL:https://www.dfjw.org/programme-aus-und-fortbildungen/sprachkurs-im-tand
+ em-grainau-bayern-und-marines-im-gruenen
+END:VEVENT
+END:VCALENDAR

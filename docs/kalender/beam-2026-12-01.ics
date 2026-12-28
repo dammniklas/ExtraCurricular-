@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Beamline for Schools
+BEGIN:VEVENT
+UID:beam%7C2026-12-01%7CBeamline%20for%20Schools%7COnline@extra-curricular.
+ de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Beamline for Schools
+DESCRIPTION:Start der Einreichung beim CERN · Sekundarstufe · Reise ab 16
+ \nhttps://beamlineforschools.cern/about/
+LOCATION:Online
+URL:https://beamlineforschools.cern/about/
+END:VEVENT
+END:VCALENDAR

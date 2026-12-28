@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Planspiel Börse
+BEGIN:VEVENT
+UID:boerse%7C2027-01-25%7CPlanspiel%20B%C3%B6rse%7COnline@extra-curricular.
+ de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Planspiel Börse
+DESCRIPTION:Spielende · Schule\, Ausbildung & Studium\nhttps://www.planspi
+ el-boerse.de/2026-start.html
+LOCATION:Online
+URL:https://www.planspiel-boerse.de/2026-start.html
+END:VEVENT
+END:VCALENDAR

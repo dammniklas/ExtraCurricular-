@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Studium und Spitzensport
+BEGIN:VEVENT
+UID:adhMeet%7C2027-05-12%7CStudium%20und%20Spitzensport%7CMannheim@extra-cu
+ rricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:Studium und Spitzensport
+DESCRIPTION:Fachtagung des Hochschulsportverbands · Hochschulsport & Fachp
+ ublikum\nhttps://www.adh.de/bildung
+LOCATION:Mannheim
+URL:https://www.adh.de/bildung
+END:VEVENT
+END:VCALENDAR

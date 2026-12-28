@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Matheakademie Brandenburg
+BEGIN:VEVENT
+UID:akbb%7C2027-04-12%7CMatheakademie%20Brandenburg%7CGr%C3%BCnheide@extra-
+ curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270417
+SUMMARY:Matheakademie Brandenburg
+DESCRIPTION:Schülerakademie im Störitzland · Klasse 5–8 · 9–10 auf 
+ Einladung\nhttps://schulportal.brandenburg.de/angebote/schuelerwettbewerbe
+ /schuelerakademie
+LOCATION:Grünheide
+URL:https://schulportal.brandenburg.de/angebote/schuelerwettbewerbe/schuele
+ rakademie
+END:VEVENT
+END:VCALENDAR

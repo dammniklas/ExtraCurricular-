@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:SchülerAkademie
+BEGIN:VEVENT
+UID:akademie%7C2027-06-27%7CSch%C3%BClerAkademie%7CHomburg%2FSaar@extra-cur
+ ricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270712
+SUMMARY:SchülerAkademie
+DESCRIPTION:Sommerakademie · Klasse 10–12\nhttps://www.schuelerakademien
+ .de/deutsche-schuelerakademie
+LOCATION:Homburg/Saar
+URL:https://www.schuelerakademien.de/deutsche-schuelerakademie
+END:VEVENT
+END:VCALENDAR

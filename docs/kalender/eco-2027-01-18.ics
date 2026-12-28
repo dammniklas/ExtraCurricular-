@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Bundespreis Ecodesign
+BEGIN:VEVENT
+UID:eco%7C2027-01-18%7CBundespreis%20Ecodesign%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Bundespreis Ecodesign
+DESCRIPTION:Ausschreibungsstart für ökologische Gestaltung · Studierende
+ \, Absolventen & Fachleute\nhttps://bundespreis-ecodesign.de/de
+LOCATION:Online
+URL:https://bundespreis-ecodesign.de/de
+END:VEVENT
+END:VCALENDAR

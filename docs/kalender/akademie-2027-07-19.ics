@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Schülerakademie China
+BEGIN:VEVENT
+UID:akademie%7C2027-07-19%7CSch%C3%BClerakademie%20China%7COrt%20offen@extr
+ a-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270804
+SUMMARY:Schülerakademie China
+DESCRIPTION:Sommerakademie · Klasse 10–12\nhttps://www.schuelerakademien
+ .de/deutsche-schuelerakademie
+LOCATION:Ort offen
+URL:https://www.schuelerakademien.de/deutsche-schuelerakademie
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Jugend musiziert
+BEGIN:VEVENT
+UID:jumu%7C2026-11-15%7CJugend%20musiziert%7COnline@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Frist · Jugend musiziert
+DESCRIPTION:Anmeldeschluss für 2027 · Ab Jahrgang 2006 · je nach Kategor
+ ie\nhttps://www.jugend-musiziert.org/teilnehmen/anmelden
+LOCATION:Online
+URL:https://www.jugend-musiziert.org/teilnehmen/anmelden
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:Studienstiftung des deutschen Volkes
+BEGIN:VEVENT
+UID:studst%7C2027-02-11%7CStudienstiftung%20des%20deutschen%20Volkes%7COnli
+ ne@extra-curricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Frist · Studienstiftung des deutschen Volkes
+DESCRIPTION:Anmeldeschluss für den Auswahltest · ab 7. Januar · Studiena
+ nfängerinnen und -anfänger\nhttps://www.studienstiftung.de/infos-fuer-st
+ udierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-s
+ tipendium-der-studienstiftung
+LOCATION:Online
+URL:https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende
+ /bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftu
+ ng
+END:VEVENT
+END:VCALENDAR

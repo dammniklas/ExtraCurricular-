@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ExtraCurricular//DE
+X-WR-CALNAME:JuniorScienceOlympiade
+BEGIN:VEVENT
+UID:ijso%7C2026-11-01%7CJuniorScienceOlympiade%7CIn%20der%20Schule@extra-cu
+ rricular.de
+DTSTAMP:20261228T104756Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:JuniorScienceOlympiade
+DESCRIPTION:Start der Aufgabenrunde · Finale nur unter 16 am 31.12.2027\nh
+ ttps://www.scienceolympiaden.de/ijso
+LOCATION:In der Schule
+URL:https://www.scienceolympiaden.de/ijso
+END:VEVENT
+END:VCALENDAR
